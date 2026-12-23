@@ -1,0 +1,3921 @@
+{
+  "part": 2,
+  "toc_pdf_pages": [
+    1,
+    3
+  ],
+  "body_pdf_pages": [
+    4,
+    80
+  ],
+  "appendix_start_pdf_page": 81,
+  "entries": [
+    {
+      "id": "90",
+      "title": "Genetics",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "90",
+          "title": "Genetics",
+          "pdf_page": 4,
+          "offset": 4,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "90.1",
+      "title": "Pharmacogenomic Testing to Predict Warfarin Responsiveness (Effective August 3, 2009)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "90.1",
+          "title": "Pharmacogenomic Testing to Predict Warfarin Responsiveness (Effective August 3, 2009)",
+          "pdf_page": 4,
+          "offset": 71,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "90.2",
+      "title": "Next-Generation Sequencing for Patients with Advanced Cancer",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "90.2",
+          "title": "Next Generation Sequencing (NGS) for Patients with Somatic (Acquired) and Germline (Inherited) Cancer",
+          "pdf_page": 6,
+          "offset": 1442,
+          "revision_on_page": true,
+          "title_similarity": 0.748
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "100",
+      "title": "Gastrointestinal System",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "100",
+          "title": "Gastrointestinal System",
+          "pdf_page": 8,
+          "offset": 722,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "100.1",
+      "title": "Bariatric Surgery for Treatment of Co-morbid Conditions Related to Morbid Obesity (Effective September 24, 2013)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "100.1",
+          "title": "Bariatric Surgery for Treatment of Co-Morbid Conditions Related to Morbid Obesity",
+          "pdf_page": 8,
+          "offset": 775,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "100.2",
+      "title": "Endoscopy",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "100.2",
+          "title": "Endoscopy",
+          "pdf_page": 10,
+          "offset": 2381,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "100.3",
+      "title": "24-Hour Ambulatory Esophegeal pH Monitoring",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "100.3",
+          "title": "24-Hour Ambulatory Esophegeal pH Monitoring",
+          "pdf_page": 11,
+          "offset": 252,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "100.4",
+      "title": "Esophageal Manometry",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "100.4",
+          "title": "Esophageal Manometry",
+          "pdf_page": 11,
+          "offset": 955,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "100.5",
+      "title": "Diagnostic Breath Analyses",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "100.5",
+          "title": "Diagnostic Breath Analyses",
+          "pdf_page": 11,
+          "offset": 1704,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "100.6",
+      "title": "Gastric Freezing",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "100.6",
+          "title": "Gastric Freezing",
+          "pdf_page": 11,
+          "offset": 2383,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "100.7",
+      "title": "Colonic Irrigation",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "100.7",
+          "title": "Colonic Irrigation CIM 35-1",
+          "pdf_page": 12,
+          "offset": 404,
+          "revision_on_page": false,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "100.8",
+      "title": "Intestinal Bypass Surgery (RETIRED)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "100.8",
+          "title": "Intestinal Bypass Surgery (RETIRED)",
+          "pdf_page": 12,
+          "offset": 958,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "100.9",
+      "title": "Implantation of Anti-Gastroesophageal Reflux Device (RETIRED)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "100.9",
+          "title": "Implantation of Anti-Gastroesophageal Reflux Device (RETIRED)",
+          "pdf_page": 12,
+          "offset": 1216,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "100.10",
+      "title": "Injection Sclerotherapy for Esophageal Variceal Bleeding",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "100.10",
+          "title": "Injection Sclerotherapy for Esophageal Variceal Bleeding",
+          "pdf_page": 12,
+          "offset": 1751,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "100.11",
+      "title": "Gastric Balloon for Treatment of Obesity (RETIRED)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "100.11",
+          "title": "Gastric Balloon for Treatment of Obesity (RETIRED)",
+          "pdf_page": 12,
+          "offset": 2108,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "100.12",
+      "title": "Gastrophotography",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "100.12",
+          "title": "Gastrophotography",
+          "pdf_page": 12,
+          "offset": 2383,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "100.13",
+      "title": "Laproscopic Cholecystectomy",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "100.13",
+          "title": "Laproscopic Cholecystectomy",
+          "pdf_page": 13,
+          "offset": 575,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "100.14",
+      "title": "Surgery for Diabetes (RETIRED)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "100.14",
+          "title": "Surgery for Diabetes (RETIRED)",
+          "pdf_page": 13,
+          "offset": 1322,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110",
+      "title": "Hematology/Immunology/Oncology",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "110",
+          "title": "Hematology/Immunology/Oncology",
+          "pdf_page": 13,
+          "offset": 1575,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.1",
+      "title": "Hyperthermia for Treatment of Cancer",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "110.1",
+          "title": "Hyperthermia for Treatment of Cancer",
+          "pdf_page": 13,
+          "offset": 1635,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.2",
+      "title": "Certain Drugs Distributed by the National Cancer Institute",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "110.2",
+          "title": "Certain Drugs Distributed by the National Cancer Institute",
+          "pdf_page": 13,
+          "offset": 2112,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.3",
+      "title": "Anti-Inhibitor Coagulant Complex (AICC)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "110.3",
+          "title": "Anti-Inhibitor Coagulant Complex (AICC)",
+          "pdf_page": 14,
+          "offset": 1080,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.4",
+      "title": "Extracorporeal Photopheresis",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "110.4",
+          "title": "Extracorporeal Photopheresis",
+          "pdf_page": 14,
+          "offset": 1544,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.5",
+      "title": "Granulocyte Transfusions",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "110.5",
+          "title": "Granulocyte Transfusions",
+          "pdf_page": 16,
+          "offset": 3010,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.6",
+      "title": "Scalp Hypothermia During Chemotherapy to Prevent Hair Loss",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "110.6",
+          "title": "Scalp Hypothermia During Chemotherapy to Prevent Hair Loss",
+          "pdf_page": 17,
+          "offset": 517,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.7",
+      "title": "Blood Transfusions",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "110.7",
+          "title": "Blood Transfusions",
+          "pdf_page": 17,
+          "offset": 1133,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.8",
+      "title": "Blood Platelet Transfusions",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "110.8",
+          "title": "Blood Platelet Transfusions",
+          "pdf_page": 18,
+          "offset": 2862,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.8.1",
+      "title": "Stem Cell Transplantation (RETIRED)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "110.8.1",
+          "title": "Stem Cell Transplantation (RETIRED)",
+          "pdf_page": 18,
+          "offset": 3151,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.9",
+      "title": "Antigens Prepared for Sublingual Administration",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "110.9",
+          "title": "Antigens Prepared for Sublingual Administration",
+          "pdf_page": 18,
+          "offset": 3366,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.10",
+      "title": "Intravenous Iron Therapy",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "110.10",
+          "title": "Intravenous Iron Therapy",
+          "pdf_page": 19,
+          "offset": 349,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.11",
+      "title": "Food Allergy Testing and Treatment",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "110.11",
+          "title": "Food Allergy Testing and Treatment",
+          "pdf_page": 19,
+          "offset": 2007,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.12",
+      "title": "Challenge Ingestion Food Testing",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "110.12",
+          "title": "Challenge Ingestion Food Testing",
+          "pdf_page": 19,
+          "offset": 2482,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.13",
+      "title": "Cytotoxic Food Tests",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "110.13",
+          "title": "Cytotoxic Food Tests",
+          "pdf_page": 19,
+          "offset": 3156,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.14",
+      "title": "Apheresis (Therapeutic Pheresis)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "110.14",
+          "title": "Apheresis (Therapeutic Pheresis)",
+          "pdf_page": 20,
+          "offset": 459,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.15",
+      "title": "Ultrafiltration, Hemoperfusion and Hemofiltration",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "110.15",
+          "title": "Ultrafiltration, Hemoperfusion and Hemofiltration",
+          "pdf_page": 21,
+          "offset": 868,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.16",
+      "title": "Nonselective (Random) Transfusions and Living Related Donor Specific Transfusions (DST) in Kidney Transplantation",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "110.16",
+          "title": "Nonselective (Random) Transfusions and Living Related Donor Specific Transfusions (DST) in Kidney Transplantation",
+          "pdf_page": 22,
+          "offset": 2392,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.17",
+      "title": "Anti-Cancer Chemotherapy for Colorectal Cancer (RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "110.17",
+          "title": "Anti-Cancer Chemotherapy for Colorectal Cancer (RETIRED)",
+          "pdf_page": 22,
+          "offset": 3309,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.18",
+      "title": "Aprepitant for Chemotherapy-Induced Emesis",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "110.18",
+          "title": "Aprepitant for Chemotherapy-Induced Emesis A. General",
+          "pdf_page": 23,
+          "offset": 2,
+          "revision_on_page": false,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.19",
+      "title": "Abarelix for the Treatment of Prostate Cancer (Effective March 15, 2005) (RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "110.19",
+          "title": "Abarelix for the Treatment of Prostate Cancer (RETIRED)",
+          "pdf_page": 24,
+          "offset": 1473,
+          "revision_on_page": true,
+          "title_similarity": 0.815
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.20",
+      "title": "Blood Brain Barrier Osmotic Disruption for Treatment of Brain Tumors (Effective March 20, 2007)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "110.20",
+          "title": "Blood Brain Barrier Osmotic Disruption for Treatment of Brain Tumors (Effective March 20, 2007)",
+          "pdf_page": 24,
+          "offset": 1989,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.21",
+      "title": "Erythropoiesis Stimulating Agents (ESAs) in Cancer and Related Neoplastic Conditions",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "110.21",
+          "title": "Erythropoiesis Stimulating Agents (ESAs) in Cancer and Related Neoplastic Conditions",
+          "pdf_page": 25,
+          "offset": 1553,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.22",
+      "title": "Autologous Cellular Immunotherapy Treatment (Effective June 30, 2011)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "110.22",
+          "title": "Autologous Cellular Immunotherapy Treatment (Effective June 30, 2011)",
+          "pdf_page": 26,
+          "offset": 2599,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.23",
+      "title": "Stem Cell Transplantation (Formerly 110.8.1) (Various Effective Dates Below)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "110.23",
+          "title": "Stem Cell Transplantation (Formerly 110.8.1) (Various Effective Dates Below)",
+          "pdf_page": 28,
+          "offset": 289,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "110.24",
+      "title": "Chimeric Antigen Receptor (CAR) T-cell therapy",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "110.24",
+          "title": "Chimeric Antigen Receptor (CAR) T-cell therapy",
+          "pdf_page": 34,
+          "offset": 2189,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "120",
+      "title": "Infectious Diseases",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "120",
+          "title": "Infectious Diseases",
+          "pdf_page": 35,
+          "offset": 2387,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "130",
+      "title": "Mental Health",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "130",
+          "title": "Mental Health",
+          "pdf_page": 35,
+          "offset": 2466,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "130.1",
+      "title": "Inpatient Hospital Stays for the Treatment of Alcoholism",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "130.1",
+          "title": "Inpatient Hospital Stays for the Treatment of Alcoholism",
+          "pdf_page": 35,
+          "offset": 2509,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "130.2",
+      "title": "Outpatient Hospital Services for Treatment of Alcoholism",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "130.2",
+          "title": "Outpatient Hospital Services for Treatment of Alcoholism",
+          "pdf_page": 37,
+          "offset": 2253,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "130.3",
+      "title": "Chemical Aversion Therapy for Treatment of Alcoholism",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "130.3",
+          "title": "Chemical Aversion Therapy for Treatment of Alcoholism",
+          "pdf_page": 37,
+          "offset": 4118,
+          "revision_on_page": false,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "130.4",
+      "title": "Electrical Aversion Therapy for Treatment of Alcoholism",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "130.4",
+          "title": "Electrical Aversion Therapy for Treatment of Alcoholism",
+          "pdf_page": 38,
+          "offset": 2957,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "130.5",
+      "title": "Treatment of Alcoholism and Drug Abuse in a Freestanding Clinic",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "130.5",
+          "title": "Treatment of Alcoholism and Drug Abuse in a Freestanding Clinic",
+          "pdf_page": 38,
+          "offset": 3529,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "130.6",
+      "title": "Treatment of Drug Abuse (Chemical Dependency)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "130.6",
+          "title": "Treatment of Drug Abuse (Chemical Dependency)",
+          "pdf_page": 39,
+          "offset": 850,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "130.7",
+      "title": "Withdrawal Treatments for Narcotic Addictions",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "130.7",
+          "title": "Withdrawal Treatments for Narcotic Addictions",
+          "pdf_page": 39,
+          "offset": 3007,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "130.8",
+      "title": "Hemodialysis for Treatment of Schizophrenia",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "130.8",
+          "title": "Hemodialysis for Treatment of Schizophrenia",
+          "pdf_page": 39,
+          "offset": 3824,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "140",
+      "title": "Miscellaneous Surgical Procedures",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "140",
+          "title": "Miscellaneous Surgical Procedures",
+          "pdf_page": 40,
+          "offset": 232,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "140.1",
+      "title": "Abortion",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "140.1",
+          "title": "Abortion",
+          "pdf_page": 40,
+          "offset": 295,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "140.2",
+      "title": "Breast Reconstruction Following Mastectomy",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "140.2",
+          "title": "Breast Reconstruction Following Mastectomy",
+          "pdf_page": 40,
+          "offset": 840,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "140.4",
+      "title": "Plastic Surgery to Correct “Moon Face\"",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "140.4",
+          "title": "Plastic Surgery to Correct “Moon Face”",
+          "pdf_page": 40,
+          "offset": 2091,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "140.5",
+      "title": "Laser Procedures",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "140.5",
+          "title": "Laser Procedures",
+          "pdf_page": 41,
+          "offset": 427,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "140.6",
+      "title": "Wrong Surgical or Other Invasive Procedure Performed on a Patient (Effective January 15, 2009)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "140.6",
+          "title": "Wrong Surgical or Other Invasive Procedure Performed on a Patient (Effective January 15, 2009)",
+          "pdf_page": 41,
+          "offset": 1365,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "140.7",
+      "title": "Surgical or Other Invasive Procedure Performed on the Wrong Body Part (Effective January 15, 2009)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "140.7",
+          "title": "Surgical or Other Invasive Procedure Performed on the Wrong Body Part (Effective January 15, 2009ive Date:  01-15-09; Implementation Date:  JULY 6, 2009 FOR B MACS AND CARRIERS OCTOBER 5, 2009, FOR A MACS, FIs, AND FISS)",
+          "pdf_page": 42,
+          "offset": 1303,
+          "revision_on_page": false,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "140.8",
+      "title": "Surgical or Other Invasive Procedure Performed on the Wrong Patient (Effective January 15, 2009)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "140.8",
+          "title": "Surgical or Other Invasive Procedure Performed on the Wrong Patient (Effective January 15, 2009)",
+          "pdf_page": 43,
+          "offset": 1445,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "140.9",
+      "title": "Gender Reassignment Surgery for Gender Dysphoria",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "140.9",
+          "title": "Gender Reassignment Surgery for Gender Dysphoria",
+          "pdf_page": 44,
+          "offset": 993,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "150",
+      "title": "Musculoskeletal  System",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "150",
+          "title": "Musculoskeletal System",
+          "pdf_page": 44,
+          "offset": 2114,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "150.1",
+      "title": "Manipulation",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "150.1",
+          "title": "Manipulation",
+          "pdf_page": 44,
+          "offset": 2166,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "150.2",
+      "title": "Osteogenic Stimulator",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "150.2",
+          "title": "Osteogenic Stimulator (Various Effective Dates Below)",
+          "pdf_page": 45,
+          "offset": 458,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "150.3",
+      "title": "Bone (Mineral) Density Studies (Effective January 1, 2007)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "150.3",
+          "title": "Bone (Mineral) Density Studies (Effective January 1, 2007)",
+          "pdf_page": 46,
+          "offset": 3225,
+          "revision_on_page": false,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "150.5",
+      "title": "Diathermy Treatment",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "150.5",
+          "title": "Diathermy Treatment",
+          "pdf_page": 47,
+          "offset": 350,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "150.6",
+      "title": "Vitamin B12 Injections to Strengthen Tendons, Ligaments, etc., of the Foot",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "150.6",
+          "title": "Vitamin B12 Injections to Strengthen Tendons, Ligaments, etc., of the Foot",
+          "pdf_page": 47,
+          "offset": 1148,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "150.7",
+      "title": "Prolotherapy, Joint Sclerotherapy, and Ligamentous Injections with Sclerosing Agents",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "150.7",
+          "title": "Prolotherapy, Joint Sclerotherapy, and Ligamentous Injections with Sclerosing Agents",
+          "pdf_page": 47,
+          "offset": 1929,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "150.8",
+      "title": "Fluidized Therapy Dry Heat for Certain Musculoskeletal Disorders",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "150.8",
+          "title": "Fluidized Therapy Dry Heat for Certain Musculoskeletal Disorders",
+          "pdf_page": 47,
+          "offset": 2348,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "150.9",
+      "title": "Arthroscopic Lavage and Arthroscopic Debridement for the Osteoarthritic Knee (Effective June 11, 2004)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "150.9",
+          "title": "Arthroscopic Lavage and Arthroscopic Debridement for the Osteoarthritic Knee (Effective June 11, 2004)",
+          "pdf_page": 48,
+          "offset": 421,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "150.10",
+      "title": "Lumbar Artificial Disc Replacement (LADR) (Effective August 14, 2007)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "150.10",
+          "title": "Lumbar Artificial Disc Replacement (LADR) (Effective August 14, 2007)",
+          "pdf_page": 49,
+          "offset": 780,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "150.11",
+      "title": "Thermal Intradiscal Procedures (Effective September 29, 2008)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "150.11",
+          "title": "Thermal Intradiscal Procedures (TIPs) (Effective September 29, 2008)",
+          "pdf_page": 49,
+          "offset": 2769,
+          "revision_on_page": true,
+          "title_similarity": 0.959
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "150.12",
+      "title": "Collagen Meniscus Implant (Effective May 25, 2010)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "150.12",
+          "title": "Collagen Meniscus Implant (Effective May 25, 2010)",
+          "pdf_page": 50,
+          "offset": 2494,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "150.13",
+      "title": "Percutaneous Image-guided Lumbar Decompression (PILD) for Lumbar Spinal Stenosis (LSS) (Various Effective Dates Below)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "150.13",
+          "title": "Percutaneous Image-guided Lumbar Decompression (PILD) for Lumbar Spinal Stenosis (LSS) (Various Effective Dates Below)",
+          "pdf_page": 51,
+          "offset": 1736,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "150.20",
+      "title": "Reserved for Future Use",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "150.20",
+          "title": "Reserved for Future Use",
+          "pdf_page": 57,
+          "offset": 0,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160",
+      "title": "Nervous System",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160",
+          "title": "Nervous System",
+          "pdf_page": 57,
+          "offset": 44,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.1",
+      "title": "Induced Lesions of Nerve Tracts",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.1",
+          "title": "Induced Lesions of Nerve Tracts",
+          "pdf_page": 57,
+          "offset": 88,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.2",
+      "title": "Treatment of Motor Function Disorders with Electric Nerve Stimulation",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.2",
+          "title": "Treatment of Motor Function Disorders with Electric Nerve Stimulation",
+          "pdf_page": 57,
+          "offset": 1116,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.4",
+      "title": "Stereotactic Cingulotomy as a Means of Psychosurgery (RETIRED)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.4",
+          "title": "Stereotactic Cingulotomy as a Means of Psychosurgery (RETIRED)",
+          "pdf_page": 57,
+          "offset": 1963,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.5",
+      "title": "Stereotaxic Depth Electrode Implantation",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.5",
+          "title": "Stereotaxic Depth Electrode Implantation",
+          "pdf_page": 58,
+          "offset": 2,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.6",
+      "title": "Carotid Sinus Nerve Stimulator (RETIRED)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.6",
+          "title": "Carotid Sinus Nerve Stimulator (RETIRED)",
+          "pdf_page": 58,
+          "offset": 749,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.7",
+      "title": "Electrical Nerve Stimulators",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.7",
+          "title": "Electrical Nerve Stimulators",
+          "pdf_page": 58,
+          "offset": 935,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.7.1",
+      "title": "Assessing Patients Suitability for Electrical Nerve Stimulation Therapy",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.7.1",
+          "title": "Assessing Patients Suitability for Electrical Nerve Stimulation Therapy",
+          "pdf_page": 60,
+          "offset": 0,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.8",
+      "title": "Electroencephalographic Monitoring During Surgical Procedures Involving the Cerebral Vasculature",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.8",
+          "title": "Electroencephalographic Monitoring During Surgical Procedures Involving the Cerebral Vasculature",
+          "pdf_page": 61,
+          "offset": 1631,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.9",
+      "title": "Electroencephalographic (EEG) Monitoring During Open-Heart Surgery (RETIRED)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.9",
+          "title": "Electroencephalographic (EEG) Monitoring During Open-Heart Surgery (RETIRED)",
+          "pdf_page": 61,
+          "offset": 2657,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.10",
+      "title": "Evoked Response Tests",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.10",
+          "title": "Evoked Response Tests",
+          "pdf_page": 61,
+          "offset": 2880,
+          "revision_on_page": false,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.12",
+      "title": "Neuromuscular Electrical Stimulator (NMES)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.12",
+          "title": "Neuromuscular Electrical Stimulator (NMES)",
+          "pdf_page": 62,
+          "offset": 330,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.13",
+      "title": "Supplies Used in the Delivery of Transcutaneous Electrical Nerve Stimulation (TENS) and Neuromuscular Electrical Stimulation (NMES)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.13",
+          "title": "Supplies Used in the Delivery of Transcutaneous Electrical Nerve Stimulation (TENS) and Neuromuscular Electrical Stimulation (NMES)",
+          "pdf_page": 64,
+          "offset": 244,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.14",
+      "title": "Invasive Intracranial Pressure Monitoring",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.14",
+          "title": "Invasive Intracranial Pressure Monitoring",
+          "pdf_page": 65,
+          "offset": 735,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.15",
+      "title": "Electrotherapy for Treatment of Facial Nerve Palsy (Bell’s Palsy)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.15",
+          "title": "Electrotherapy for Treatment of Facial Nerve Palsy (Bell’s Palsy)",
+          "pdf_page": 65,
+          "offset": 1325,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.16",
+      "title": "Vertebral Axial Decompression (VAX-D)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.16",
+          "title": "Vertebral Axial Decompression (VAX-D)",
+          "pdf_page": 65,
+          "offset": 2098,
+          "revision_on_page": false,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.17",
+      "title": "L-Dopa",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.17",
+          "title": "L-Dopa",
+          "pdf_page": 66,
+          "offset": 419,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.18",
+      "title": "Vagus Nerve Stimulation (VNS)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.18",
+          "title": "Vagus Nerve Stimulation (VNS)",
+          "pdf_page": 68,
+          "offset": 2,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.19",
+      "title": "Phrenic Nerve Stimulator",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.19",
+          "title": "Phrenic Nerve Stimulator",
+          "pdf_page": 72,
+          "offset": 45,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.20",
+      "title": "Transfer Factor for Treatment of Multiple Sclerosis",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.20",
+          "title": "Transfer Factor for Treatment of Multiple Sclerosis",
+          "pdf_page": 72,
+          "offset": 1616,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.21",
+      "title": "Telephone Transmission of EEGs",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.21",
+          "title": "Telephone Transmission of EEGs",
+          "pdf_page": 72,
+          "offset": 1961,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.22",
+      "title": "Ambulatory EEG Monitoring (RETIRED)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.22",
+          "title": "Ambulatory EEG Monitoring (Retired)",
+          "pdf_page": 73,
+          "offset": 874,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.23",
+      "title": "Sensory Nerve Conduction Threshold Tests (sNCTs)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.23",
+          "title": "Sensory Nerve Conduction Threshold Tests (sNCTs) (Effective April 1, 2004)",
+          "pdf_page": 73,
+          "offset": 1319,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.24",
+      "title": "Deep Brain Stimulation for Essential Tremor and Parkinson’s Disease",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.24",
+          "title": "Deep Brain Stimulation for Essential Tremor and Parkinson’s Disease",
+          "pdf_page": 74,
+          "offset": 1233,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.25",
+      "title": "Multiple Electroconvulsive Therapy (MECT)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.25",
+          "title": "Multiple Electroconvulsive Therapy (MECT)",
+          "pdf_page": 76,
+          "offset": 1841,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.26",
+      "title": "Cavernous Nerves Electrical Stimulation With Penile Plethysmography - Effective August 24, 2006",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.26",
+          "title": "Cavernous Nerves Electrical Stimulation with Penile Plethysmography - Effective August 24, 2006",
+          "pdf_page": 77,
+          "offset": 416,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "160.27",
+      "title": "Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "160.27",
+          "title": "Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "pdf_page": 77,
+          "offset": 1910,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    }
+  ],
+  "duplicate_toc_ids": {},
+  "extras": [],
+  "foreword": null,
+  "sections": [
+    {
+      "id": "90",
+      "title": "Genetics",
+      "pdf_page": 4,
+      "offset": 4,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 4,
+        "offset": 4
+      },
+      "end_exclusive": {
+        "pdf_page": 4,
+        "offset": 71
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "90.1",
+      "title": "Pharmacogenomic Testing to Predict Warfarin Responsiveness (Effective August 3, 2009)",
+      "pdf_page": 4,
+      "offset": 71,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 4,
+        "offset": 71
+      },
+      "end_exclusive": {
+        "pdf_page": 6,
+        "offset": 1442
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "90.2",
+      "title": "Next Generation Sequencing (NGS) for Patients with Somatic (Acquired) and Germline (Inherited) Cancer",
+      "pdf_page": 6,
+      "offset": 1442,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 6,
+        "offset": 1442
+      },
+      "end_exclusive": {
+        "pdf_page": 8,
+        "offset": 722
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "100",
+      "title": "Gastrointestinal System",
+      "pdf_page": 8,
+      "offset": 722,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 8,
+        "offset": 722
+      },
+      "end_exclusive": {
+        "pdf_page": 8,
+        "offset": 775
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "100.1",
+      "title": "Bariatric Surgery for Treatment of Co-Morbid Conditions Related to Morbid Obesity",
+      "pdf_page": 8,
+      "offset": 775,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 8,
+        "offset": 775
+      },
+      "end_exclusive": {
+        "pdf_page": 10,
+        "offset": 2381
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "100.2",
+      "title": "Endoscopy",
+      "pdf_page": 10,
+      "offset": 2381,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 10,
+        "offset": 2381
+      },
+      "end_exclusive": {
+        "pdf_page": 11,
+        "offset": 252
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "100.3",
+      "title": "24-Hour Ambulatory Esophegeal pH Monitoring",
+      "pdf_page": 11,
+      "offset": 252,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 11,
+        "offset": 252
+      },
+      "end_exclusive": {
+        "pdf_page": 11,
+        "offset": 955
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "100.4",
+      "title": "Esophageal Manometry",
+      "pdf_page": 11,
+      "offset": 955,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 11,
+        "offset": 955
+      },
+      "end_exclusive": {
+        "pdf_page": 11,
+        "offset": 1704
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "100.5",
+      "title": "Diagnostic Breath Analyses",
+      "pdf_page": 11,
+      "offset": 1704,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 11,
+        "offset": 1704
+      },
+      "end_exclusive": {
+        "pdf_page": 11,
+        "offset": 2383
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "100.6",
+      "title": "Gastric Freezing",
+      "pdf_page": 11,
+      "offset": 2383,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 11,
+        "offset": 2383
+      },
+      "end_exclusive": {
+        "pdf_page": 12,
+        "offset": 404
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "100.7",
+      "title": "Colonic Irrigation CIM 35-1",
+      "pdf_page": 12,
+      "offset": 404,
+      "revision_on_page": false,
+      "start": {
+        "pdf_page": 12,
+        "offset": 404
+      },
+      "end_exclusive": {
+        "pdf_page": 12,
+        "offset": 958
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "100.8",
+      "title": "Intestinal Bypass Surgery (RETIRED)",
+      "pdf_page": 12,
+      "offset": 958,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 12,
+        "offset": 958
+      },
+      "end_exclusive": {
+        "pdf_page": 12,
+        "offset": 1216
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 12,
+            "text": "Intestinal Bypass Surgery (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 1,
+            "text": "Intestinal Bypass Surgery (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 12,
+            "text": "ntation:04-10-23) Please note section 100.8 has been removed from the NCD Manual and incorporated into NCD 100.1 effective September 24, 201"
+          }
+        ],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "100.9",
+      "title": "Implantation of Anti-Gastroesophageal Reflux Device (RETIRED)",
+      "pdf_page": 12,
+      "offset": 1216,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 12,
+        "offset": 1216
+      },
+      "end_exclusive": {
+        "pdf_page": 12,
+        "offset": 1751
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 12,
+            "text": "Implantation of Anti-Gastroesophageal Reflux Device (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 1,
+            "text": "Implantation of Anti-Gastroesophageal Reflux Device (RETIRED)"
+          }
+        ],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "100.10",
+      "title": "Injection Sclerotherapy for Esophageal Variceal Bleeding",
+      "pdf_page": 12,
+      "offset": 1751,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 12,
+        "offset": 1751
+      },
+      "end_exclusive": {
+        "pdf_page": 12,
+        "offset": 2108
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "100.11",
+      "title": "Gastric Balloon for Treatment of Obesity (RETIRED)",
+      "pdf_page": 12,
+      "offset": 2108,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 12,
+        "offset": 2108
+      },
+      "end_exclusive": {
+        "pdf_page": 12,
+        "offset": 2383
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 12,
+            "text": "Gastric Balloon for Treatment of Obesity (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 1,
+            "text": "Gastric Balloon for Treatment of Obesity (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 12,
+            "text": "ntation:04-10-23) Please note section 100.11 has been removed from the NCD Manual and incorporated into NCD 100.1 effective September 24, 201"
+          }
+        ],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "100.12",
+      "title": "Gastrophotography",
+      "pdf_page": 12,
+      "offset": 2383,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 12,
+        "offset": 2383
+      },
+      "end_exclusive": {
+        "pdf_page": 13,
+        "offset": 575
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "100.13",
+      "title": "Laproscopic Cholecystectomy",
+      "pdf_page": 13,
+      "offset": 575,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 13,
+        "offset": 575
+      },
+      "end_exclusive": {
+        "pdf_page": 13,
+        "offset": 1322
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "100.14",
+      "title": "Surgery for Diabetes (RETIRED)",
+      "pdf_page": 13,
+      "offset": 1322,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 13,
+        "offset": 1322
+      },
+      "end_exclusive": {
+        "pdf_page": 13,
+        "offset": 1575
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 13,
+            "text": "Surgery for Diabetes (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 1,
+            "text": "Surgery for Diabetes (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 13,
+            "text": "ntation:04-10-23) Please note section 100.14 has been removed from the NCD Manual and incorporated into NCD 100.1 effective September 24, 201"
+          }
+        ],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110",
+      "title": "Hematology/Immunology/Oncology",
+      "pdf_page": 13,
+      "offset": 1575,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 13,
+        "offset": 1575
+      },
+      "end_exclusive": {
+        "pdf_page": 13,
+        "offset": 1635
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.1",
+      "title": "Hyperthermia for Treatment of Cancer",
+      "pdf_page": 13,
+      "offset": 1635,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 13,
+        "offset": 1635
+      },
+      "end_exclusive": {
+        "pdf_page": 13,
+        "offset": 2112
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.2",
+      "title": "Certain Drugs Distributed by the National Cancer Institute",
+      "pdf_page": 13,
+      "offset": 2112,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 13,
+        "offset": 2112
+      },
+      "end_exclusive": {
+        "pdf_page": 14,
+        "offset": 1080
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.3",
+      "title": "Anti-Inhibitor Coagulant Complex (AICC)",
+      "pdf_page": 14,
+      "offset": 1080,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 14,
+        "offset": 1080
+      },
+      "end_exclusive": {
+        "pdf_page": 14,
+        "offset": 1544
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.4",
+      "title": "Extracorporeal Photopheresis",
+      "pdf_page": 14,
+      "offset": 1544,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 14,
+        "offset": 1544
+      },
+      "end_exclusive": {
+        "pdf_page": 16,
+        "offset": 3010
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.5",
+      "title": "Granulocyte Transfusions",
+      "pdf_page": 16,
+      "offset": 3010,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 16,
+        "offset": 3010
+      },
+      "end_exclusive": {
+        "pdf_page": 17,
+        "offset": 517
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.6",
+      "title": "Scalp Hypothermia During Chemotherapy to Prevent Hair Loss",
+      "pdf_page": 17,
+      "offset": 517,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 17,
+        "offset": 517
+      },
+      "end_exclusive": {
+        "pdf_page": 17,
+        "offset": 1133
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.7",
+      "title": "Blood Transfusions",
+      "pdf_page": 17,
+      "offset": 1133,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 17,
+        "offset": 1133
+      },
+      "end_exclusive": {
+        "pdf_page": 18,
+        "offset": 2862
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.8",
+      "title": "Blood Platelet Transfusions",
+      "pdf_page": 18,
+      "offset": 2862,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 18,
+        "offset": 2862
+      },
+      "end_exclusive": {
+        "pdf_page": 18,
+        "offset": 3151
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.8.1",
+      "title": "Stem Cell Transplantation (RETIRED)",
+      "pdf_page": 18,
+      "offset": 3151,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 18,
+        "offset": 3151
+      },
+      "end_exclusive": {
+        "pdf_page": 18,
+        "offset": 3366
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 18,
+            "text": "Stem Cell Transplantation (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 1,
+            "text": "Stem Cell Transplantation (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 18,
+            "text": "3) Effective January 27, 2016 NCD 110.8.1 is retired and incorporated into NCD 110.23."
+          }
+        ],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.9",
+      "title": "Antigens Prepared for Sublingual Administration",
+      "pdf_page": 18,
+      "offset": 3366,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 18,
+        "offset": 3366
+      },
+      "end_exclusive": {
+        "pdf_page": 19,
+        "offset": 349
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.10",
+      "title": "Intravenous Iron Therapy",
+      "pdf_page": 19,
+      "offset": 349,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 19,
+        "offset": 349
+      },
+      "end_exclusive": {
+        "pdf_page": 19,
+        "offset": 2007
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.11",
+      "title": "Food Allergy Testing and Treatment",
+      "pdf_page": 19,
+      "offset": 2007,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 19,
+        "offset": 2007
+      },
+      "end_exclusive": {
+        "pdf_page": 19,
+        "offset": 2482
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.12",
+      "title": "Challenge Ingestion Food Testing",
+      "pdf_page": 19,
+      "offset": 2482,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 19,
+        "offset": 2482
+      },
+      "end_exclusive": {
+        "pdf_page": 19,
+        "offset": 3156
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.13",
+      "title": "Cytotoxic Food Tests",
+      "pdf_page": 19,
+      "offset": 3156,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 19,
+        "offset": 3156
+      },
+      "end_exclusive": {
+        "pdf_page": 20,
+        "offset": 459
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.14",
+      "title": "Apheresis (Therapeutic Pheresis)",
+      "pdf_page": 20,
+      "offset": 459,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 20,
+        "offset": 459
+      },
+      "end_exclusive": {
+        "pdf_page": 21,
+        "offset": 868
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.15",
+      "title": "Ultrafiltration, Hemoperfusion and Hemofiltration",
+      "pdf_page": 21,
+      "offset": 868,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 21,
+        "offset": 868
+      },
+      "end_exclusive": {
+        "pdf_page": 22,
+        "offset": 2392
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.16",
+      "title": "Nonselective (Random) Transfusions and Living Related Donor Specific Transfusions (DST) in Kidney Transplantation",
+      "pdf_page": 22,
+      "offset": 2392,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 22,
+        "offset": 2392
+      },
+      "end_exclusive": {
+        "pdf_page": 22,
+        "offset": 3309
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.17",
+      "title": "Anti-Cancer Chemotherapy for Colorectal Cancer (RETIRED)",
+      "pdf_page": 22,
+      "offset": 3309,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 22,
+        "offset": 3309
+      },
+      "end_exclusive": {
+        "pdf_page": 23,
+        "offset": 2
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 22,
+            "text": "Anti-Cancer Chemotherapy for Colorectal Cancer (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "Anti-Cancer Chemotherapy for Colorectal Cancer (RETIRED)"
+          }
+        ],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.18",
+      "title": "Aprepitant for Chemotherapy-Induced Emesis A. General",
+      "pdf_page": 23,
+      "offset": 2,
+      "revision_on_page": false,
+      "start": {
+        "pdf_page": 23,
+        "offset": 2
+      },
+      "end_exclusive": {
+        "pdf_page": 24,
+        "offset": 1473
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.19",
+      "title": "Abarelix for the Treatment of Prostate Cancer (RETIRED)",
+      "pdf_page": 24,
+      "offset": 1473,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 24,
+        "offset": 1473
+      },
+      "end_exclusive": {
+        "pdf_page": 24,
+        "offset": 1989
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 24,
+            "text": "Abarelix for the Treatment of Prostate Cancer (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "Abarelix for the Treatment of Prostate Cancer (Effective March 15, 2005) (RETIRED)"
+          }
+        ],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.20",
+      "title": "Blood Brain Barrier Osmotic Disruption for Treatment of Brain Tumors (Effective March 20, 2007)",
+      "pdf_page": 24,
+      "offset": 1989,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 24,
+        "offset": 1989
+      },
+      "end_exclusive": {
+        "pdf_page": 25,
+        "offset": 1553
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.21",
+      "title": "Erythropoiesis Stimulating Agents (ESAs) in Cancer and Related Neoplastic Conditions",
+      "pdf_page": 25,
+      "offset": 1553,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 25,
+        "offset": 1553
+      },
+      "end_exclusive": {
+        "pdf_page": 26,
+        "offset": 2599
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.22",
+      "title": "Autologous Cellular Immunotherapy Treatment (Effective June 30, 2011)",
+      "pdf_page": 26,
+      "offset": 2599,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 26,
+        "offset": 2599
+      },
+      "end_exclusive": {
+        "pdf_page": 28,
+        "offset": 289
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.23",
+      "title": "Stem Cell Transplantation (Formerly 110.8.1) (Various Effective Dates Below)",
+      "pdf_page": 28,
+      "offset": 289,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 28,
+        "offset": 289
+      },
+      "end_exclusive": {
+        "pdf_page": 34,
+        "offset": 2189
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "110.24",
+      "title": "Chimeric Antigen Receptor (CAR) T-cell therapy",
+      "pdf_page": 34,
+      "offset": 2189,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 34,
+        "offset": 2189
+      },
+      "end_exclusive": {
+        "pdf_page": 35,
+        "offset": 2387
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "120",
+      "title": "Infectious Diseases",
+      "pdf_page": 35,
+      "offset": 2387,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 35,
+        "offset": 2387
+      },
+      "end_exclusive": {
+        "pdf_page": 35,
+        "offset": 2466
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "130",
+      "title": "Mental Health",
+      "pdf_page": 35,
+      "offset": 2466,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 35,
+        "offset": 2466
+      },
+      "end_exclusive": {
+        "pdf_page": 35,
+        "offset": 2509
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "130.1",
+      "title": "Inpatient Hospital Stays for the Treatment of Alcoholism",
+      "pdf_page": 35,
+      "offset": 2509,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 35,
+        "offset": 2509
+      },
+      "end_exclusive": {
+        "pdf_page": 37,
+        "offset": 2253
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "130.2",
+      "title": "Outpatient Hospital Services for Treatment of Alcoholism",
+      "pdf_page": 37,
+      "offset": 2253,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 37,
+        "offset": 2253
+      },
+      "end_exclusive": {
+        "pdf_page": 37,
+        "offset": 4118
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "130.3",
+      "title": "Chemical Aversion Therapy for Treatment of Alcoholism",
+      "pdf_page": 37,
+      "offset": 4118,
+      "revision_on_page": false,
+      "start": {
+        "pdf_page": 37,
+        "offset": 4118
+      },
+      "end_exclusive": {
+        "pdf_page": 38,
+        "offset": 2957
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "130.4",
+      "title": "Electrical Aversion Therapy for Treatment of Alcoholism",
+      "pdf_page": 38,
+      "offset": 2957,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 38,
+        "offset": 2957
+      },
+      "end_exclusive": {
+        "pdf_page": 38,
+        "offset": 3529
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "130.5",
+      "title": "Treatment of Alcoholism and Drug Abuse in a Freestanding Clinic",
+      "pdf_page": 38,
+      "offset": 3529,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 38,
+        "offset": 3529
+      },
+      "end_exclusive": {
+        "pdf_page": 39,
+        "offset": 850
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "130.6",
+      "title": "Treatment of Drug Abuse (Chemical Dependency)",
+      "pdf_page": 39,
+      "offset": 850,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 39,
+        "offset": 850
+      },
+      "end_exclusive": {
+        "pdf_page": 39,
+        "offset": 3007
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "130.7",
+      "title": "Withdrawal Treatments for Narcotic Addictions",
+      "pdf_page": 39,
+      "offset": 3007,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 39,
+        "offset": 3007
+      },
+      "end_exclusive": {
+        "pdf_page": 39,
+        "offset": 3824
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "130.8",
+      "title": "Hemodialysis for Treatment of Schizophrenia",
+      "pdf_page": 39,
+      "offset": 3824,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 39,
+        "offset": 3824
+      },
+      "end_exclusive": {
+        "pdf_page": 40,
+        "offset": 232
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "140",
+      "title": "Miscellaneous Surgical Procedures",
+      "pdf_page": 40,
+      "offset": 232,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 40,
+        "offset": 232
+      },
+      "end_exclusive": {
+        "pdf_page": 40,
+        "offset": 295
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "140.1",
+      "title": "Abortion",
+      "pdf_page": 40,
+      "offset": 295,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 40,
+        "offset": 295
+      },
+      "end_exclusive": {
+        "pdf_page": 40,
+        "offset": 840
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "140.2",
+      "title": "Breast Reconstruction Following Mastectomy",
+      "pdf_page": 40,
+      "offset": 840,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 40,
+        "offset": 840
+      },
+      "end_exclusive": {
+        "pdf_page": 40,
+        "offset": 2091
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "140.4",
+      "title": "Plastic Surgery to Correct “Moon Face”",
+      "pdf_page": 40,
+      "offset": 2091,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 40,
+        "offset": 2091
+      },
+      "end_exclusive": {
+        "pdf_page": 41,
+        "offset": 427
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "140.5",
+      "title": "Laser Procedures",
+      "pdf_page": 41,
+      "offset": 427,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 41,
+        "offset": 427
+      },
+      "end_exclusive": {
+        "pdf_page": 41,
+        "offset": 1365
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "140.6",
+      "title": "Wrong Surgical or Other Invasive Procedure Performed on a Patient (Effective January 15, 2009)",
+      "pdf_page": 41,
+      "offset": 1365,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 41,
+        "offset": 1365
+      },
+      "end_exclusive": {
+        "pdf_page": 42,
+        "offset": 1303
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "140.7",
+      "title": "Surgical or Other Invasive Procedure Performed on the Wrong Body Part (Effective January 15, 2009ive Date:  01-15-09; Implementation Date:  JULY 6, 2009 FOR B MACS AND CARRIERS OCTOBER 5, 2009, FOR A MACS, FIs, AND FISS)",
+      "pdf_page": 42,
+      "offset": 1303,
+      "revision_on_page": false,
+      "start": {
+        "pdf_page": 42,
+        "offset": 1303
+      },
+      "end_exclusive": {
+        "pdf_page": 43,
+        "offset": 1445
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "140.8",
+      "title": "Surgical or Other Invasive Procedure Performed on the Wrong Patient (Effective January 15, 2009)",
+      "pdf_page": 43,
+      "offset": 1445,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 43,
+        "offset": 1445
+      },
+      "end_exclusive": {
+        "pdf_page": 44,
+        "offset": 993
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "140.9",
+      "title": "Gender Reassignment Surgery for Gender Dysphoria",
+      "pdf_page": 44,
+      "offset": 993,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 44,
+        "offset": 993
+      },
+      "end_exclusive": {
+        "pdf_page": 44,
+        "offset": 2114
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "150",
+      "title": "Musculoskeletal System",
+      "pdf_page": 44,
+      "offset": 2114,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 44,
+        "offset": 2114
+      },
+      "end_exclusive": {
+        "pdf_page": 44,
+        "offset": 2166
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "150.1",
+      "title": "Manipulation",
+      "pdf_page": 44,
+      "offset": 2166,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 44,
+        "offset": 2166
+      },
+      "end_exclusive": {
+        "pdf_page": 45,
+        "offset": 458
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "150.2",
+      "title": "Osteogenic Stimulator (Various Effective Dates Below)",
+      "pdf_page": 45,
+      "offset": 458,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 45,
+        "offset": 458
+      },
+      "end_exclusive": {
+        "pdf_page": 46,
+        "offset": 3225
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "150.3",
+      "title": "Bone (Mineral) Density Studies (Effective January 1, 2007)",
+      "pdf_page": 46,
+      "offset": 3225,
+      "revision_on_page": false,
+      "start": {
+        "pdf_page": 46,
+        "offset": 3225
+      },
+      "end_exclusive": {
+        "pdf_page": 47,
+        "offset": 350
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "150.5",
+      "title": "Diathermy Treatment",
+      "pdf_page": 47,
+      "offset": 350,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 47,
+        "offset": 350
+      },
+      "end_exclusive": {
+        "pdf_page": 47,
+        "offset": 1148
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "150.6",
+      "title": "Vitamin B12 Injections to Strengthen Tendons, Ligaments, etc., of the Foot",
+      "pdf_page": 47,
+      "offset": 1148,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 47,
+        "offset": 1148
+      },
+      "end_exclusive": {
+        "pdf_page": 47,
+        "offset": 1929
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "150.7",
+      "title": "Prolotherapy, Joint Sclerotherapy, and Ligamentous Injections with Sclerosing Agents",
+      "pdf_page": 47,
+      "offset": 1929,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 47,
+        "offset": 1929
+      },
+      "end_exclusive": {
+        "pdf_page": 47,
+        "offset": 2348
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "150.8",
+      "title": "Fluidized Therapy Dry Heat for Certain Musculoskeletal Disorders",
+      "pdf_page": 47,
+      "offset": 2348,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 47,
+        "offset": 2348
+      },
+      "end_exclusive": {
+        "pdf_page": 48,
+        "offset": 421
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "150.9",
+      "title": "Arthroscopic Lavage and Arthroscopic Debridement for the Osteoarthritic Knee (Effective June 11, 2004)",
+      "pdf_page": 48,
+      "offset": 421,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 48,
+        "offset": 421
+      },
+      "end_exclusive": {
+        "pdf_page": 49,
+        "offset": 780
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "150.10",
+      "title": "Lumbar Artificial Disc Replacement (LADR) (Effective August 14, 2007)",
+      "pdf_page": 49,
+      "offset": 780,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 49,
+        "offset": 780
+      },
+      "end_exclusive": {
+        "pdf_page": 49,
+        "offset": 2769
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "150.11",
+      "title": "Thermal Intradiscal Procedures (TIPs) (Effective September 29, 2008)",
+      "pdf_page": 49,
+      "offset": 2769,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 49,
+        "offset": 2769
+      },
+      "end_exclusive": {
+        "pdf_page": 50,
+        "offset": 2494
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "150.12",
+      "title": "Collagen Meniscus Implant (Effective May 25, 2010)",
+      "pdf_page": 50,
+      "offset": 2494,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 50,
+        "offset": 2494
+      },
+      "end_exclusive": {
+        "pdf_page": 51,
+        "offset": 1736
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "150.13",
+      "title": "Percutaneous Image-guided Lumbar Decompression (PILD) for Lumbar Spinal Stenosis (LSS) (Various Effective Dates Below)",
+      "pdf_page": 51,
+      "offset": 1736,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 51,
+        "offset": 1736
+      },
+      "end_exclusive": {
+        "pdf_page": 57,
+        "offset": 0
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "150.20",
+      "title": "Reserved for Future Use",
+      "pdf_page": 57,
+      "offset": 0,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 57,
+        "offset": 0
+      },
+      "end_exclusive": {
+        "pdf_page": 57,
+        "offset": 44
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160",
+      "title": "Nervous System",
+      "pdf_page": 57,
+      "offset": 44,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 57,
+        "offset": 44
+      },
+      "end_exclusive": {
+        "pdf_page": 57,
+        "offset": 88
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.1",
+      "title": "Induced Lesions of Nerve Tracts",
+      "pdf_page": 57,
+      "offset": 88,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 57,
+        "offset": 88
+      },
+      "end_exclusive": {
+        "pdf_page": 57,
+        "offset": 1116
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.2",
+      "title": "Treatment of Motor Function Disorders with Electric Nerve Stimulation",
+      "pdf_page": 57,
+      "offset": 1116,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 57,
+        "offset": 1116
+      },
+      "end_exclusive": {
+        "pdf_page": 57,
+        "offset": 1963
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.4",
+      "title": "Stereotactic Cingulotomy as a Means of Psychosurgery (RETIRED)",
+      "pdf_page": 57,
+      "offset": 1963,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 57,
+        "offset": 1963
+      },
+      "end_exclusive": {
+        "pdf_page": 58,
+        "offset": 2
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 57,
+            "text": "Stereotactic Cingulotomy as a Means of Psychosurgery (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 3,
+            "text": "Stereotactic Cingulotomy as a Means of Psychosurgery (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 57,
+            "text": " Effective December 18, 2014, NCD 160.4 is retired."
+          }
+        ],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.5",
+      "title": "Stereotaxic Depth Electrode Implantation",
+      "pdf_page": 58,
+      "offset": 2,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 58,
+        "offset": 2
+      },
+      "end_exclusive": {
+        "pdf_page": 58,
+        "offset": 749
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.6",
+      "title": "Carotid Sinus Nerve Stimulator (RETIRED)",
+      "pdf_page": 58,
+      "offset": 749,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 58,
+        "offset": 749
+      },
+      "end_exclusive": {
+        "pdf_page": 58,
+        "offset": 935
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 58,
+            "text": "Carotid Sinus Nerve Stimulator (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 3,
+            "text": "Carotid Sinus Nerve Stimulator (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 58,
+            "text": " Effective December 18, 2014, NCD 160.6 is retired."
+          }
+        ],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.7",
+      "title": "Electrical Nerve Stimulators",
+      "pdf_page": 58,
+      "offset": 935,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 58,
+        "offset": 935
+      },
+      "end_exclusive": {
+        "pdf_page": 60,
+        "offset": 0
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.7.1",
+      "title": "Assessing Patients Suitability for Electrical Nerve Stimulation Therapy",
+      "pdf_page": 60,
+      "offset": 0,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 60,
+        "offset": 0
+      },
+      "end_exclusive": {
+        "pdf_page": 61,
+        "offset": 1631
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.8",
+      "title": "Electroencephalographic Monitoring During Surgical Procedures Involving the Cerebral Vasculature",
+      "pdf_page": 61,
+      "offset": 1631,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 61,
+        "offset": 1631
+      },
+      "end_exclusive": {
+        "pdf_page": 61,
+        "offset": 2657
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.9",
+      "title": "Electroencephalographic (EEG) Monitoring During Open-Heart Surgery (RETIRED)",
+      "pdf_page": 61,
+      "offset": 2657,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 61,
+        "offset": 2657
+      },
+      "end_exclusive": {
+        "pdf_page": 61,
+        "offset": 2880
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 61,
+            "text": "Electroencephalographic (EEG) Monitoring During Open-Heart Surgery (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 3,
+            "text": "Electroencephalographic (EEG) Monitoring During Open-Heart Surgery (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 61,
+            "text": " Effective December 18, 2014, NCD 160.9 is retired."
+          }
+        ],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.10",
+      "title": "Evoked Response Tests",
+      "pdf_page": 61,
+      "offset": 2880,
+      "revision_on_page": false,
+      "start": {
+        "pdf_page": 61,
+        "offset": 2880
+      },
+      "end_exclusive": {
+        "pdf_page": 62,
+        "offset": 330
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.12",
+      "title": "Neuromuscular Electrical Stimulator (NMES)",
+      "pdf_page": 62,
+      "offset": 330,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 62,
+        "offset": 330
+      },
+      "end_exclusive": {
+        "pdf_page": 64,
+        "offset": 244
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.13",
+      "title": "Supplies Used in the Delivery of Transcutaneous Electrical Nerve Stimulation (TENS) and Neuromuscular Electrical Stimulation (NMES)",
+      "pdf_page": 64,
+      "offset": 244,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 64,
+        "offset": 244
+      },
+      "end_exclusive": {
+        "pdf_page": 65,
+        "offset": 735
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.14",
+      "title": "Invasive Intracranial Pressure Monitoring",
+      "pdf_page": 65,
+      "offset": 735,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 65,
+        "offset": 735
+      },
+      "end_exclusive": {
+        "pdf_page": 65,
+        "offset": 1325
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.15",
+      "title": "Electrotherapy for Treatment of Facial Nerve Palsy (Bell’s Palsy)",
+      "pdf_page": 65,
+      "offset": 1325,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 65,
+        "offset": 1325
+      },
+      "end_exclusive": {
+        "pdf_page": 65,
+        "offset": 2098
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.16",
+      "title": "Vertebral Axial Decompression (VAX-D)",
+      "pdf_page": 65,
+      "offset": 2098,
+      "revision_on_page": false,
+      "start": {
+        "pdf_page": 65,
+        "offset": 2098
+      },
+      "end_exclusive": {
+        "pdf_page": 66,
+        "offset": 419
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.17",
+      "title": "L-Dopa",
+      "pdf_page": 66,
+      "offset": 419,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 66,
+        "offset": 419
+      },
+      "end_exclusive": {
+        "pdf_page": 68,
+        "offset": 2
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.18",
+      "title": "Vagus Nerve Stimulation (VNS)",
+      "pdf_page": 68,
+      "offset": 2,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 68,
+        "offset": 2
+      },
+      "end_exclusive": {
+        "pdf_page": 72,
+        "offset": 45
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.19",
+      "title": "Phrenic Nerve Stimulator",
+      "pdf_page": 72,
+      "offset": 45,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 72,
+        "offset": 45
+      },
+      "end_exclusive": {
+        "pdf_page": 72,
+        "offset": 1616
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.20",
+      "title": "Transfer Factor for Treatment of Multiple Sclerosis",
+      "pdf_page": 72,
+      "offset": 1616,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 72,
+        "offset": 1616
+      },
+      "end_exclusive": {
+        "pdf_page": 72,
+        "offset": 1961
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.21",
+      "title": "Telephone Transmission of EEGs",
+      "pdf_page": 72,
+      "offset": 1961,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 72,
+        "offset": 1961
+      },
+      "end_exclusive": {
+        "pdf_page": 73,
+        "offset": 874
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.22",
+      "title": "Ambulatory EEG Monitoring (Retired)",
+      "pdf_page": 73,
+      "offset": 874,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 73,
+        "offset": 874
+      },
+      "end_exclusive": {
+        "pdf_page": 73,
+        "offset": 1319
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 73,
+            "text": "Ambulatory EEG Monitoring (Retired)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 3,
+            "text": "Ambulatory EEG Monitoring (RETIRED)"
+          }
+        ],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.23",
+      "title": "Sensory Nerve Conduction Threshold Tests (sNCTs) (Effective April 1, 2004)",
+      "pdf_page": 73,
+      "offset": 1319,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 73,
+        "offset": 1319
+      },
+      "end_exclusive": {
+        "pdf_page": 74,
+        "offset": 1233
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.24",
+      "title": "Deep Brain Stimulation for Essential Tremor and Parkinson’s Disease",
+      "pdf_page": 74,
+      "offset": 1233,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 74,
+        "offset": 1233
+      },
+      "end_exclusive": {
+        "pdf_page": 76,
+        "offset": 1841
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.25",
+      "title": "Multiple Electroconvulsive Therapy (MECT)",
+      "pdf_page": 76,
+      "offset": 1841,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 76,
+        "offset": 1841
+      },
+      "end_exclusive": {
+        "pdf_page": 77,
+        "offset": 416
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.26",
+      "title": "Cavernous Nerves Electrical Stimulation with Penile Plethysmography - Effective August 24, 2006",
+      "pdf_page": 77,
+      "offset": 416,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 77,
+        "offset": 416
+      },
+      "end_exclusive": {
+        "pdf_page": 77,
+        "offset": 1910
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "160.27",
+      "title": "Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+      "pdf_page": 77,
+      "offset": 1910,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 77,
+        "offset": 1910
+      },
+      "end_exclusive": {
+        "pdf_page": 81,
+        "offset": 0
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "current_policy_presentation_allowed": false
+      }
+    }
+  ],
+  "empty_text_pdf_pages": [],
+  "image_only_pdf_pages": []
+}
