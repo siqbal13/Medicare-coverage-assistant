@@ -43,13 +43,35 @@ site refer to the current live files, which can later differ from the snapshots.
 The body section list includes section 70.2.1, even though it is absent from the
 Part 1 table of contents. Every section records `policy_status`: explicit
 section-specific retirement/removal markings yield `retired`; otherwise it is
-`unknown`, not verified current. Evidence retains the source and PDF page.
-Neither status permits presenting the section as current policy without
-independent verification. Detection is conservative and may miss unrecognized
-wording; no future policy-presenting component may rely on missing markers as
-evidence of currency.
+`unknown`, not verified current. Evidence, explicitly named replacements, and
+source referrals retain the source PDF page. Retired or removed sections must
+never be presented as current policy. Other sections may be quoted as text
+from the CMS manual snapshot dated 2026-12-23, not marked retired and not
+independently verified as current. Detection is conservative and may miss
+unrecognized wording; no component may treat a missing marker as verification
+of currency.
 
 For NCD 280.3, the saved written text is the source for any later answer; link
 to [Part 4 PDF page 106](https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf#page=106)
 for the image-only flowchart. Do not use the flowchart to determine an
 individual's eligibility. No answer generation is implemented here.
+
+## Milestone 2: retrieval comparison
+
+Install the extra local embedding runtime and run the comparison:
+
+```sh
+.venv/bin/python -m pip install -r requirements-retrieval.txt
+.venv/bin/python retrieval.py
+.venv/bin/python -m unittest discover -s tests
+```
+
+The first run downloads the public ONNX embedding model at a pinned revision
+into the ignored `.cache/` directory; inference is local. The output is
+`reports/milestone-2.md` and `reports/milestone-2-results.json`, including
+model-file hashes, chunk provenance, scores, and source status. The report
+describes the chunk sizes and ranking settings. Retrieval results are for
+comparison only; unknown and retired statuses are not eligible for presentation
+as current policy. No generation or individual eligibility decision is made.
+Both strategies attach the section heading to every embedded chunk. Source
+passage text remains separately available with page provenance.

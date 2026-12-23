@@ -1696,6 +1696,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -1716,6 +1719,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -1736,6 +1742,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -1756,6 +1765,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -1776,6 +1788,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -1796,6 +1811,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -1816,6 +1834,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -1836,6 +1857,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -1856,6 +1880,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -1876,6 +1903,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -1896,6 +1926,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -1932,6 +1965,15 @@
             "text": "ntation:04-10-23) Please note section 100.8 has been removed from the NCD Manual and incorporated into NCD 100.1 effective September 24, 201"
           }
         ],
+        "replacements": [
+          {
+            "section_id": "100.1",
+            "pdf_page": 12,
+            "evidence": "section 100.8 has been removed from the NCD Manual and incorporated into NCD 100.1"
+          }
+        ],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
         "current_policy_presentation_allowed": false
       }
     },
@@ -1963,6 +2005,9 @@
             "text": "Implantation of Anti-Gastroesophageal Reflux Device (RETIRED)"
           }
         ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
         "current_policy_presentation_allowed": false
       }
     },
@@ -1983,6 +2028,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2019,6 +2067,15 @@
             "text": "ntation:04-10-23) Please note section 100.11 has been removed from the NCD Manual and incorporated into NCD 100.1 effective September 24, 201"
           }
         ],
+        "replacements": [
+          {
+            "section_id": "100.1",
+            "pdf_page": 12,
+            "evidence": "section 100.11 has been removed from the NCD Manual and incorporated into NCD 100.1"
+          }
+        ],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2039,6 +2096,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2059,6 +2119,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2095,6 +2158,15 @@
             "text": "ntation:04-10-23) Please note section 100.14 has been removed from the NCD Manual and incorporated into NCD 100.1 effective September 24, 201"
           }
         ],
+        "replacements": [
+          {
+            "section_id": "100.1",
+            "pdf_page": 13,
+            "evidence": "section 100.14 has been removed from the NCD Manual and incorporated into NCD 100.1"
+          }
+        ],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2115,6 +2187,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2135,6 +2210,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2155,6 +2233,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2175,6 +2256,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2195,6 +2279,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2215,6 +2302,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2235,6 +2325,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2255,6 +2348,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2275,6 +2371,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2311,6 +2410,15 @@
             "text": "3) Effective January 27, 2016 NCD 110.8.1 is retired and incorporated into NCD 110.23."
           }
         ],
+        "replacements": [
+          {
+            "section_id": "110.23",
+            "pdf_page": 18,
+            "evidence": "NCD 110.8.1 is retired and incorporated into NCD 110.23"
+          }
+        ],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2331,6 +2439,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2351,6 +2462,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2371,6 +2485,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2391,6 +2508,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2411,6 +2531,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2431,6 +2554,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2451,6 +2577,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2471,6 +2600,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2502,6 +2634,9 @@
             "text": "Anti-Cancer Chemotherapy for Colorectal Cancer (RETIRED)"
           }
         ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2522,6 +2657,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2553,6 +2691,9 @@
             "text": "Abarelix for the Treatment of Prostate Cancer (Effective March 15, 2005) (RETIRED)"
           }
         ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2573,6 +2714,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2593,6 +2737,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2613,6 +2760,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2633,6 +2783,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2653,6 +2806,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2673,6 +2829,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2693,6 +2852,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2713,6 +2875,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2733,6 +2898,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2753,6 +2921,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2773,6 +2944,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2793,6 +2967,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2813,6 +2990,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2833,6 +3013,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2853,6 +3036,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2873,6 +3059,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2893,6 +3082,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2913,6 +3105,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2933,6 +3128,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2953,6 +3151,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2973,6 +3174,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -2993,6 +3197,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3013,6 +3220,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3033,6 +3243,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3053,6 +3266,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3073,6 +3289,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3093,6 +3312,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3113,6 +3335,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3133,6 +3358,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3153,6 +3381,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3173,6 +3404,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3193,6 +3427,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3213,6 +3450,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3233,6 +3473,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3253,6 +3496,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3273,6 +3519,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3293,6 +3542,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3313,6 +3565,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3333,6 +3588,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3353,6 +3611,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3373,6 +3634,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3406,9 +3670,12 @@
           {
             "source": "body_text",
             "pdf_page": 57,
-            "text": " Effective December 18, 2014, NCD 160.4 is retired."
+            "text": " Effective December 18, 2014, NCD 160.4 is retired. "
           }
         ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3429,6 +3696,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3465,6 +3735,9 @@
             "text": " Effective December 18, 2014, NCD 160.6 is retired."
           }
         ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3485,6 +3758,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3505,6 +3781,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3525,6 +3804,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3561,6 +3843,9 @@
             "text": " Effective December 18, 2014, NCD 160.9 is retired."
           }
         ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3581,6 +3866,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3601,6 +3889,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3621,6 +3912,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3641,6 +3935,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3661,6 +3958,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3681,6 +3981,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3701,6 +4004,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3721,6 +4027,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3741,6 +4050,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3761,6 +4073,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3781,6 +4096,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3812,6 +4130,9 @@
             "text": "Ambulatory EEG Monitoring (RETIRED)"
           }
         ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3832,6 +4153,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3852,6 +4176,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3872,6 +4199,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3892,6 +4222,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     },
@@ -3912,6 +4245,9 @@
       "policy_status": {
         "value": "unknown",
         "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
         "current_policy_presentation_allowed": false
       }
     }

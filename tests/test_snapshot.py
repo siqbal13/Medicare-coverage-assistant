@@ -41,8 +41,12 @@ class SnapshotTests(unittest.TestCase):
                 self.assertIn("70.2.1", sections)
                 self.assertNotIn("70.2.1", {entry["id"] for entry in analysis["entries"]})
                 self.assertEqual(sections["40.5"]["policy_status"]["value"], "retired")
+                self.assertEqual(sections["40.5"]["policy_status"]["replacements"][0]["section_id"], "100.1")
+                self.assertEqual(sections["20.10"]["policy_status"]["referrals"][0]["publication"], "100-04")
+                self.assertEqual(sections["20.10"]["policy_status"]["referrals"][0]["section_id"], "140")
             if part == 4:
                 self.assertEqual(sections["220.6.2"]["policy_status"]["value"], "retired")
+                self.assertEqual(sections["220.6.2"]["policy_status"]["replacements"][0]["section_id"], "220.6.17")
                 self.assertEqual(sections["280.3"]["policy_status"]["value"], "unknown")
                 self.assertEqual(sections["280.3"]["source_use_constraints"],
                                  {"written_text_only_for_answers": True, "flowchart_pdf_page": 106,

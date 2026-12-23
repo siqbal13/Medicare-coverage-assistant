@@ -1,0 +1,1670 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "model_repository": "qdrant/all-MiniLM-L6-v2-onnx",
+  "model_revision": "d13954661f83248295ba75c1ed411eef3b7b936e",
+  "model_sha256": {
+    "config.json": "1b4d8e2a3988377ed8b519a31d8d31025a25f1c5f8606998e8014111438efcd7",
+    "model.onnx": "bbd7b466f6d58e646fdc2bd5fd67b2f5e93c0b687011bd4548c420f7bd46f0c5",
+    "special_tokens_map.json": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+    "tokenizer.json": "851ca67100d372ca3ae031a6abd168f53489eebfd7d89523f35c5c9b4d372c3c",
+    "tokenizer_config.json": "abda01c8c14c5151ae498aceb30db406d6b91242c394fd88d3b6fd5a63a101e6"
+  },
+  "max_tokens": 160,
+  "fixed_overlap_tokens": 32,
+  "top_k": 5,
+  "similarity": "cosine",
+  "provider": "CPUExecutionProvider",
+  "chunk_counts": {
+    "fixed_overlap": 1997,
+    "section_aware": 2118
+  },
+  "questions": [
+    {
+      "question": "What does the manual say about mobility assistive equipment and wheelchair use in the home?",
+      "fixed_overlap": [
+        {
+          "chunk_id": "part4:280.3:fixed_overlap:12",
+          "part": 4,
+          "section_id": "280.3",
+          "section_title": "Mobility Assistive Equipment (MAE) (Effective May 5, 2005)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": {
+            "written_text_only_for_answers": true,
+            "flowchart_pdf_page": 106,
+            "no_individual_eligibility_decisions": true
+          },
+          "pdf_pages": [
+            104
+          ],
+          "section_char_start": 5865,
+          "section_char_end": 6466,
+          "token_count": 158,
+          "heading": "280.3 - Mobility Assistive Equipment (MAE) (Effective May 5, 2005)",
+          "text": "resolved by the prescription of a cane or \nwalker? \n \na. The cane or walker should be appropriately fitted to the beneficiary for this \nevaluation. \n \nb. Assess the beneficiary’s ability to safely use a cane or walker. \n \n6.  Does the beneficiary’s typical environment support the use of wheelchairs including \nscooters/power-operated vehicles (POVs)? \n \na. Determine whether the beneficiary’s environment will support the use of these types \nof MAE. \n \nb. Keep in mind such factors as physical layout, surfaces, and obstacles, which may \nrender MAE unusable in the beneficiary’s home. \n \n7.  Does the",
+          "embedding_text": "280.3 - Mobility Assistive Equipment (MAE) (Effective May 5, 2005)\nresolved by the prescription of a cane or \nwalker? \n \na. The cane or walker should be appropriately fitted to the beneficiary for this \nevaluation. \n \nb. Assess the beneficiary’s ability to safely use a cane or walker. \n \n6.  Does the beneficiary’s typical environment support the use of wheelchairs including \nscooters/power-operated vehicles (POVs)? \n \na. Determine whether the beneficiary’s environment will support the use of these types \nof MAE. \n \nb. Keep in mind such factors as physical layout, surfaces, and obstacles, which may \nrender MAE unusable in the beneficiary’s home. \n \n7.  Does the",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+          "snapshot_sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+          "score": 0.7112141847610474
+        },
+        {
+          "chunk_id": "part4:280.3:fixed_overlap:15",
+          "part": 4,
+          "section_id": "280.3",
+          "section_title": "Mobility Assistive Equipment (MAE) (Effective May 5, 2005)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": {
+            "written_text_only_for_answers": true,
+            "flowchart_pdf_page": 106,
+            "no_individual_eligibility_decisions": true
+          },
+          "pdf_pages": [
+            104,
+            105
+          ],
+          "section_char_start": 7343,
+          "section_char_end": 7962,
+          "token_count": 158,
+          "heading": "280.3 - Mobility Assistive Equipment (MAE) (Effective May 5, 2005)",
+          "text": "beneficiary’s ability to safely use a manual wheelchair. \n \nNOTE:  If the beneficiary is unable to self-propel a manual wheelchair, and if there is a \ncaregiver who is available, willing, and able to provide assistance, a manual wheelchair may be \nappropriate. \n\n \n8.  Does the beneficiary have sufficient strength and postural stability to operate a POV/scooter? \n \na. A POV is a 3- or 4-wheeled device with tiller steering and limited seat modification \ncapabilities.  The beneficiary must be able to maintain stability and position for adequate \noperation. \n \nb. The beneficiary's home should provide adequate access",
+          "embedding_text": "280.3 - Mobility Assistive Equipment (MAE) (Effective May 5, 2005)\nbeneficiary’s ability to safely use a manual wheelchair. \n \nNOTE:  If the beneficiary is unable to self-propel a manual wheelchair, and if there is a \ncaregiver who is available, willing, and able to provide assistance, a manual wheelchair may be \nappropriate. \n\n \n8.  Does the beneficiary have sufficient strength and postural stability to operate a POV/scooter? \n \na. A POV is a 3- or 4-wheeled device with tiller steering and limited seat modification \ncapabilities.  The beneficiary must be able to maintain stability and position for adequate \noperation. \n \nb. The beneficiary's home should provide adequate access",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+          "snapshot_sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+          "score": 0.6866456866264343
+        },
+        {
+          "chunk_id": "part4:280.3:fixed_overlap:13",
+          "part": 4,
+          "section_id": "280.3",
+          "section_title": "Mobility Assistive Equipment (MAE) (Effective May 5, 2005)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": {
+            "written_text_only_for_answers": true,
+            "flowchart_pdf_page": 106,
+            "no_individual_eligibility_decisions": true
+          },
+          "pdf_pages": [
+            104
+          ],
+          "section_char_start": 6335,
+          "section_char_end": 7000,
+          "token_count": 158,
+          "heading": "280.3 - Mobility Assistive Equipment (MAE) (Effective May 5, 2005)",
+          "text": "such factors as physical layout, surfaces, and obstacles, which may \nrender MAE unusable in the beneficiary’s home. \n \n7.  Does the beneficiary have sufficient upper extremity function to propel a manual wheelchair \nin the home to participate in MRADLs during a typical day?  The manual wheelchair should be \noptimally configured (seating options, wheelbase, device weight, and other appropriate \naccessories) for this determination. \n \na. Limitations of strength, endurance, range of motion, coordination, and absence or \ndeformity in one or both upper extremities are relevant. \n \nb. A beneficiary with sufficient upper extremity function may qualify for a manual",
+          "embedding_text": "280.3 - Mobility Assistive Equipment (MAE) (Effective May 5, 2005)\nsuch factors as physical layout, surfaces, and obstacles, which may \nrender MAE unusable in the beneficiary’s home. \n \n7.  Does the beneficiary have sufficient upper extremity function to propel a manual wheelchair \nin the home to participate in MRADLs during a typical day?  The manual wheelchair should be \noptimally configured (seating options, wheelbase, device weight, and other appropriate \naccessories) for this determination. \n \na. Limitations of strength, endurance, range of motion, coordination, and absence or \ndeformity in one or both upper extremities are relevant. \n \nb. A beneficiary with sufficient upper extremity function may qualify for a manual",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+          "snapshot_sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+          "score": 0.6865514516830444
+        },
+        {
+          "chunk_id": "part4:280.15:fixed_overlap:4",
+          "part": 4,
+          "section_id": "280.15",
+          "section_title": "INDEPENDENCE iBOT 4000 Mobility System (Effective July 27, 2006)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            118,
+            119
+          ],
+          "section_char_start": 1632,
+          "section_char_end": 2336,
+          "token_count": 158,
+          "heading": "280.15 - INDEPENDENCE iBOT 4000 Mobility System (Effective July 27, 2006)",
+          "text": "as a \n\nwheelchair used in the patient’s home that is reasonable and necessary for beneficiaries who \nhave a personal mobility deficit sufficient to impair their participation in mobility-related \nactivities of daily living (MRADL), such as toileting, feeding, dressing, grooming, and bathing in \ncustomary locations in the home.  Determination of the presence of a mobility deficit will use an \nalgorithmic process, as outlined in Chapter 1, Part 4, Section 280.3 of this manual. \n \nC.  Nationally Non-covered Indications \n \nEffective for services performed on and after July 27, 2006, CMS has reviewed the evidence and \nconcludes that the 4-Wheel, Balance, Stair and Remote Functions of the INDEPENDENCE",
+          "embedding_text": "280.15 - INDEPENDENCE iBOT 4000 Mobility System (Effective July 27, 2006)\nas a \n\nwheelchair used in the patient’s home that is reasonable and necessary for beneficiaries who \nhave a personal mobility deficit sufficient to impair their participation in mobility-related \nactivities of daily living (MRADL), such as toileting, feeding, dressing, grooming, and bathing in \ncustomary locations in the home.  Determination of the presence of a mobility deficit will use an \nalgorithmic process, as outlined in Chapter 1, Part 4, Section 280.3 of this manual. \n \nC.  Nationally Non-covered Indications \n \nEffective for services performed on and after July 27, 2006, CMS has reviewed the evidence and \nconcludes that the 4-Wheel, Balance, Stair and Remote Functions of the INDEPENDENCE",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+          "snapshot_sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+          "score": 0.6646023988723755
+        },
+        {
+          "chunk_id": "part4:280.3:fixed_overlap:14",
+          "part": 4,
+          "section_id": "280.3",
+          "section_title": "Mobility Assistive Equipment (MAE) (Effective May 5, 2005)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": {
+            "written_text_only_for_answers": true,
+            "flowchart_pdf_page": 106,
+            "no_individual_eligibility_decisions": true
+          },
+          "pdf_pages": [
+            104
+          ],
+          "section_char_start": 6858,
+          "section_char_end": 7481,
+          "token_count": 158,
+          "heading": "280.3 - Mobility Assistive Equipment (MAE) (Effective May 5, 2005)",
+          "text": "deformity in one or both upper extremities are relevant. \n \nb. A beneficiary with sufficient upper extremity function may qualify for a manual \nwheelchair.  The appropriate type of manual wheelchair, i.e. light weight, etc., should be \ndetermined based on the beneficiary’s physical characteristics and anticipated intensity of use. \n \nc. The beneficiary's home should provide adequate access, maneuvering space and \nsurfaces for the operation of a manual wheelchair. \n \nd. Assess the beneficiary’s ability to safely use a manual wheelchair. \n \nNOTE:  If the beneficiary is unable to self-propel a manual wheelchair, and if",
+          "embedding_text": "280.3 - Mobility Assistive Equipment (MAE) (Effective May 5, 2005)\ndeformity in one or both upper extremities are relevant. \n \nb. A beneficiary with sufficient upper extremity function may qualify for a manual \nwheelchair.  The appropriate type of manual wheelchair, i.e. light weight, etc., should be \ndetermined based on the beneficiary’s physical characteristics and anticipated intensity of use. \n \nc. The beneficiary's home should provide adequate access, maneuvering space and \nsurfaces for the operation of a manual wheelchair. \n \nd. Assess the beneficiary’s ability to safely use a manual wheelchair. \n \nNOTE:  If the beneficiary is unable to self-propel a manual wheelchair, and if",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+          "snapshot_sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+          "score": 0.6608313322067261
+        }
+      ],
+      "section_aware": [
+        {
+          "chunk_id": "part4:280.3:section_aware:13",
+          "part": 4,
+          "section_id": "280.3",
+          "section_title": "Mobility Assistive Equipment (MAE) (Effective May 5, 2005)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": {
+            "written_text_only_for_answers": true,
+            "flowchart_pdf_page": 106,
+            "no_individual_eligibility_decisions": true
+          },
+          "pdf_pages": [
+            104
+          ],
+          "section_char_start": 6087,
+          "section_char_end": 6450,
+          "token_count": 105,
+          "heading": "280.3 - Mobility Assistive Equipment (MAE) (Effective May 5, 2005)",
+          "text": "6.  Does the beneficiary’s typical environment support the use of wheelchairs including \nscooters/power-operated vehicles (POVs)? \n \na. Determine whether the beneficiary’s environment will support the use of these types \nof MAE. \n \nb. Keep in mind such factors as physical layout, surfaces, and obstacles, which may \nrender MAE unusable in the beneficiary’s home.",
+          "embedding_text": "280.3 - Mobility Assistive Equipment (MAE) (Effective May 5, 2005)\n6.  Does the beneficiary’s typical environment support the use of wheelchairs including \nscooters/power-operated vehicles (POVs)? \n \na. Determine whether the beneficiary’s environment will support the use of these types \nof MAE. \n \nb. Keep in mind such factors as physical layout, surfaces, and obstacles, which may \nrender MAE unusable in the beneficiary’s home.",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+          "snapshot_sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+          "score": 0.7184665203094482
+        },
+        {
+          "chunk_id": "part4:280.3:section_aware:15",
+          "part": 4,
+          "section_id": "280.3",
+          "section_title": "Mobility Assistive Equipment (MAE) (Effective May 5, 2005)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": {
+            "written_text_only_for_answers": true,
+            "flowchart_pdf_page": 106,
+            "no_individual_eligibility_decisions": true
+          },
+          "pdf_pages": [
+            104
+          ],
+          "section_char_start": 6918,
+          "section_char_end": 7399,
+          "token_count": 122,
+          "heading": "280.3 - Mobility Assistive Equipment (MAE) (Effective May 5, 2005)",
+          "text": "b. A beneficiary with sufficient upper extremity function may qualify for a manual \nwheelchair.  The appropriate type of manual wheelchair, i.e. light weight, etc., should be \ndetermined based on the beneficiary’s physical characteristics and anticipated intensity of use. \n \nc. The beneficiary's home should provide adequate access, maneuvering space and \nsurfaces for the operation of a manual wheelchair. \n \nd. Assess the beneficiary’s ability to safely use a manual wheelchair.",
+          "embedding_text": "280.3 - Mobility Assistive Equipment (MAE) (Effective May 5, 2005)\nb. A beneficiary with sufficient upper extremity function may qualify for a manual \nwheelchair.  The appropriate type of manual wheelchair, i.e. light weight, etc., should be \ndetermined based on the beneficiary’s physical characteristics and anticipated intensity of use. \n \nc. The beneficiary's home should provide adequate access, maneuvering space and \nsurfaces for the operation of a manual wheelchair. \n \nd. Assess the beneficiary’s ability to safely use a manual wheelchair.",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+          "snapshot_sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+          "score": 0.7075862288475037
+        },
+        {
+          "chunk_id": "part4:280.3:section_aware:18",
+          "part": 4,
+          "section_id": "280.3",
+          "section_title": "Mobility Assistive Equipment (MAE) (Effective May 5, 2005)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": {
+            "written_text_only_for_answers": true,
+            "flowchart_pdf_page": 106,
+            "no_individual_eligibility_decisions": true
+          },
+          "pdf_pages": [
+            105,
+            107
+          ],
+          "section_char_start": 8599,
+          "section_char_end": 9190,
+          "token_count": 147,
+          "heading": "280.3 - Mobility Assistive Equipment (MAE) (Effective May 5, 2005)",
+          "text": "c. The beneficiary's home should provide adequate access, maneuvering space and \nsurfaces for the operation of a power wheelchair. \n \nd. Assess the beneficiary’s ability to safely use a power wheelchair. \n \nNOTE:  If the beneficiary is unable to use a power wheelchair, and if there is a caregiver who is \navailable, willing, and able to provide assistance, a manual wheelchair is appropriate.  A \ncaregiver’s inability to operate a manual wheelchair can be considered in covering a power \nwheelchair so that the caregiver can assist the beneficiary. \n\nC.  Nationally Non-Covered Indications",
+          "embedding_text": "280.3 - Mobility Assistive Equipment (MAE) (Effective May 5, 2005)\nc. The beneficiary's home should provide adequate access, maneuvering space and \nsurfaces for the operation of a power wheelchair. \n \nd. Assess the beneficiary’s ability to safely use a power wheelchair. \n \nNOTE:  If the beneficiary is unable to use a power wheelchair, and if there is a caregiver who is \navailable, willing, and able to provide assistance, a manual wheelchair is appropriate.  A \ncaregiver’s inability to operate a manual wheelchair can be considered in covering a power \nwheelchair so that the caregiver can assist the beneficiary. \n\nC.  Nationally Non-Covered Indications",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+          "snapshot_sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+          "score": 0.6910213232040405
+        },
+        {
+          "chunk_id": "part4:280.15:section_aware:5",
+          "part": 4,
+          "section_id": "280.15",
+          "section_title": "INDEPENDENCE iBOT 4000 Mobility System (Effective July 27, 2006)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            119
+          ],
+          "section_char_start": 1639,
+          "section_char_end": 2153,
+          "token_count": 121,
+          "heading": "280.15 - INDEPENDENCE iBOT 4000 Mobility System (Effective July 27, 2006)",
+          "text": "wheelchair used in the patient’s home that is reasonable and necessary for beneficiaries who \nhave a personal mobility deficit sufficient to impair their participation in mobility-related \nactivities of daily living (MRADL), such as toileting, feeding, dressing, grooming, and bathing in \ncustomary locations in the home.  Determination of the presence of a mobility deficit will use an \nalgorithmic process, as outlined in Chapter 1, Part 4, Section 280.3 of this manual. \n \nC.  Nationally Non-covered Indications",
+          "embedding_text": "280.15 - INDEPENDENCE iBOT 4000 Mobility System (Effective July 27, 2006)\nwheelchair used in the patient’s home that is reasonable and necessary for beneficiaries who \nhave a personal mobility deficit sufficient to impair their participation in mobility-related \nactivities of daily living (MRADL), such as toileting, feeding, dressing, grooming, and bathing in \ncustomary locations in the home.  Determination of the presence of a mobility deficit will use an \nalgorithmic process, as outlined in Chapter 1, Part 4, Section 280.3 of this manual. \n \nC.  Nationally Non-covered Indications",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+          "snapshot_sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+          "score": 0.6690044403076172
+        },
+        {
+          "chunk_id": "part4:280.3:section_aware:12",
+          "part": 4,
+          "section_id": "280.3",
+          "section_title": "Mobility Assistive Equipment (MAE) (Effective May 5, 2005)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": {
+            "written_text_only_for_answers": true,
+            "flowchart_pdf_page": 106,
+            "no_individual_eligibility_decisions": true
+          },
+          "pdf_pages": [
+            104
+          ],
+          "section_char_start": 5509,
+          "section_char_end": 6083,
+          "token_count": 132,
+          "heading": "280.3 - Mobility Assistive Equipment (MAE) (Effective May 5, 2005)",
+          "text": "a. \nSafety considerations include personal risk to the beneficiary as well as risk to \nothers.  The determination of safety may need to occur several times during the process as the \nconsideration focuses on a specific device. \n \nb. A history of unsafe behavior in other venues may be considered. \n \n5.  Can the functional mobility deficit be sufficiently resolved by the prescription of a cane or \nwalker? \n \na. The cane or walker should be appropriately fitted to the beneficiary for this \nevaluation. \n \nb. Assess the beneficiary’s ability to safely use a cane or walker.",
+          "embedding_text": "280.3 - Mobility Assistive Equipment (MAE) (Effective May 5, 2005)\na. \nSafety considerations include personal risk to the beneficiary as well as risk to \nothers.  The determination of safety may need to occur several times during the process as the \nconsideration focuses on a specific device. \n \nb. A history of unsafe behavior in other venues may be considered. \n \n5.  Can the functional mobility deficit be sufficiently resolved by the prescription of a cane or \nwalker? \n \na. The cane or walker should be appropriately fitted to the beneficiary for this \nevaluation. \n \nb. Assess the beneficiary’s ability to safely use a cane or walker.",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+          "snapshot_sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+          "score": 0.6670386791229248
+        }
+      ]
+    },
+    {
+      "question": "What does the manual say about foot exams for diabetic sensory neuropathy and loss of protective sensation?",
+      "fixed_overlap": [
+        {
+          "chunk_id": "part1:70.2.1:fixed_overlap:5",
+          "part": 1,
+          "section_id": "70.2.1",
+          "section_title": "Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            119
+          ],
+          "section_char_start": 1679,
+          "section_char_end": 2343,
+          "token_count": 158,
+          "heading": "70.2.1 - Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+          "text": "LOPS shall be diagnosed through sensory testing with the 5.07 \nmonofilament using established guidelines, such as those developed by the National \nInstitute of Diabetes and Digestive and Kidney Diseases guidelines.  Five sites should be \ntested on the plantar surface of each foot, according to the National Institute of Diabetes \nand Digestive and Kidney Diseases guidelines.  The areas must be tested randomly since \nthe loss of protective sensation may be patchy in distribution, and the patient may get \nclues if the test is done rhythmically.  Heavily callused areas should be avoided.  As \nsuggested by the American Podiatric Medicine Association, an absence",
+          "embedding_text": "70.2.1 - Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)\nLOPS shall be diagnosed through sensory testing with the 5.07 \nmonofilament using established guidelines, such as those developed by the National \nInstitute of Diabetes and Digestive and Kidney Diseases guidelines.  Five sites should be \ntested on the plantar surface of each foot, according to the National Institute of Diabetes \nand Digestive and Kidney Diseases guidelines.  The areas must be tested randomly since \nthe loss of protective sensation may be patchy in distribution, and the patient may get \nclues if the test is done rhythmically.  Heavily callused areas should be avoided.  As \nsuggested by the American Podiatric Medicine Association, an absence",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+          "snapshot_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+          "score": 0.816056489944458
+        },
+        {
+          "chunk_id": "part1:70.2.1:fixed_overlap:7",
+          "part": 1,
+          "section_id": "70.2.1",
+          "section_title": "Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            119
+          ],
+          "section_char_start": 2614,
+          "section_char_end": 3196,
+          "token_count": 156,
+          "heading": "70.2.1 - Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+          "text": "history, and \n \n2.  A physical examination that must consist of at least the following elements: \n \n• Visual inspection of forefoot and hindfoot (including toe web spaces); \n• Evaluation of protective sensation; \n• Evaluation of foot structure and biomechanics; \n• Evaluation of vascular status and skin integrity; \n• Evaluation of the need for special footwear; and \n \n3  Patient education. \n \nA.  Treatment includes, but is not limited to:  \n \n• Local care of superficial wounds; \n• Debridement of corns and calluses; and  \n• Trimming and debridement of nails. \n \nThe diagnosis of",
+          "embedding_text": "70.2.1 - Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)\nhistory, and \n \n2.  A physical examination that must consist of at least the following elements: \n \n• Visual inspection of forefoot and hindfoot (including toe web spaces); \n• Evaluation of protective sensation; \n• Evaluation of foot structure and biomechanics; \n• Evaluation of vascular status and skin integrity; \n• Evaluation of the need for special footwear; and \n \n3  Patient education. \n \nA.  Treatment includes, but is not limited to:  \n \n• Local care of superficial wounds; \n• Debridement of corns and calluses; and  \n• Trimming and debridement of nails. \n \nThe diagnosis of",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+          "snapshot_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+          "score": 0.8108784556388855
+        },
+        {
+          "chunk_id": "part1:70.2.1:fixed_overlap:6",
+          "part": 1,
+          "section_id": "70.2.1",
+          "section_title": "Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            119
+          ],
+          "section_char_start": 2178,
+          "section_char_end": 2784,
+          "token_count": 158,
+          "heading": "70.2.1 - Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+          "text": "may get \nclues if the test is done rhythmically.  Heavily callused areas should be avoided.  As \nsuggested by the American Podiatric Medicine Association, an absence of sensation at \ntwo or more sites out of 5 tested on either foot when tested with the 5.07 Semmes-\nWeinstein monofilament must be present and documented to diagnose peripheral \nneuropathy with loss of protective sensation. \n \nThe examination includes: \n \n1.  A patient history, and \n \n2.  A physical examination that must consist of at least the following elements: \n \n• Visual inspection of forefoot and hindfoot (including toe web spaces",
+          "embedding_text": "70.2.1 - Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)\nmay get \nclues if the test is done rhythmically.  Heavily callused areas should be avoided.  As \nsuggested by the American Podiatric Medicine Association, an absence of sensation at \ntwo or more sites out of 5 tested on either foot when tested with the 5.07 Semmes-\nWeinstein monofilament must be present and documented to diagnose peripheral \nneuropathy with loss of protective sensation. \n \nThe examination includes: \n \n1.  A patient history, and \n \n2.  A physical examination that must consist of at least the following elements: \n \n• Visual inspection of forefoot and hindfoot (including toe web spaces",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+          "snapshot_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+          "score": 0.8095914125442505
+        },
+        {
+          "chunk_id": "part1:70.2.1:fixed_overlap:4",
+          "part": 1,
+          "section_id": "70.2.1",
+          "section_title": "Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            119
+          ],
+          "section_char_start": 1229,
+          "section_char_end": 1851,
+          "token_count": 158,
+          "heading": "70.2.1 - Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+          "text": "complications that typically afflict \ndiabetics with the disease. \n \nEffective for services furnished on or after July 1, 2002, Medicare covers, as a physician \nservice, an evaluation (examination and treatment) of the feet no more often than every \nsix months for individuals with a documented diagnosis of diabetic sensory neuropathy \nand LOPS, as long as the beneficiary has not seen a foot care specialist for some other \nreason in the interim.  LOPS shall be diagnosed through sensory testing with the 5.07 \nmonofilament using established guidelines, such as those developed by the National \nInstitute of Diabetes and",
+          "embedding_text": "70.2.1 - Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)\ncomplications that typically afflict \ndiabetics with the disease. \n \nEffective for services furnished on or after July 1, 2002, Medicare covers, as a physician \nservice, an evaluation (examination and treatment) of the feet no more often than every \nsix months for individuals with a documented diagnosis of diabetic sensory neuropathy \nand LOPS, as long as the beneficiary has not seen a foot care specialist for some other \nreason in the interim.  LOPS shall be diagnosed through sensory testing with the 5.07 \nmonofilament using established guidelines, such as those developed by the National \nInstitute of Diabetes and",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+          "snapshot_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+          "score": 0.7928088307380676
+        },
+        {
+          "chunk_id": "part1:70.2.1:fixed_overlap:3",
+          "part": 1,
+          "section_id": "70.2.1",
+          "section_title": "Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            118,
+            119
+          ],
+          "section_char_start": 828,
+          "section_char_end": 1398,
+          "token_count": 158,
+          "heading": "70.2.1 - Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+          "text": "the reduction in autonomic nerve functions may also \ninhibit wound healing. \n \n\nDiabetic sensory neuropathy with LOPS is a localized illness of the feet and falls within \nthe regulation’s exception to the general exclusionary rule (see 42 CFR 411.15(l)(1)(i)).  \nFoot exams for people with diabetic sensory neuropathy with LOPS are reasonable and \nnecessary to allow for early intervention in serious complications that typically afflict \ndiabetics with the disease. \n \nEffective for services furnished on or after July 1, 2002, Medicare covers, as a physician \nservice,",
+          "embedding_text": "70.2.1 - Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)\nthe reduction in autonomic nerve functions may also \ninhibit wound healing. \n \n\nDiabetic sensory neuropathy with LOPS is a localized illness of the feet and falls within \nthe regulation’s exception to the general exclusionary rule (see 42 CFR 411.15(l)(1)(i)).  \nFoot exams for people with diabetic sensory neuropathy with LOPS are reasonable and \nnecessary to allow for early intervention in serious complications that typically afflict \ndiabetics with the disease. \n \nEffective for services furnished on or after July 1, 2002, Medicare covers, as a physician \nservice,",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+          "snapshot_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+          "score": 0.7762792706489563
+        }
+      ],
+      "section_aware": [
+        {
+          "chunk_id": "part1:70.2.1:section_aware:8",
+          "part": 1,
+          "section_id": "70.2.1",
+          "section_title": "Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            119
+          ],
+          "section_char_start": 2571,
+          "section_char_end": 3055,
+          "token_count": 130,
+          "heading": "70.2.1 - Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+          "text": "The examination includes: \n \n1.  A patient history, and \n \n2.  A physical examination that must consist of at least the following elements: \n \n• Visual inspection of forefoot and hindfoot (including toe web spaces); \n• Evaluation of protective sensation; \n• Evaluation of foot structure and biomechanics; \n• Evaluation of vascular status and skin integrity; \n• Evaluation of the need for special footwear; and \n \n3  Patient education. \n \nA.  Treatment includes, but is not limited to:",
+          "embedding_text": "70.2.1 - Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)\nThe examination includes: \n \n1.  A patient history, and \n \n2.  A physical examination that must consist of at least the following elements: \n \n• Visual inspection of forefoot and hindfoot (including toe web spaces); \n• Evaluation of protective sensation; \n• Evaluation of foot structure and biomechanics; \n• Evaluation of vascular status and skin integrity; \n• Evaluation of the need for special footwear; and \n \n3  Patient education. \n \nA.  Treatment includes, but is not limited to:",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+          "snapshot_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+          "score": 0.8568084836006165
+        },
+        {
+          "chunk_id": "part1:70.2.1:section_aware:5",
+          "part": 1,
+          "section_id": "70.2.1",
+          "section_title": "Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            119
+          ],
+          "section_char_start": 1298,
+          "section_char_end": 1923,
+          "token_count": 158,
+          "heading": "70.2.1 - Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+          "text": "Effective for services furnished on or after July 1, 2002, Medicare covers, as a physician \nservice, an evaluation (examination and treatment) of the feet no more often than every \nsix months for individuals with a documented diagnosis of diabetic sensory neuropathy \nand LOPS, as long as the beneficiary has not seen a foot care specialist for some other \nreason in the interim.  LOPS shall be diagnosed through sensory testing with the 5.07 \nmonofilament using established guidelines, such as those developed by the National \nInstitute of Diabetes and Digestive and Kidney Diseases guidelines.  Five sites should be \ntested",
+          "embedding_text": "70.2.1 - Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)\nEffective for services furnished on or after July 1, 2002, Medicare covers, as a physician \nservice, an evaluation (examination and treatment) of the feet no more often than every \nsix months for individuals with a documented diagnosis of diabetic sensory neuropathy \nand LOPS, as long as the beneficiary has not seen a foot care specialist for some other \nreason in the interim.  LOPS shall be diagnosed through sensory testing with the 5.07 \nmonofilament using established guidelines, such as those developed by the National \nInstitute of Diabetes and Digestive and Kidney Diseases guidelines.  Five sites should be \ntested",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+          "snapshot_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+          "score": 0.8174282908439636
+        },
+        {
+          "chunk_id": "part1:70.2.1:section_aware:6",
+          "part": 1,
+          "section_id": "70.2.1",
+          "section_title": "Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            119
+          ],
+          "section_char_start": 1924,
+          "section_char_end": 2532,
+          "token_count": 158,
+          "heading": "70.2.1 - Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+          "text": "on the plantar surface of each foot, according to the National Institute of Diabetes \nand Digestive and Kidney Diseases guidelines.  The areas must be tested randomly since \nthe loss of protective sensation may be patchy in distribution, and the patient may get \nclues if the test is done rhythmically.  Heavily callused areas should be avoided.  As \nsuggested by the American Podiatric Medicine Association, an absence of sensation at \ntwo or more sites out of 5 tested on either foot when tested with the 5.07 Semmes-\nWeinstein monofilament must be present and documented to diagnose peripheral \nneuropathy",
+          "embedding_text": "70.2.1 - Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)\non the plantar surface of each foot, according to the National Institute of Diabetes \nand Digestive and Kidney Diseases guidelines.  The areas must be tested randomly since \nthe loss of protective sensation may be patchy in distribution, and the patient may get \nclues if the test is done rhythmically.  Heavily callused areas should be avoided.  As \nsuggested by the American Podiatric Medicine Association, an absence of sensation at \ntwo or more sites out of 5 tested on either foot when tested with the 5.07 Semmes-\nWeinstein monofilament must be present and documented to diagnose peripheral \nneuropathy",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+          "snapshot_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+          "score": 0.7876196503639221
+        },
+        {
+          "chunk_id": "part1:70.2.1:section_aware:2",
+          "part": 1,
+          "section_id": "70.2.1",
+          "section_title": "Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            118
+          ],
+          "section_char_start": 198,
+          "section_char_end": 818,
+          "token_count": 158,
+          "heading": "70.2.1 - Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+          "text": "Presently, peripheral neuropathy, or diabetic sensory neuropathy, is the most common \nfactor leading to amputation in people with diabetes.  In diabetes, sensory neuropathy is \nan anatomically diffuse process primarily affecting sensory and autonomic fibers; \nhowever, distal motor findings may be present in advanced cases.  Long nerves are \naffected first, with symptoms typically beginning insidiously in the toes and then \nadvancing proximally.  This leads to loss of protective sensation (LOPS), whereby a \nperson is unable to feel minor trauma from mechanical, thermal, or chemical sources.  \nWhen foot lesions are",
+          "embedding_text": "70.2.1 - Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)\nPresently, peripheral neuropathy, or diabetic sensory neuropathy, is the most common \nfactor leading to amputation in people with diabetes.  In diabetes, sensory neuropathy is \nan anatomically diffuse process primarily affecting sensory and autonomic fibers; \nhowever, distal motor findings may be present in advanced cases.  Long nerves are \naffected first, with symptoms typically beginning insidiously in the toes and then \nadvancing proximally.  This leads to loss of protective sensation (LOPS), whereby a \nperson is unable to feel minor trauma from mechanical, thermal, or chemical sources.  \nWhen foot lesions are",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+          "snapshot_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+          "score": 0.7602755427360535
+        },
+        {
+          "chunk_id": "part1:70.2.1:section_aware:4",
+          "part": 1,
+          "section_id": "70.2.1",
+          "section_title": "Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            119
+          ],
+          "section_char_start": 908,
+          "section_char_end": 1294,
+          "token_count": 124,
+          "heading": "70.2.1 - Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+          "text": "Diabetic sensory neuropathy with LOPS is a localized illness of the feet and falls within \nthe regulation’s exception to the general exclusionary rule (see 42 CFR 411.15(l)(1)(i)).  \nFoot exams for people with diabetic sensory neuropathy with LOPS are reasonable and \nnecessary to allow for early intervention in serious complications that typically afflict \ndiabetics with the disease.",
+          "embedding_text": "70.2.1 - Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)\nDiabetic sensory neuropathy with LOPS is a localized illness of the feet and falls within \nthe regulation’s exception to the general exclusionary rule (see 42 CFR 411.15(l)(1)(i)).  \nFoot exams for people with diabetic sensory neuropathy with LOPS are reasonable and \nnecessary to allow for early intervention in serious complications that typically afflict \ndiabetics with the disease.",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+          "snapshot_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+          "score": 0.7480436563491821
+        }
+      ]
+    },
+    {
+      "question": "What does the manual say about acupuncture for chronic low back pain?",
+      "fixed_overlap": [
+        {
+          "chunk_id": "part1:30.3:fixed_overlap:1",
+          "part": 1,
+          "section_id": "30.3",
+          "section_title": "Acupuncture",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            103
+          ],
+          "section_char_start": 0,
+          "section_char_end": 532,
+          "token_count": 158,
+          "heading": "30.3 - Acupuncture",
+          "text": "30.3 - Acupuncture \n(Rev. 10337, Issued: 08-27-20, Effective: 01-21-20, Implementation: 06-24 - 20 - A/B \nMACs; 10-05-20-SSM Edits; 01- 04-21 - BR 13 CWF only) \n \nA. General \nAcupuncture is the selection and manipulation of specific acupuncture points by a \nvariety of needling and non-needling techniques. \nB. Nationally Covered Indications \nEffective for claims with dates of service on and after January 21, 2020, \nacupuncture is only covered for chronic low back pain under section 1862(a)(1)(A) \nof the Social Security Act (the",
+          "embedding_text": "30.3 - Acupuncture\n30.3 - Acupuncture \n(Rev. 10337, Issued: 08-27-20, Effective: 01-21-20, Implementation: 06-24 - 20 - A/B \nMACs; 10-05-20-SSM Edits; 01- 04-21 - BR 13 CWF only) \n \nA. General \nAcupuncture is the selection and manipulation of specific acupuncture points by a \nvariety of needling and non-needling techniques. \nB. Nationally Covered Indications \nEffective for claims with dates of service on and after January 21, 2020, \nacupuncture is only covered for chronic low back pain under section 1862(a)(1)(A) \nof the Social Security Act (the",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+          "snapshot_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+          "score": 0.75933438539505
+        },
+        {
+          "chunk_id": "part1:30.3.3:fixed_overlap:1",
+          "part": 1,
+          "section_id": "30.3.3",
+          "section_title": "Acupuncture for Chronic Lower Back Pain (cLBP)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            105
+          ],
+          "section_char_start": 0,
+          "section_char_end": 474,
+          "token_count": 158,
+          "heading": "30.3.3 - Acupuncture for Chronic Lower Back Pain (cLBP)",
+          "text": "30.3.3 – Acupuncture for Chronic Lower Back Pain (cLBP) \n(Rev. 10337, Issued: 08-27-20, Effective: 01-21-20, Implementation: 06-24 - 20 - A/B \nMACs; 10-05-20-SSM Edits; 01- 04-21 - BR 13 CWF only) \nA.  General \nAcupuncture is the selection and manipulation of specific acupuncture points by a \nvariety of needling and non-needling techniques. \nB. Nationally Covered Indications \nEffective for services performed on or after January, 21, 2020, CMS will cover \nacupuncture for",
+          "embedding_text": "30.3.3 - Acupuncture for Chronic Lower Back Pain (cLBP)\n30.3.3 – Acupuncture for Chronic Lower Back Pain (cLBP) \n(Rev. 10337, Issued: 08-27-20, Effective: 01-21-20, Implementation: 06-24 - 20 - A/B \nMACs; 10-05-20-SSM Edits; 01- 04-21 - BR 13 CWF only) \nA.  General \nAcupuncture is the selection and manipulation of specific acupuncture points by a \nvariety of needling and non-needling techniques. \nB. Nationally Covered Indications \nEffective for services performed on or after January, 21, 2020, CMS will cover \nacupuncture for",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+          "snapshot_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+          "score": 0.7380460500717163
+        },
+        {
+          "chunk_id": "part1:30.3.3:fixed_overlap:2",
+          "part": 1,
+          "section_id": "30.3.3",
+          "section_title": "Acupuncture for Chronic Lower Back Pain (cLBP)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            105,
+            106
+          ],
+          "section_char_start": 321,
+          "section_char_end": 947,
+          "token_count": 158,
+          "heading": "30.3.3 - Acupuncture for Chronic Lower Back Pain (cLBP)",
+          "text": "-needling techniques. \nB. Nationally Covered Indications \nEffective for services performed on or after January, 21, 2020, CMS will cover \nacupuncture for Medicare patients with chronic Lower Back Pain (cLBP.) Up to 12 \nvisits in 90 days are covered for Medicare beneficiaries under the following \ncircumstance: \n \n• \nFor the purpose of this decision, cLBP is defined as: \n \no Lasting 12 weeks or longer; \no nonspecific, in that it has no identifiable systemic cause (i.e., not \nassociated with metastatic, inflammatory, infectious, etc. disease); \n\no not associated with surgery; and, \no not associated with pregnancy. \n \n• An",
+          "embedding_text": "30.3.3 - Acupuncture for Chronic Lower Back Pain (cLBP)\n-needling techniques. \nB. Nationally Covered Indications \nEffective for services performed on or after January, 21, 2020, CMS will cover \nacupuncture for Medicare patients with chronic Lower Back Pain (cLBP.) Up to 12 \nvisits in 90 days are covered for Medicare beneficiaries under the following \ncircumstance: \n \n• \nFor the purpose of this decision, cLBP is defined as: \n \no Lasting 12 weeks or longer; \no nonspecific, in that it has no identifiable systemic cause (i.e., not \nassociated with metastatic, inflammatory, infectious, etc. disease); \n\no not associated with surgery; and, \no not associated with pregnancy. \n \n• An",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+          "snapshot_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+          "score": 0.7159895896911621
+        },
+        {
+          "chunk_id": "part1:30.3.3:fixed_overlap:3",
+          "part": 1,
+          "section_id": "30.3.3",
+          "section_title": "Acupuncture for Chronic Lower Back Pain (cLBP)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            105,
+            106
+          ],
+          "section_char_start": 792,
+          "section_char_end": 1462,
+          "token_count": 158,
+          "heading": "30.3.3 - Acupuncture for Chronic Lower Back Pain (cLBP)",
+          "text": ", not \nassociated with metastatic, inflammatory, infectious, etc. disease); \n\no not associated with surgery; and, \no not associated with pregnancy. \n \n• An additional 8 sessions will be covered for those patients demonstrating an \nimprovement.  \n \n• \nNo more than 20 acupuncture treatments may be administered annually.  \n \n• Treatment must be discontinued if the patient is not improving or is regressing. \nPhysicians (as defined in 1861(r)(1) of the Social Security Act (the Act) may furnish \nacupuncture in accordance with applicable state requirements. \nPhysician assistants (PAs), nurse practitioners (NPs)/clinical nurse specialists \n(CNSs) (as identified in 1861(",
+          "embedding_text": "30.3.3 - Acupuncture for Chronic Lower Back Pain (cLBP)\n, not \nassociated with metastatic, inflammatory, infectious, etc. disease); \n\no not associated with surgery; and, \no not associated with pregnancy. \n \n• An additional 8 sessions will be covered for those patients demonstrating an \nimprovement.  \n \n• \nNo more than 20 acupuncture treatments may be administered annually.  \n \n• Treatment must be discontinued if the patient is not improving or is regressing. \nPhysicians (as defined in 1861(r)(1) of the Social Security Act (the Act) may furnish \nacupuncture in accordance with applicable state requirements. \nPhysician assistants (PAs), nurse practitioners (NPs)/clinical nurse specialists \n(CNSs) (as identified in 1861(",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+          "snapshot_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+          "score": 0.7151390314102173
+        },
+        {
+          "chunk_id": "part1:30.3.3:fixed_overlap:4",
+          "part": 1,
+          "section_id": "30.3.3",
+          "section_title": "Acupuncture for Chronic Lower Back Pain (cLBP)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            106
+          ],
+          "section_char_start": 1302,
+          "section_char_end": 1925,
+          "token_count": 158,
+          "heading": "30.3.3 - Acupuncture for Chronic Lower Back Pain (cLBP)",
+          "text": "accordance with applicable state requirements. \nPhysician assistants (PAs), nurse practitioners (NPs)/clinical nurse specialists \n(CNSs) (as identified in 1861(aa)(5) of the Act), and auxiliary personnel may \nfurnish acupuncture if they meet all applicable state requirements and have: \n• \na masters or doctoral level degree in acupuncture or Oriental Medicine from a \nschool accredited by the Accreditation Commission on Acupuncture and Oriental \nMedicine (ACAOM); and, \n \n• \na current, full, active, and unrestricted license to practice acupuncture in a State, \nTerritory, or Commonwealth (i.e. Puerto Rico) of the United",
+          "embedding_text": "30.3.3 - Acupuncture for Chronic Lower Back Pain (cLBP)\naccordance with applicable state requirements. \nPhysician assistants (PAs), nurse practitioners (NPs)/clinical nurse specialists \n(CNSs) (as identified in 1861(aa)(5) of the Act), and auxiliary personnel may \nfurnish acupuncture if they meet all applicable state requirements and have: \n• \na masters or doctoral level degree in acupuncture or Oriental Medicine from a \nschool accredited by the Accreditation Commission on Acupuncture and Oriental \nMedicine (ACAOM); and, \n \n• \na current, full, active, and unrestricted license to practice acupuncture in a State, \nTerritory, or Commonwealth (i.e. Puerto Rico) of the United",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+          "snapshot_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+          "score": 0.7082703709602356
+        }
+      ],
+      "section_aware": [
+        {
+          "chunk_id": "part1:30.3.3:section_aware:5",
+          "part": 1,
+          "section_id": "30.3.3",
+          "section_title": "Acupuncture for Chronic Lower Back Pain (cLBP)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            106
+          ],
+          "section_char_start": 1750,
+          "section_char_end": 1772,
+          "token_count": 29,
+          "heading": "30.3.3 - Acupuncture for Chronic Lower Back Pain (cLBP)",
+          "text": "Medicine (ACAOM); and,",
+          "embedding_text": "30.3.3 - Acupuncture for Chronic Lower Back Pain (cLBP)\nMedicine (ACAOM); and,",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+          "snapshot_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+          "score": 0.774316668510437
+        },
+        {
+          "chunk_id": "part1:30.3.3:section_aware:3",
+          "part": 1,
+          "section_id": "30.3.3",
+          "section_title": "Acupuncture for Chronic Lower Back Pain (cLBP)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            105,
+            106
+          ],
+          "section_char_start": 635,
+          "section_char_end": 1111,
+          "token_count": 121,
+          "heading": "30.3.3 - Acupuncture for Chronic Lower Back Pain (cLBP)",
+          "text": "• \nFor the purpose of this decision, cLBP is defined as: \n \no Lasting 12 weeks or longer; \no nonspecific, in that it has no identifiable systemic cause (i.e., not \nassociated with metastatic, inflammatory, infectious, etc. disease); \n\no not associated with surgery; and, \no not associated with pregnancy. \n \n• An additional 8 sessions will be covered for those patients demonstrating an \nimprovement.  \n \n• \nNo more than 20 acupuncture treatments may be administered annually.",
+          "embedding_text": "30.3.3 - Acupuncture for Chronic Lower Back Pain (cLBP)\n• \nFor the purpose of this decision, cLBP is defined as: \n \no Lasting 12 weeks or longer; \no nonspecific, in that it has no identifiable systemic cause (i.e., not \nassociated with metastatic, inflammatory, infectious, etc. disease); \n\no not associated with surgery; and, \no not associated with pregnancy. \n \n• An additional 8 sessions will be covered for those patients demonstrating an \nimprovement.  \n \n• \nNo more than 20 acupuncture treatments may be administered annually.",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+          "snapshot_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+          "score": 0.7644484639167786
+        },
+        {
+          "chunk_id": "part1:30.3:section_aware:2",
+          "part": 1,
+          "section_id": "30.3",
+          "section_title": "Acupuncture",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            103
+          ],
+          "section_char_start": 163,
+          "section_char_end": 661,
+          "token_count": 116,
+          "heading": "30.3 - Acupuncture",
+          "text": "A. General \nAcupuncture is the selection and manipulation of specific acupuncture points by a \nvariety of needling and non-needling techniques. \nB. Nationally Covered Indications \nEffective for claims with dates of service on and after January 21, 2020, \nacupuncture is only covered for chronic low back pain under section 1862(a)(1)(A) \nof the Social Security Act (the Act). See National Coverage Determination section \n30.3.3 for specific coverage criteria. \nC. Nationally Non-Covered Indications",
+          "embedding_text": "30.3 - Acupuncture\nA. General \nAcupuncture is the selection and manipulation of specific acupuncture points by a \nvariety of needling and non-needling techniques. \nB. Nationally Covered Indications \nEffective for claims with dates of service on and after January 21, 2020, \nacupuncture is only covered for chronic low back pain under section 1862(a)(1)(A) \nof the Social Security Act (the Act). See National Coverage Determination section \n30.3.3 for specific coverage criteria. \nC. Nationally Non-Covered Indications",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+          "snapshot_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+          "score": 0.763860285282135
+        },
+        {
+          "chunk_id": "part1:30.3.3:section_aware:1",
+          "part": 1,
+          "section_id": "30.3.3",
+          "section_title": "Acupuncture for Chronic Lower Back Pain (cLBP)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            105
+          ],
+          "section_char_start": 0,
+          "section_char_end": 474,
+          "token_count": 158,
+          "heading": "30.3.3 - Acupuncture for Chronic Lower Back Pain (cLBP)",
+          "text": "30.3.3 – Acupuncture for Chronic Lower Back Pain (cLBP) \n(Rev. 10337, Issued: 08-27-20, Effective: 01-21-20, Implementation: 06-24 - 20 - A/B \nMACs; 10-05-20-SSM Edits; 01- 04-21 - BR 13 CWF only) \nA.  General \nAcupuncture is the selection and manipulation of specific acupuncture points by a \nvariety of needling and non-needling techniques. \nB. Nationally Covered Indications \nEffective for services performed on or after January, 21, 2020, CMS will cover \nacupuncture for",
+          "embedding_text": "30.3.3 - Acupuncture for Chronic Lower Back Pain (cLBP)\n30.3.3 – Acupuncture for Chronic Lower Back Pain (cLBP) \n(Rev. 10337, Issued: 08-27-20, Effective: 01-21-20, Implementation: 06-24 - 20 - A/B \nMACs; 10-05-20-SSM Edits; 01- 04-21 - BR 13 CWF only) \nA.  General \nAcupuncture is the selection and manipulation of specific acupuncture points by a \nvariety of needling and non-needling techniques. \nB. Nationally Covered Indications \nEffective for services performed on or after January, 21, 2020, CMS will cover \nacupuncture for",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+          "snapshot_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+          "score": 0.7380460500717163
+        },
+        {
+          "chunk_id": "part1:30.3.3:section_aware:4",
+          "part": 1,
+          "section_id": "30.3.3",
+          "section_title": "Acupuncture for Chronic Lower Back Pain (cLBP)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            106
+          ],
+          "section_char_start": 1116,
+          "section_char_end": 1748,
+          "token_count": 158,
+          "heading": "30.3.3 - Acupuncture for Chronic Lower Back Pain (cLBP)",
+          "text": "• Treatment must be discontinued if the patient is not improving or is regressing. \nPhysicians (as defined in 1861(r)(1) of the Social Security Act (the Act) may furnish \nacupuncture in accordance with applicable state requirements. \nPhysician assistants (PAs), nurse practitioners (NPs)/clinical nurse specialists \n(CNSs) (as identified in 1861(aa)(5) of the Act), and auxiliary personnel may \nfurnish acupuncture if they meet all applicable state requirements and have: \n• \na masters or doctoral level degree in acupuncture or Oriental Medicine from a \nschool accredited by the Accreditation Commission on Acupuncture and Oriental",
+          "embedding_text": "30.3.3 - Acupuncture for Chronic Lower Back Pain (cLBP)\n• Treatment must be discontinued if the patient is not improving or is regressing. \nPhysicians (as defined in 1861(r)(1) of the Social Security Act (the Act) may furnish \nacupuncture in accordance with applicable state requirements. \nPhysician assistants (PAs), nurse practitioners (NPs)/clinical nurse specialists \n(CNSs) (as identified in 1861(aa)(5) of the Act), and auxiliary personnel may \nfurnish acupuncture if they meet all applicable state requirements and have: \n• \na masters or doctoral level degree in acupuncture or Oriental Medicine from a \nschool accredited by the Accreditation Commission on Acupuncture and Oriental",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+          "snapshot_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+          "score": 0.7315922975540161
+        }
+      ]
+    },
+    {
+      "question": "What does the manual say about transcutaneous electrical nerve stimulation for chronic low back pain?",
+      "fixed_overlap": [
+        {
+          "chunk_id": "part2:160.27:fixed_overlap:3",
+          "part": 2,
+          "section_id": "160.27",
+          "section_title": "Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            78
+          ],
+          "section_char_start": 903,
+          "section_char_end": 1540,
+          "token_count": 158,
+          "heading": "160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "text": ", through metastatic spread to \nthe spine or pelvis, may elicit pain in the lower back as a symptom; and certain \nsystemic diseases such as rheumatoid arthritis and multiple sclerosis manifest \nmany debilitating symptoms of which low back pain is not the primary focus. \n \nB. Nationally Covered Indications \n \nEffective June 8, 2012, the Centers for Medicare & Medicaid Services (CMS) will allow \ncoverage for Transcutaneous Electrical Nerve Stimulation (TENS) for CLBP only when \nall of the following conditions are met. \n \nIn order to support additional research on the use of TENS for CLBP, we will cover this \nitem under section 1862",
+          "embedding_text": "160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)\n, through metastatic spread to \nthe spine or pelvis, may elicit pain in the lower back as a symptom; and certain \nsystemic diseases such as rheumatoid arthritis and multiple sclerosis manifest \nmany debilitating symptoms of which low back pain is not the primary focus. \n \nB. Nationally Covered Indications \n \nEffective June 8, 2012, the Centers for Medicare & Medicaid Services (CMS) will allow \ncoverage for Transcutaneous Electrical Nerve Stimulation (TENS) for CLBP only when \nall of the following conditions are met. \n \nIn order to support additional research on the use of TENS for CLBP, we will cover this \nitem under section 1862",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part2.pdf",
+          "snapshot_sha256": "0464898c63e4f31d3f682d6f604121890b0b2dac648a1a9a3af5d071ff8ac35e",
+          "score": 0.7839576005935669
+        },
+        {
+          "chunk_id": "part2:160.27:fixed_overlap:1",
+          "part": 2,
+          "section_id": "160.27",
+          "section_title": "Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            77,
+            78
+          ],
+          "section_char_start": 0,
+          "section_char_end": 549,
+          "token_count": 158,
+          "heading": "160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "text": "160.27 – Transcutaneous Electrical Nerve Stimulation (TENS) for \nChronic Low Back Pain (CLBP) \n(Rev. 149, Issued: 11-30-12, Effective: 06-08-12, Implementation: 01-07-13) \n \nThe TENS is a type of electrical nerve stimulator that is employed to treat chronic \nintractable pain.  This stimulator is attached to the surface of the patient’s skin over the \n\nperipheral nerve to be stimulated.  It may be applied in a variety of settings (in the \npatient’s home, a physician’s office, or in an outpatient clinic).  Payment for TENS may \nbe made under the",
+          "embedding_text": "160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)\n160.27 – Transcutaneous Electrical Nerve Stimulation (TENS) for \nChronic Low Back Pain (CLBP) \n(Rev. 149, Issued: 11-30-12, Effective: 06-08-12, Implementation: 01-07-13) \n \nThe TENS is a type of electrical nerve stimulator that is employed to treat chronic \nintractable pain.  This stimulator is attached to the surface of the patient’s skin over the \n\nperipheral nerve to be stimulated.  It may be applied in a variety of settings (in the \npatient’s home, a physician’s office, or in an outpatient clinic).  Payment for TENS may \nbe made under the",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part2.pdf",
+          "snapshot_sha256": "0464898c63e4f31d3f682d6f604121890b0b2dac648a1a9a3af5d071ff8ac35e",
+          "score": 0.7657497525215149
+        },
+        {
+          "chunk_id": "part2:160.27:fixed_overlap:4",
+          "part": 2,
+          "section_id": "160.27",
+          "section_title": "Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            78
+          ],
+          "section_char_start": 1384,
+          "section_char_end": 2046,
+          "token_count": 158,
+          "heading": "160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "text": "all of the following conditions are met. \n \nIn order to support additional research on the use of TENS for CLBP, we will cover this \nitem under section 1862(a)(1)(E) of the Social Security Act (the Act) subject to all of the \nfollowing conditions: \n \n1. Coverage under this section expires three years after the publication of this decision \non the CMS website. \n \n2. The beneficiary is enrolled in an approved clinical study meeting all of the \nrequirements below.  The study must address one or more aspects of the following \nquestions in a randomized, controlled design using validated and reliable instruments.  \nThis can include randomized crossover designs",
+          "embedding_text": "160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)\nall of the following conditions are met. \n \nIn order to support additional research on the use of TENS for CLBP, we will cover this \nitem under section 1862(a)(1)(E) of the Social Security Act (the Act) subject to all of the \nfollowing conditions: \n \n1. Coverage under this section expires three years after the publication of this decision \non the CMS website. \n \n2. The beneficiary is enrolled in an approved clinical study meeting all of the \nrequirements below.  The study must address one or more aspects of the following \nquestions in a randomized, controlled design using validated and reliable instruments.  \nThis can include randomized crossover designs",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part2.pdf",
+          "snapshot_sha256": "0464898c63e4f31d3f682d6f604121890b0b2dac648a1a9a3af5d071ff8ac35e",
+          "score": 0.7493221163749695
+        },
+        {
+          "chunk_id": "part2:160.27:fixed_overlap:2",
+          "part": 2,
+          "section_id": "160.27",
+          "section_title": "Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            78
+          ],
+          "section_char_start": 421,
+          "section_char_end": 1042,
+          "token_count": 156,
+          "heading": "160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "text": "of settings (in the \npatient’s home, a physician’s office, or in an outpatient clinic).  Payment for TENS may \nbe made under the durable medical equipment benefit. \n \nA. General \n \nFor the purposes of this decision chronic low back pain (CLBP) is defined as: \n \n1. an episode of low back pain that has persisted for three months or longer; and \n \n2. is not a manifestation of a clearly defined and generally recognizable primary \ndisease entity.  For example, there are cancers that, through metastatic spread to \nthe spine or pelvis, may elicit pain in the lower back as a symptom; and certain \nsystemic diseases such as",
+          "embedding_text": "160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)\nof settings (in the \npatient’s home, a physician’s office, or in an outpatient clinic).  Payment for TENS may \nbe made under the durable medical equipment benefit. \n \nA. General \n \nFor the purposes of this decision chronic low back pain (CLBP) is defined as: \n \n1. an episode of low back pain that has persisted for three months or longer; and \n \n2. is not a manifestation of a clearly defined and generally recognizable primary \ndisease entity.  For example, there are cancers that, through metastatic spread to \nthe spine or pelvis, may elicit pain in the lower back as a symptom; and certain \nsystemic diseases such as",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part2.pdf",
+          "snapshot_sha256": "0464898c63e4f31d3f682d6f604121890b0b2dac648a1a9a3af5d071ff8ac35e",
+          "score": 0.7399223446846008
+        },
+        {
+          "chunk_id": "part2:160.27:fixed_overlap:13",
+          "part": 2,
+          "section_id": "160.27",
+          "section_title": "Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            80
+          ],
+          "section_char_start": 6343,
+          "section_char_end": 6805,
+          "token_count": 126,
+          "heading": "160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "text": "effective use of TENS.  See §160.7.1 for an explanation of coverage for assessing \npatients suitability for electrical nerve stimulation therapy.  See §10.2 for an \nexplanation of coverage of transcutaneous electrical nerve stimulation (TENS) for \nacute post-operative pain.  Please note, §280.13Transcutaneous Electrical Nerve \nStimulators (TENS) NCD has been removed from the NCD manual and \nincorporated into NCD 160.27  \n \n(This NCD last reviewed June 2012.)",
+          "embedding_text": "160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)\neffective use of TENS.  See §160.7.1 for an explanation of coverage for assessing \npatients suitability for electrical nerve stimulation therapy.  See §10.2 for an \nexplanation of coverage of transcutaneous electrical nerve stimulation (TENS) for \nacute post-operative pain.  Please note, §280.13Transcutaneous Electrical Nerve \nStimulators (TENS) NCD has been removed from the NCD manual and \nincorporated into NCD 160.27  \n \n(This NCD last reviewed June 2012.)",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part2.pdf",
+          "snapshot_sha256": "0464898c63e4f31d3f682d6f604121890b0b2dac648a1a9a3af5d071ff8ac35e",
+          "score": 0.7309828400611877
+        }
+      ],
+      "section_aware": [
+        {
+          "chunk_id": "part2:160.27:section_aware:9",
+          "part": 2,
+          "section_id": "160.27",
+          "section_title": "Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            79
+          ],
+          "section_char_start": 4083,
+          "section_char_end": 4652,
+          "token_count": 129,
+          "heading": "160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "text": "i. The clinical research study is not designed to exclusively test toxicity or disease \npathophysiology in healthy individuals.  Trials of all medical technologies \nmeasuring therapeutic outcomes as one of the objectives meet this standard only if \nthe disease or condition being studied is life threatening as defined in 21 CFR \n§312.81(a) and the patient has no other viable treatment options.  \n \nj. The clinical research study is registered on the ClinicalTrials.gov website by the \nprincipal sponsor/investigator prior to the enrollment of the first study subject.",
+          "embedding_text": "160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)\ni. The clinical research study is not designed to exclusively test toxicity or disease \npathophysiology in healthy individuals.  Trials of all medical technologies \nmeasuring therapeutic outcomes as one of the objectives meet this standard only if \nthe disease or condition being studied is life threatening as defined in 21 CFR \n§312.81(a) and the patient has no other viable treatment options.  \n \nj. The clinical research study is registered on the ClinicalTrials.gov website by the \nprincipal sponsor/investigator prior to the enrollment of the first study subject.",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part2.pdf",
+          "snapshot_sha256": "0464898c63e4f31d3f682d6f604121890b0b2dac648a1a9a3af5d071ff8ac35e",
+          "score": 0.7842508554458618
+        },
+        {
+          "chunk_id": "part2:160.27:section_aware:3",
+          "part": 2,
+          "section_id": "160.27",
+          "section_title": "Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            78
+          ],
+          "section_char_start": 768,
+          "section_char_end": 1424,
+          "token_count": 158,
+          "heading": "160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "text": "2. is not a manifestation of a clearly defined and generally recognizable primary \ndisease entity.  For example, there are cancers that, through metastatic spread to \nthe spine or pelvis, may elicit pain in the lower back as a symptom; and certain \nsystemic diseases such as rheumatoid arthritis and multiple sclerosis manifest \nmany debilitating symptoms of which low back pain is not the primary focus. \n \nB. Nationally Covered Indications \n \nEffective June 8, 2012, the Centers for Medicare & Medicaid Services (CMS) will allow \ncoverage for Transcutaneous Electrical Nerve Stimulation (TENS) for CLBP only when \nall of the following conditions are met.",
+          "embedding_text": "160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)\n2. is not a manifestation of a clearly defined and generally recognizable primary \ndisease entity.  For example, there are cancers that, through metastatic spread to \nthe spine or pelvis, may elicit pain in the lower back as a symptom; and certain \nsystemic diseases such as rheumatoid arthritis and multiple sclerosis manifest \nmany debilitating symptoms of which low back pain is not the primary focus. \n \nB. Nationally Covered Indications \n \nEffective June 8, 2012, the Centers for Medicare & Medicaid Services (CMS) will allow \ncoverage for Transcutaneous Electrical Nerve Stimulation (TENS) for CLBP only when \nall of the following conditions are met.",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part2.pdf",
+          "snapshot_sha256": "0464898c63e4f31d3f682d6f604121890b0b2dac648a1a9a3af5d071ff8ac35e",
+          "score": 0.7712410688400269
+        },
+        {
+          "chunk_id": "part2:160.27:section_aware:12",
+          "part": 2,
+          "section_id": "160.27",
+          "section_title": "Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            80
+          ],
+          "section_char_start": 5742,
+          "section_char_end": 6255,
+          "token_count": 123,
+          "heading": "160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "text": "m. The research study protocol explicitly discusses how the results are or are not \nexpected to be generalizable to the Medicare population to infer whether \nMedicare patients may benefit from the intervention.  Separate discussions in the \nprotocol may be necessary for populations eligible for Medicare due to age, \ndisability or Medicaid eligibility. \n \nC. Nationally Non-Covered Indications \n \nTENS is not reasonable and necessary for the treatment of CLBP under section \n1862(a)(1)(A) of the Act. \n \nD. Other",
+          "embedding_text": "160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)\nm. The research study protocol explicitly discusses how the results are or are not \nexpected to be generalizable to the Medicare population to infer whether \nMedicare patients may benefit from the intervention.  Separate discussions in the \nprotocol may be necessary for populations eligible for Medicare due to age, \ndisability or Medicaid eligibility. \n \nC. Nationally Non-Covered Indications \n \nTENS is not reasonable and necessary for the treatment of CLBP under section \n1862(a)(1)(A) of the Act. \n \nD. Other",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part2.pdf",
+          "snapshot_sha256": "0464898c63e4f31d3f682d6f604121890b0b2dac648a1a9a3af5d071ff8ac35e",
+          "score": 0.758464515209198
+        },
+        {
+          "chunk_id": "part2:160.27:section_aware:4",
+          "part": 2,
+          "section_id": "160.27",
+          "section_title": "Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            78
+          ],
+          "section_char_start": 1428,
+          "section_char_end": 1745,
+          "token_count": 96,
+          "heading": "160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "text": "In order to support additional research on the use of TENS for CLBP, we will cover this \nitem under section 1862(a)(1)(E) of the Social Security Act (the Act) subject to all of the \nfollowing conditions: \n \n1. Coverage under this section expires three years after the publication of this decision \non the CMS website.",
+          "embedding_text": "160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)\nIn order to support additional research on the use of TENS for CLBP, we will cover this \nitem under section 1862(a)(1)(E) of the Social Security Act (the Act) subject to all of the \nfollowing conditions: \n \n1. Coverage under this section expires three years after the publication of this decision \non the CMS website.",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part2.pdf",
+          "snapshot_sha256": "0464898c63e4f31d3f682d6f604121890b0b2dac648a1a9a3af5d071ff8ac35e",
+          "score": 0.7583469152450562
+        },
+        {
+          "chunk_id": "part2:160.27:section_aware:1",
+          "part": 2,
+          "section_id": "160.27",
+          "section_title": "Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "policy_status": {
+            "value": "unknown",
+            "evidence": [],
+            "replacements": [],
+            "referrals": [],
+            "snapshot_answering_allowed": true,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            77
+          ],
+          "section_char_start": 0,
+          "section_char_end": 351,
+          "token_count": 113,
+          "heading": "160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)",
+          "text": "160.27 – Transcutaneous Electrical Nerve Stimulation (TENS) for \nChronic Low Back Pain (CLBP) \n(Rev. 149, Issued: 11-30-12, Effective: 06-08-12, Implementation: 01-07-13) \n \nThe TENS is a type of electrical nerve stimulator that is employed to treat chronic \nintractable pain.  This stimulator is attached to the surface of the patient’s skin over the",
+          "embedding_text": "160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)\n160.27 – Transcutaneous Electrical Nerve Stimulation (TENS) for \nChronic Low Back Pain (CLBP) \n(Rev. 149, Issued: 11-30-12, Effective: 06-08-12, Implementation: 01-07-13) \n \nThe TENS is a type of electrical nerve stimulator that is employed to treat chronic \nintractable pain.  This stimulator is attached to the surface of the patient’s skin over the",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part2.pdf",
+          "snapshot_sha256": "0464898c63e4f31d3f682d6f604121890b0b2dac648a1a9a3af5d071ff8ac35e",
+          "score": 0.7457065582275391
+        }
+      ]
+    },
+    {
+      "question": "What does the manual say about FDG PET for lung cancer?",
+      "fixed_overlap": [
+        {
+          "chunk_id": "part4:220.6.2:fixed_overlap:1",
+          "part": 4,
+          "section_id": "220.6.2",
+          "section_title": "FDG PET for Lung Cancer (RETIRED)",
+          "policy_status": {
+            "value": "retired",
+            "evidence": [
+              {
+                "source": "body_heading",
+                "pdf_page": 43,
+                "text": "FDG PET for Lung Cancer (RETIRED)"
+              },
+              {
+                "source": "toc",
+                "pdf_page": 2,
+                "text": "FDG PET for Lung Cancer (RETIRED)"
+              },
+              {
+                "source": "body_text",
+                "pdf_page": 43,
+                "text": "ntation:04-10-23) Please note section 220.6.2 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+              }
+            ],
+            "replacements": [
+              {
+                "section_id": "220.6.17",
+                "pdf_page": 43,
+                "evidence": "section 220.6.2 has been removed from the NCD Manual and replaced with section 220.6.17"
+              }
+            ],
+            "referrals": [],
+            "snapshot_answering_allowed": false,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            43
+          ],
+          "section_char_start": 0,
+          "section_char_end": 253,
+          "token_count": 94,
+          "heading": "220.6.2 - FDG PET for Lung Cancer (RETIRED)",
+          "text": "220.6.2 - FDG PET for Lung Cancer (RETIRED)  \n(Rev. 11892; Issued: 03-09-23; Effective: 04-10-23; Implementation:04-10-23)   \n \nPlease note section 220.6.2 has been removed from the NCD Manual and replaced with section \n220.6.17 effective April 3, 2009.",
+          "embedding_text": "220.6.2 - FDG PET for Lung Cancer (RETIRED)\n220.6.2 - FDG PET for Lung Cancer (RETIRED)  \n(Rev. 11892; Issued: 03-09-23; Effective: 04-10-23; Implementation:04-10-23)   \n \nPlease note section 220.6.2 has been removed from the NCD Manual and replaced with section \n220.6.17 effective April 3, 2009.",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+          "snapshot_sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+          "score": 0.8030827045440674
+        },
+        {
+          "chunk_id": "part4:220.6.15:fixed_overlap:1",
+          "part": 4,
+          "section_id": "220.6.15",
+          "section_title": "FDG PET for All Other Cancer Indications Not Previously Specified (RETIRED)",
+          "policy_status": {
+            "value": "retired",
+            "evidence": [
+              {
+                "source": "body_heading",
+                "pdf_page": 46,
+                "text": "FDG PET for All Other Cancer Indications Not Previously Specified (RETIRED)"
+              },
+              {
+                "source": "toc",
+                "pdf_page": 2,
+                "text": "FDG PET for All Other Cancer Indications Not Previously Specified (RETIRED)"
+              },
+              {
+                "source": "body_text",
+                "pdf_page": 47,
+                "text": "Please note section 220.6.15 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+              }
+            ],
+            "replacements": [
+              {
+                "section_id": "220.6.17",
+                "pdf_page": 47,
+                "evidence": "section 220.6.15 has been removed from the NCD Manual and replaced with section 220.6.17"
+              }
+            ],
+            "referrals": [],
+            "snapshot_answering_allowed": false,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            46,
+            47
+          ],
+          "section_char_start": 0,
+          "section_char_end": 296,
+          "token_count": 104,
+          "heading": "220.6.15 - FDG PET for All Other Cancer Indications Not Previously Specified (RETIRED)",
+          "text": "220.6.15- FDG PET for All Other Cancer Indications Not Previously \nSpecified (RETIRED) \n(Rev.11892; Issued: 03-09-23; Effective: 04-10-23; Implementation:04-10-23)   \n \n\nPlease note section 220.6.15 has been removed from the NCD Manual and replaced with section \n220.6.17 effective April 3, 2009.",
+          "embedding_text": "220.6.15 - FDG PET for All Other Cancer Indications Not Previously Specified (RETIRED)\n220.6.15- FDG PET for All Other Cancer Indications Not Previously \nSpecified (RETIRED) \n(Rev.11892; Issued: 03-09-23; Effective: 04-10-23; Implementation:04-10-23)   \n \n\nPlease note section 220.6.15 has been removed from the NCD Manual and replaced with section \n220.6.17 effective April 3, 2009.",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+          "snapshot_sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+          "score": 0.7432320713996887
+        },
+        {
+          "chunk_id": "part4:220.6.14:fixed_overlap:1",
+          "part": 4,
+          "section_id": "220.6.14",
+          "section_title": "FDG PET for Brain, Cervical, Ovarian, Pancreatic, Small Cell Lung, and Testicular Cancers (RETIRED)",
+          "policy_status": {
+            "value": "retired",
+            "evidence": [
+              {
+                "source": "body_heading",
+                "pdf_page": 46,
+                "text": "FDG PET for Brain, Cervical, Ovarian, Pancreatic, Small Cell Lung, and Testicular Cancers (RETIRED)"
+              },
+              {
+                "source": "toc",
+                "pdf_page": 2,
+                "text": "FDG PET for Brain, Cervical, Ovarian, Pancreatic, Small Cell Lung, and Testicular Cancers (RETIRED)"
+              },
+              {
+                "source": "body_text",
+                "pdf_page": 46,
+                "text": "ntation:04-10-23) Please note section 220.6.14 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+              }
+            ],
+            "replacements": [
+              {
+                "section_id": "220.6.17",
+                "pdf_page": 46,
+                "evidence": "section 220.6.14 has been removed from the NCD Manual and replaced with section 220.6.17"
+              }
+            ],
+            "referrals": [],
+            "snapshot_answering_allowed": false,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            46
+          ],
+          "section_char_start": 0,
+          "section_char_end": 321,
+          "token_count": 130,
+          "heading": "220.6.14 - FDG PET for Brain, Cervical, Ovarian, Pancreatic, Small Cell Lung, and Testicular Cancers (RETIRED)",
+          "text": "220.6.14- FDG PET for Brain, Cervical, Ovarian, Pancreatic, Small  \nCell Lung, and Testicular Cancers (RETIRED) \n(Rev. 11892; Issued: 03-09-23; Effective: 04-10-23; Implementation:04-10-23)   \n \nPlease note section 220.6.14 has been removed from the NCD Manual and replaced with section \n220.6.17 effective April 3, 2009.",
+          "embedding_text": "220.6.14 - FDG PET for Brain, Cervical, Ovarian, Pancreatic, Small Cell Lung, and Testicular Cancers (RETIRED)\n220.6.14- FDG PET for Brain, Cervical, Ovarian, Pancreatic, Small  \nCell Lung, and Testicular Cancers (RETIRED) \n(Rev. 11892; Issued: 03-09-23; Effective: 04-10-23; Implementation:04-10-23)   \n \nPlease note section 220.6.14 has been removed from the NCD Manual and replaced with section \n220.6.17 effective April 3, 2009.",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+          "snapshot_sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+          "score": 0.7217010855674744
+        },
+        {
+          "chunk_id": "part4:220.6.3:fixed_overlap:1",
+          "part": 4,
+          "section_id": "220.6.3",
+          "section_title": "FDG PET for Esophageal Cancer (RETIRED)",
+          "policy_status": {
+            "value": "retired",
+            "evidence": [
+              {
+                "source": "body_heading",
+                "pdf_page": 43,
+                "text": "FDG PET for Esophageal Cancer (RETIRED)"
+              },
+              {
+                "source": "toc",
+                "pdf_page": 2,
+                "text": "FDG PET for Esophageal Cancer (RETIRED)"
+              },
+              {
+                "source": "body_text",
+                "pdf_page": 43,
+                "text": "ntation:04-10-23) Please note section 220.6.3 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+              }
+            ],
+            "replacements": [
+              {
+                "section_id": "220.6.17",
+                "pdf_page": 43,
+                "evidence": "section 220.6.3 has been removed from the NCD Manual and replaced with section 220.6.17"
+              }
+            ],
+            "referrals": [],
+            "snapshot_answering_allowed": false,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            43
+          ],
+          "section_char_start": 0,
+          "section_char_end": 257,
+          "token_count": 102,
+          "heading": "220.6.3 - FDG PET for Esophageal Cancer (RETIRED)",
+          "text": "220.6.3 - FDG PET for Esophageal Cancer (RETIRED) \n(Rev.11892; Issued: 03-09-23; Effective: 04-10-23; Implementation:04-10-23)   \n \nPlease note section 220.6.3 has been removed from the NCD Manual and replaced with section \n220.6.17 effective April 3, 2009.",
+          "embedding_text": "220.6.3 - FDG PET for Esophageal Cancer (RETIRED)\n220.6.3 - FDG PET for Esophageal Cancer (RETIRED) \n(Rev.11892; Issued: 03-09-23; Effective: 04-10-23; Implementation:04-10-23)   \n \nPlease note section 220.6.3 has been removed from the NCD Manual and replaced with section \n220.6.17 effective April 3, 2009.",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+          "snapshot_sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+          "score": 0.7092364430427551
+        },
+        {
+          "chunk_id": "part4:220.6.7:fixed_overlap:1",
+          "part": 4,
+          "section_id": "220.6.7",
+          "section_title": "FDG PET for Head and Neck Cancers (RETIRED)",
+          "policy_status": {
+            "value": "retired",
+            "evidence": [
+              {
+                "source": "body_heading",
+                "pdf_page": 43,
+                "text": "FDG PET for Head and Neck Cancers (RETIRED)"
+              },
+              {
+                "source": "toc",
+                "pdf_page": 2,
+                "text": "FDG PET for Head and Neck Cancers (RETIRED)"
+              },
+              {
+                "source": "body_text",
+                "pdf_page": 43,
+                "text": "ntation:04-10-23) Please note section 220.6.7 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+              }
+            ],
+            "replacements": [
+              {
+                "section_id": "220.6.17",
+                "pdf_page": 43,
+                "evidence": "section 220.6.7 has been removed from the NCD Manual and replaced with section 220.6.17"
+              }
+            ],
+            "referrals": [],
+            "snapshot_answering_allowed": false,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            43
+          ],
+          "section_char_start": 0,
+          "section_char_end": 261,
+          "token_count": 98,
+          "heading": "220.6.7 - FDG PET for Head and Neck Cancers (RETIRED)",
+          "text": "220.6.7- FDG PET for Head and Neck Cancers (RETIRED) \n(Rev. 11892; Issued: 03-09-23; Effective: 04-10-23; Implementation:04-10-23)   \n \nPlease note section 220.6.7 has been removed from the NCD Manual and replaced with section \n220.6.17 effective April 3, 2009.",
+          "embedding_text": "220.6.7 - FDG PET for Head and Neck Cancers (RETIRED)\n220.6.7- FDG PET for Head and Neck Cancers (RETIRED) \n(Rev. 11892; Issued: 03-09-23; Effective: 04-10-23; Implementation:04-10-23)   \n \nPlease note section 220.6.7 has been removed from the NCD Manual and replaced with section \n220.6.17 effective April 3, 2009.",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+          "snapshot_sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+          "score": 0.6970255374908447
+        }
+      ],
+      "section_aware": [
+        {
+          "chunk_id": "part4:220.6.2:section_aware:1",
+          "part": 4,
+          "section_id": "220.6.2",
+          "section_title": "FDG PET for Lung Cancer (RETIRED)",
+          "policy_status": {
+            "value": "retired",
+            "evidence": [
+              {
+                "source": "body_heading",
+                "pdf_page": 43,
+                "text": "FDG PET for Lung Cancer (RETIRED)"
+              },
+              {
+                "source": "toc",
+                "pdf_page": 2,
+                "text": "FDG PET for Lung Cancer (RETIRED)"
+              },
+              {
+                "source": "body_text",
+                "pdf_page": 43,
+                "text": "ntation:04-10-23) Please note section 220.6.2 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+              }
+            ],
+            "replacements": [
+              {
+                "section_id": "220.6.17",
+                "pdf_page": 43,
+                "evidence": "section 220.6.2 has been removed from the NCD Manual and replaced with section 220.6.17"
+              }
+            ],
+            "referrals": [],
+            "snapshot_answering_allowed": false,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            43
+          ],
+          "section_char_start": 0,
+          "section_char_end": 253,
+          "token_count": 94,
+          "heading": "220.6.2 - FDG PET for Lung Cancer (RETIRED)",
+          "text": "220.6.2 - FDG PET for Lung Cancer (RETIRED)  \n(Rev. 11892; Issued: 03-09-23; Effective: 04-10-23; Implementation:04-10-23)   \n \nPlease note section 220.6.2 has been removed from the NCD Manual and replaced with section \n220.6.17 effective April 3, 2009.",
+          "embedding_text": "220.6.2 - FDG PET for Lung Cancer (RETIRED)\n220.6.2 - FDG PET for Lung Cancer (RETIRED)  \n(Rev. 11892; Issued: 03-09-23; Effective: 04-10-23; Implementation:04-10-23)   \n \nPlease note section 220.6.2 has been removed from the NCD Manual and replaced with section \n220.6.17 effective April 3, 2009.",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+          "snapshot_sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+          "score": 0.8030827045440674
+        },
+        {
+          "chunk_id": "part4:220.6.15:section_aware:1",
+          "part": 4,
+          "section_id": "220.6.15",
+          "section_title": "FDG PET for All Other Cancer Indications Not Previously Specified (RETIRED)",
+          "policy_status": {
+            "value": "retired",
+            "evidence": [
+              {
+                "source": "body_heading",
+                "pdf_page": 46,
+                "text": "FDG PET for All Other Cancer Indications Not Previously Specified (RETIRED)"
+              },
+              {
+                "source": "toc",
+                "pdf_page": 2,
+                "text": "FDG PET for All Other Cancer Indications Not Previously Specified (RETIRED)"
+              },
+              {
+                "source": "body_text",
+                "pdf_page": 47,
+                "text": "Please note section 220.6.15 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+              }
+            ],
+            "replacements": [
+              {
+                "section_id": "220.6.17",
+                "pdf_page": 47,
+                "evidence": "section 220.6.15 has been removed from the NCD Manual and replaced with section 220.6.17"
+              }
+            ],
+            "referrals": [],
+            "snapshot_answering_allowed": false,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            46,
+            47
+          ],
+          "section_char_start": 0,
+          "section_char_end": 296,
+          "token_count": 104,
+          "heading": "220.6.15 - FDG PET for All Other Cancer Indications Not Previously Specified (RETIRED)",
+          "text": "220.6.15- FDG PET for All Other Cancer Indications Not Previously \nSpecified (RETIRED) \n(Rev.11892; Issued: 03-09-23; Effective: 04-10-23; Implementation:04-10-23)   \n \n\nPlease note section 220.6.15 has been removed from the NCD Manual and replaced with section \n220.6.17 effective April 3, 2009.",
+          "embedding_text": "220.6.15 - FDG PET for All Other Cancer Indications Not Previously Specified (RETIRED)\n220.6.15- FDG PET for All Other Cancer Indications Not Previously \nSpecified (RETIRED) \n(Rev.11892; Issued: 03-09-23; Effective: 04-10-23; Implementation:04-10-23)   \n \n\nPlease note section 220.6.15 has been removed from the NCD Manual and replaced with section \n220.6.17 effective April 3, 2009.",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+          "snapshot_sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+          "score": 0.7432320713996887
+        },
+        {
+          "chunk_id": "part4:220.6.14:section_aware:1",
+          "part": 4,
+          "section_id": "220.6.14",
+          "section_title": "FDG PET for Brain, Cervical, Ovarian, Pancreatic, Small Cell Lung, and Testicular Cancers (RETIRED)",
+          "policy_status": {
+            "value": "retired",
+            "evidence": [
+              {
+                "source": "body_heading",
+                "pdf_page": 46,
+                "text": "FDG PET for Brain, Cervical, Ovarian, Pancreatic, Small Cell Lung, and Testicular Cancers (RETIRED)"
+              },
+              {
+                "source": "toc",
+                "pdf_page": 2,
+                "text": "FDG PET for Brain, Cervical, Ovarian, Pancreatic, Small Cell Lung, and Testicular Cancers (RETIRED)"
+              },
+              {
+                "source": "body_text",
+                "pdf_page": 46,
+                "text": "ntation:04-10-23) Please note section 220.6.14 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+              }
+            ],
+            "replacements": [
+              {
+                "section_id": "220.6.17",
+                "pdf_page": 46,
+                "evidence": "section 220.6.14 has been removed from the NCD Manual and replaced with section 220.6.17"
+              }
+            ],
+            "referrals": [],
+            "snapshot_answering_allowed": false,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            46
+          ],
+          "section_char_start": 0,
+          "section_char_end": 321,
+          "token_count": 130,
+          "heading": "220.6.14 - FDG PET for Brain, Cervical, Ovarian, Pancreatic, Small Cell Lung, and Testicular Cancers (RETIRED)",
+          "text": "220.6.14- FDG PET for Brain, Cervical, Ovarian, Pancreatic, Small  \nCell Lung, and Testicular Cancers (RETIRED) \n(Rev. 11892; Issued: 03-09-23; Effective: 04-10-23; Implementation:04-10-23)   \n \nPlease note section 220.6.14 has been removed from the NCD Manual and replaced with section \n220.6.17 effective April 3, 2009.",
+          "embedding_text": "220.6.14 - FDG PET for Brain, Cervical, Ovarian, Pancreatic, Small Cell Lung, and Testicular Cancers (RETIRED)\n220.6.14- FDG PET for Brain, Cervical, Ovarian, Pancreatic, Small  \nCell Lung, and Testicular Cancers (RETIRED) \n(Rev. 11892; Issued: 03-09-23; Effective: 04-10-23; Implementation:04-10-23)   \n \nPlease note section 220.6.14 has been removed from the NCD Manual and replaced with section \n220.6.17 effective April 3, 2009.",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+          "snapshot_sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+          "score": 0.7217010855674744
+        },
+        {
+          "chunk_id": "part4:220.6.3:section_aware:1",
+          "part": 4,
+          "section_id": "220.6.3",
+          "section_title": "FDG PET for Esophageal Cancer (RETIRED)",
+          "policy_status": {
+            "value": "retired",
+            "evidence": [
+              {
+                "source": "body_heading",
+                "pdf_page": 43,
+                "text": "FDG PET for Esophageal Cancer (RETIRED)"
+              },
+              {
+                "source": "toc",
+                "pdf_page": 2,
+                "text": "FDG PET for Esophageal Cancer (RETIRED)"
+              },
+              {
+                "source": "body_text",
+                "pdf_page": 43,
+                "text": "ntation:04-10-23) Please note section 220.6.3 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+              }
+            ],
+            "replacements": [
+              {
+                "section_id": "220.6.17",
+                "pdf_page": 43,
+                "evidence": "section 220.6.3 has been removed from the NCD Manual and replaced with section 220.6.17"
+              }
+            ],
+            "referrals": [],
+            "snapshot_answering_allowed": false,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            43
+          ],
+          "section_char_start": 0,
+          "section_char_end": 257,
+          "token_count": 102,
+          "heading": "220.6.3 - FDG PET for Esophageal Cancer (RETIRED)",
+          "text": "220.6.3 - FDG PET for Esophageal Cancer (RETIRED) \n(Rev.11892; Issued: 03-09-23; Effective: 04-10-23; Implementation:04-10-23)   \n \nPlease note section 220.6.3 has been removed from the NCD Manual and replaced with section \n220.6.17 effective April 3, 2009.",
+          "embedding_text": "220.6.3 - FDG PET for Esophageal Cancer (RETIRED)\n220.6.3 - FDG PET for Esophageal Cancer (RETIRED) \n(Rev.11892; Issued: 03-09-23; Effective: 04-10-23; Implementation:04-10-23)   \n \nPlease note section 220.6.3 has been removed from the NCD Manual and replaced with section \n220.6.17 effective April 3, 2009.",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+          "snapshot_sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+          "score": 0.7092364430427551
+        },
+        {
+          "chunk_id": "part4:220.6.7:section_aware:1",
+          "part": 4,
+          "section_id": "220.6.7",
+          "section_title": "FDG PET for Head and Neck Cancers (RETIRED)",
+          "policy_status": {
+            "value": "retired",
+            "evidence": [
+              {
+                "source": "body_heading",
+                "pdf_page": 43,
+                "text": "FDG PET for Head and Neck Cancers (RETIRED)"
+              },
+              {
+                "source": "toc",
+                "pdf_page": 2,
+                "text": "FDG PET for Head and Neck Cancers (RETIRED)"
+              },
+              {
+                "source": "body_text",
+                "pdf_page": 43,
+                "text": "ntation:04-10-23) Please note section 220.6.7 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+              }
+            ],
+            "replacements": [
+              {
+                "section_id": "220.6.17",
+                "pdf_page": 43,
+                "evidence": "section 220.6.7 has been removed from the NCD Manual and replaced with section 220.6.17"
+              }
+            ],
+            "referrals": [],
+            "snapshot_answering_allowed": false,
+            "current_policy_presentation_allowed": false
+          },
+          "source_use_constraints": null,
+          "pdf_pages": [
+            43
+          ],
+          "section_char_start": 0,
+          "section_char_end": 261,
+          "token_count": 98,
+          "heading": "220.6.7 - FDG PET for Head and Neck Cancers (RETIRED)",
+          "text": "220.6.7- FDG PET for Head and Neck Cancers (RETIRED) \n(Rev. 11892; Issued: 03-09-23; Effective: 04-10-23; Implementation:04-10-23)   \n \nPlease note section 220.6.7 has been removed from the NCD Manual and replaced with section \n220.6.17 effective April 3, 2009.",
+          "embedding_text": "220.6.7 - FDG PET for Head and Neck Cancers (RETIRED)\n220.6.7- FDG PET for Head and Neck Cancers (RETIRED) \n(Rev. 11892; Issued: 03-09-23; Effective: 04-10-23; Implementation:04-10-23)   \n \nPlease note section 220.6.7 has been removed from the NCD Manual and replaced with section \n220.6.17 effective April 3, 2009.",
+          "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+          "snapshot_sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+          "score": 0.6970255374908447
+        }
+      ]
+    }
+  ]
+}

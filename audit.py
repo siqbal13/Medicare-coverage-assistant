@@ -105,19 +105,51 @@ def policy_status(section, toc, pages):
             evidence.append({"source": "toc", "pdf_page": entry["toc_pdf_page"],
                              "text": entry["title"]})
     identifier = re.escape(section["id"])
+    subject = rf"(?:this (?:section|ncd)(?: of the ncd manual)?|(?:section|ncd)\s+{identifier}(?!\d|\.\d))"
     removal = re.compile(
-        rf"\b(?:section|ncd)\s+{identifier}(?![\d.])\s+"
-        r"(?:(?:has been|was|is)\s+)?(?:removed|retired)\b"
-        r"|\bthis section(?: of the ncd manual)?\s+"
-        r"(?:has been|was|is)\s+(?:removed|retired)\b",
+        rf"\b{subject}\s+(?:(?:has been|was|is)\s+)?(?:removed|retired|repealed|deleted)\b"
+        rf"|\b(?:cms|centers for medicare & medicaid services)\s+"
+        rf"(?:has\s+)?(?:removed|retired|repealed|deleted)\s+(?:the\s+)?"
+        rf"(?:section|ncd)\s+{identifier}(?!\d|\.\d)",
         re.IGNORECASE,
     )
-    for page, text in section_page_texts(section, pages):
-        normalized = " ".join(text.split())
+    replacement = re.compile(
+        rf"\b{subject}\s+(?:(?:has been|was|is)\s+)?"
+        r"(?:removed|retired|repealed|deleted)\b"
+        r"(?:(?!\.\s+[A-Z]).){0,180}?"
+        r"\b(?:incorporated into|replaced (?:with|by)|merged (?:with|into))\s+"
+        r"(?:ncd|section)\s+(\d{2,3}(?:\.\d+){1,4})(?!\d|\.\d)",
+        re.IGNORECASE,
+    )
+    external_referral = re.compile(
+        r"\binstead,\s*refer to\s+pub\.\s*(\d{3}-\d{2}),\s*"
+        r"chapter\s+(\d+),\s*section\s+(\d+(?:\.\d+)*)",
+        re.IGNORECASE,
+    )
+    replacements = []
+    referrals = []
+    fragments = [(page, " ".join(text.split())) for page, text in section_page_texts(section, pages)]
+    for index, (page, normalized) in enumerate(fragments):
+        if index + 1 < len(fragments):
+            normalized += " " + fragments[index + 1][1]
         for match in removal.finditer(normalized):
+            if match.start() >= len(fragments[index][1]):
+                continue
             evidence.append({"source": "body_text", "pdf_page": page,
                              "text": normalized[max(0, match.start() - 30):match.end() + 80]})
+        for match in replacement.finditer(normalized):
+            if match.start() >= len(fragments[index][1]):
+                continue
+            replacements.append({"section_id": match.group(1), "pdf_page": page,
+                                 "evidence": match.group(0)})
+        for match in external_referral.finditer(normalized):
+            if match.start() < len(fragments[index][1]):
+                referrals.append({"publication": match.group(1), "chapter": match.group(2),
+                                  "section_id": match.group(3), "pdf_page": page,
+                                  "evidence": match.group(0)})
     return {"value": "retired" if evidence else "unknown", "evidence": evidence,
+            "replacements": replacements, "referrals": referrals if evidence else [],
+            "snapshot_answering_allowed": not bool(evidence),
             "current_policy_presentation_allowed": False}
 
 

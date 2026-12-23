@@ -17,6 +17,33 @@ class AuditTests(unittest.TestCase):
         section["title"] = "Treatment (RETIRED)"
         self.assertEqual(audit.policy_status(section, [], pages)["value"], "retired")
 
+    def test_explicit_replacement_and_no_unrelated_removal(self):
+        pages = [{"pdf_page": 2, "text": "40.5 - Treatment\nSection 40.5 has been "
+                  "removed from the NCD Manual and incorporated into NCD 100.1."}]
+        section = {"id": "40.5", "title": "Treatment",
+                   "start": {"pdf_page": 2, "offset": 0},
+                   "end_exclusive": {"pdf_page": 3, "offset": 0}}
+        status = audit.policy_status(section, [], pages)
+        self.assertEqual(status["value"], "retired")
+        self.assertFalse(status["snapshot_answering_allowed"])
+        self.assertEqual(status["replacements"][0]["section_id"], "100.1")
+        pages[0]["text"] = ("Section 40.6 has been removed from the NCD Manual "
+                            "and incorporated into NCD 40.5.")
+        status = audit.policy_status(section, [], pages)
+        self.assertEqual(status["value"], "unknown")
+        self.assertTrue(status["snapshot_answering_allowed"])
+        self.assertEqual(status["replacements"], [])
+        pages[0]["text"] = "CMS removed NCD 40.5, ending coverage."
+        self.assertEqual(audit.policy_status(section, [], pages)["value"], "retired")
+        pages[0]["text"] = "Section C has been removed from NCD 40.5."
+        self.assertEqual(audit.policy_status(section, [], pages)["value"], "unknown")
+        pages = [{"pdf_page": 2, "text": "Section 40.5 has been removed"},
+                 {"pdf_page": 3, "text": "from the NCD Manual and incorporated into NCD 100.1."}]
+        section["end_exclusive"] = {"pdf_page": 4, "offset": 0}
+        status = audit.policy_status(section, [], pages)
+        self.assertEqual(status["value"], "retired")
+        self.assertEqual(status["replacements"][0]["section_id"], "100.1")
+
     def test_toc_wraps_and_heading_detection_handles_no_revision(self):
         pages = [
             {"pdf_page": 1, "text": "Table of Contents\n170.1 - An Example\ncontinued title\n"},
