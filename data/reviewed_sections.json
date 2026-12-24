@@ -1,0 +1,21 @@
+{
+  "description": "Manual visual comparison of section text, boundaries, status markings and criteria references against the included PDF snapshot. This does not verify current policy, correctness of CMS text, or completeness of the whole manual.",
+  "sections": [
+    {
+      "part": 1,
+      "section_id": "30.3",
+      "pdf_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+      "page_fragments_sha256": "a43ea65adedc025730512a350baf126f2f3c967b6333f930427b734836f16654",
+      "pdf_pages": [103, 104],
+      "criteria_references": [{"part": 1, "section_id": "30.3.3"}]
+    },
+    {
+      "part": 1,
+      "section_id": "30.3.3",
+      "pdf_sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+      "page_fragments_sha256": "133417c7b608e120d24e70af2ffe3e5f32158eace9db0d2906f3e9459dce5d0f",
+      "pdf_pages": [105, 106],
+      "criteria_references": []
+    }
+  ]
+}

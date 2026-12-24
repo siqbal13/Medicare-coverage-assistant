@@ -174,10 +174,10 @@ def load_sections():
     return sections, manifest
 
 
-def model_files():
+def model_files(local_only=False):
     path = Path(snapshot_download(
         repo_id=MODEL_REPOSITORY, revision=MODEL_REVISION,
-        allow_patterns=MODEL_FILES, cache_dir=str(CACHE),
+        allow_patterns=MODEL_FILES, cache_dir=str(CACHE), local_files_only=local_only,
     ))
     hashes = {name: hashlib.sha256((path / name).read_bytes()).hexdigest()
               for name in MODEL_FILES}

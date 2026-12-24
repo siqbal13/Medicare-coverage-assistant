@@ -1,0 +1,11 @@
+{
+  "provenance": "Model selection captured from the previous extract-based Gemini diagnostic; this is not a response from the new ID-only prompt.",
+  "selection": {
+    "extracts": [
+      {
+        "passage_id": "p3",
+        "quote": "Effective for claims with dates of service on and after January 21, 2020, acupuncture is only covered for chronic low back pain under section 1862(a)(1)(A) of the Social Security Act (the Act)."
+      }
+    ]
+  }
+}
