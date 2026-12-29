@@ -9,6 +9,10 @@
 - Every pair has retrieved/submitted passages, the raw Gemini response and pre-gate selection, gate scores/decision, rendered answers with and without the gate, citations, response time, and token counts.
 - Diagnostics: `.cache/gemini-chunk-comparison/run.json` (Git-ignored; do not commit). The journal contains no API key.
 
+## User review
+
+Scoring was AI-assisted and reviewed by the user on 2026-12-29. The user's review records the same results for both strategies: all required facts present in 20/20 answerable cases, citations supporting them in 20/20, and 10/10 correct refusals. The outputs were identical across strategies. Q3 and Q9 returned extra sections; having all facts present is not the same as providing a concise answer. These are user-reviewed results, not an independent validation.
+
 ## Results
 
 Both strategies selected the same section set and produced the same rendered gated result for every question. Q07 and Q12 had different minimum cosine scores between strategies, but both remained above threshold. The other answerable questions had matching minimum scores. For Q21–Q30, Gemini returned an empty ID list; the relevance gate was **not run**, rather than rejecting scored passages. Q29's abstention includes the separately required NCD 280.3 reference link, not a selected evidence passage.

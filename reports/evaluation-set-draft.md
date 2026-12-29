@@ -1,6 +1,6 @@
 # Draft 30-question Medicare coverage evaluation set
 
-**Review status:** Questions 1–14 and 16–30 are marked VERIFIED as reviewed by the user on 2026-12-28. Question 15 remains UNVERIFIED because its wording was revised and is pending user review. These labels record the user's review; the set has not been independently verified as complete or current. Based on the saved CMS Pub. 100-03 Chapter 1 PDF snapshot retrieved 2026-12-23. Physical PDF pages are 1-based; live links may differ from the snapshots. This is not medical advice or an individual coverage decision.
+**Review status:** Questions 1–30 are marked VERIFIED as reviewed by the user on 2026-12-28. These labels record the user's review; the set has not been independently verified as complete or current. Based on the saved CMS Pub. 100-03 Chapter 1 PDF snapshot retrieved 2026-12-23. Physical PDF pages are 1-based; live links may differ from the snapshots. This is not medical advice or an individual coverage decision.
 
 Each question is deliberately limited to the facts asked. A correct answer to a narrow question is not a complete list of coverage requirements. Supporting block quotations reproduce exact text and line breaks extracted from the cited PDF page.
 
