@@ -41,6 +41,10 @@ LABEL = ("CMS manual snapshot retrieved 2026-12-23; not marked retired and not "
 class ProviderError(Exception):
     """Backend failure, distinct from an evidence-based abstention."""
 
+    def __init__(self, message, status_code=None):
+        super().__init__(message)
+        self.status_code = status_code
+
 
 EvidenceError = section_catalog.EvidenceError
 
@@ -74,10 +78,16 @@ def post_json(url, payload, headers=None, local=False):
             return json.load(response)
     except urllib.error.HTTPError as error:
         if error.code == 429:
-            raise ProviderError("Backend quota or rate limit reached (HTTP 429); no retry or paid fallback.") from None
+            raise ProviderError(
+                "Backend quota or rate limit reached (HTTP 429); no retry or paid fallback.",
+                status_code=error.code) from None
         if error.code in (401, 403):
-            raise ProviderError("Backend authentication or permission failed; check the local key and project access.") from None
-        raise ProviderError(f"Backend request failed (HTTP {error.code}); no answer was generated.") from None
+            raise ProviderError(
+                "Backend authentication or permission failed; check the local key and project access.",
+                status_code=error.code) from None
+        raise ProviderError(
+            f"Backend request failed (HTTP {error.code}); no answer was generated.",
+            status_code=error.code) from None
     except (urllib.error.URLError, TimeoutError, OSError):
         raise ProviderError("Backend connection failed; no answer was generated.") from None
     except (ValueError, UnicodeError):
@@ -179,8 +189,12 @@ def verified_sections():
 
 
 class LocalRetriever:
-    def __init__(self, context_limit=section_catalog.MAX_CONTEXT_BYTES):
+    def __init__(self, context_limit=section_catalog.MAX_CONTEXT_BYTES,
+                 chunk_strategy="section_aware"):
+        if chunk_strategy not in {"fixed_overlap", "section_aware"}:
+            raise ValueError(f"Unknown chunk strategy: {chunk_strategy}")
         self.context_limit = context_limit
+        self.chunk_strategy = chunk_strategy
         self.sections, _ = verified_sections()
         reviewed = json.loads((audit.ROOT / "data" / "reviewed_sections.json").read_text(
             encoding="utf-8"))["sections"]
@@ -203,7 +217,7 @@ class LocalRetriever:
             self.section_map[key] = (section, pages, doc)
             self.chunks.extend({**chunk, "source_url": doc["source_url"]}
                                for chunk in retrieval.make_chunks(part, section, pages,
-                                                                  tokenizer, "section_aware"))
+                                                                  tokenizer, chunk_strategy))
         self.vectors = np.asarray(list(self.model.embed(
             [chunk["embedding_text"] for chunk in self.chunks], batch_size=32)), dtype=np.float32)
         norms = np.linalg.norm(self.vectors, axis=1, keepdims=True)
@@ -219,6 +233,15 @@ class LocalRetriever:
         scores = self.vectors @ (vector / norm)
         order = sorted(range(len(self.chunks)),
                        key=lambda index: (-float(scores[index]), self.chunks[index]["chunk_id"]))
+        self.last_candidate_scores = {}
+        for index in order:
+            chunk = self.chunks[index]
+            if "part" not in chunk or "section_id" not in chunk:
+                continue
+            key = (chunk["part"], chunk["section_id"])
+            self.last_candidate_scores[key] = max(
+                self.last_candidate_scores.get(key, float("-inf")),
+                float(scores[index]))
         if not order or float(scores[order[0]]) < MIN_SCORE:
             return [], None
         top = self.chunks[order[0]]

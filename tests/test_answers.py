@@ -310,8 +310,15 @@ class AnswerTests(unittest.TestCase):
                 answers.select_with_gemini("Question", FakeRetriever([self.passage]).passages, "test-value")
         failure = urllib.error.HTTPError(answers.GEMINI_URL, 429, "quota", {}, io.BytesIO(b"secret"))
         with mock.patch("urllib.request.urlopen", side_effect=failure):
-            with self.assertRaisesRegex(answers.ProviderError, "quota or rate limit"):
+            with self.assertRaisesRegex(answers.ProviderError, "quota or rate limit") as raised:
                 answers.post_json(answers.GEMINI_URL, {})
+        self.assertEqual(raised.exception.status_code, 429)
+        unavailable = urllib.error.HTTPError(
+            answers.GEMINI_URL, 503, "unavailable", {}, io.BytesIO(b""))
+        with mock.patch("urllib.request.urlopen", side_effect=unavailable):
+            with self.assertRaisesRegex(answers.ProviderError, "HTTP 503") as raised:
+                answers.post_json(answers.GEMINI_URL, {})
+        self.assertEqual(raised.exception.status_code, 503)
         retriever = FakeRetriever([self.passage])
         with self.assertRaises(answers.ProviderError):
             answers.answer("Question", retriever, mock.Mock(side_effect=answers.ProviderError("quota")))
