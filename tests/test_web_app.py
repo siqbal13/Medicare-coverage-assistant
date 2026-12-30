@@ -208,6 +208,82 @@ def ask_button(app):
     return next(button for button in app.button if button.label == "Ask")
 
 
+class ErrorLoggingTests(unittest.TestCase):
+    SECRETS = ("SENTINEL-question", "SENTINEL-passage", "SENTINEL-key")
+
+    def setUp(self):
+        st.cache_resource.clear()
+        context = mock.patch.object(embedding_cache, "input_context",
+                                    return_value=("snapshot", "model-path", {}))
+        context.start()
+        self.addCleanup(context.stop)
+
+    def tearDown(self):
+        st.cache_resource.clear()
+
+    def test_unrecognized_files_and_messages_are_never_printed(self):
+        code = compile("def f():\n    raise KeyError('SENTINEL-key')\nf()",
+                       "SENTINEL-question", "exec")
+        output = io.StringIO()
+        with contextlib.redirect_stderr(output):
+            try:
+                try:
+                    exec(code, {})
+                except KeyError:
+                    raise RuntimeError("SENTINEL-passage") from None
+            except RuntimeError as error:
+                app_module.log_unexpected(error)
+        printed = output.getvalue()
+        self.assertIn("Unexpected error: RuntimeError", printed)
+        self.assertIn("Caused by: KeyError", printed)
+        self.assertIn("tests/test_web_app.py:", printed)
+        for secret in self.SECRETS:
+            self.assertNotIn(secret, printed)
+
+    def run_question(self, **failure):
+        output = io.StringIO()
+        with (
+            mock.patch.object(answers, "load_key", return_value="SENTINEL-key"),
+            mock.patch.object(answers, "LocalRetriever", return_value=fake_retriever()),
+            mock.patch.object(answers, "answer", **failure),
+            contextlib.redirect_stderr(output),
+        ):
+            app = AppTest.from_file("app.py").run()
+            app.checkbox[0].check()
+            app.text_input[0].set_value("SENTINEL-question")
+            ask_button(app).click().run()
+        self.assertFalse(app.exception)
+        return output.getvalue()
+
+    def test_unexpected_errors_print_type_and_location_only(self):
+        for kind in (RuntimeError, ValueError):
+            with self.subTest(kind=kind):
+                printed = self.run_question(side_effect=kind(" ".join(self.SECRETS)))
+                self.assertIn(f"Unexpected error: {kind.__name__}", printed)
+                self.assertRegex(printed, r"app\.py:\d+ in submit")
+                for secret in self.SECRETS:
+                    self.assertNotIn(secret, printed)
+
+    def test_expected_errors_are_not_reported_as_unexpected(self):
+        for error in (answers.ProviderError("down", status_code=503),
+                      web_support.LimitReached("daily"),
+                      answers.EvidenceError("display", "changed")):
+            with self.subTest(error=type(error).__name__):
+                self.assertNotIn("Unexpected error", self.run_question(side_effect=error))
+
+    def test_startup_failure_is_reported(self):
+        output = io.StringIO()
+        with (
+            mock.patch.object(answers, "LocalRetriever",
+                              side_effect=OSError("SENTINEL-key")),
+            contextlib.redirect_stderr(output),
+        ):
+            app = AppTest.from_file("app.py").run()
+        self.assertTrue(app.error)
+        self.assertIn("Unexpected error: OSError", output.getvalue())
+        self.assertNotIn("SENTINEL", output.getvalue())
+
+
 class StreamlitTests(unittest.TestCase):
     def setUp(self):
         st.cache_resource.clear()

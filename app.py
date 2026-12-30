@@ -1,8 +1,12 @@
 """Local Streamlit interface for the CMS snapshot evidence selector."""
 
 import html
+from pathlib import Path
 import re
+import sys
+import sysconfig
 import threading
+import traceback
 
 import streamlit as st
 
@@ -10,6 +14,7 @@ import answers
 import embedding_cache
 import web_support
 
+APP_DIR = Path(__file__).resolve().parent
 EXAMPLES = (
     ("Heart valve registry",
      "Which two stroke-related events must the registry track after an aortic heart valve replacement through a catheter?"),
@@ -168,6 +173,42 @@ def limit_message(error):
     return PROCESSING_MESSAGE
 
 
+def code_location(filename):
+    """Return a printable name only for a real project or installed Python file."""
+    try:
+        path = Path(filename).resolve()
+        if not path.is_file():
+            return None
+        for name in ("purelib", "platlib", "stdlib"):
+            root = Path(sysconfig.get_path(name)).resolve()
+            if path.is_relative_to(root):
+                return path.relative_to(root).as_posix()
+        return path.relative_to(APP_DIR).as_posix()
+    except (OSError, ValueError):
+        return None
+
+
+def log_unexpected(error):
+    """Print exception types and code locations to Terminal.
+
+    Messages, local variables and source lines are never read, since they can
+    contain the question, passages or the API key.
+    """
+    lines = []
+    seen = set()
+    label = "Unexpected error"
+    while error is not None and id(error) not in seen:
+        seen.add(id(error))
+        lines.append(f"{label}: {type(error).__name__}")
+        for frame, line in traceback.walk_tb(error.__traceback__):
+            location = code_location(frame.f_code.co_filename)
+            if location:
+                lines.append(f"  {location}:{line} in {frame.f_code.co_name}")
+        label = "Caused by"
+        error = error.__cause__ or error.__context__
+    print("\n".join(lines), file=sys.stderr, flush=True)
+
+
 def submit(question, services, session_attempts):
     try:
         key = answers.load_key(env={})
@@ -237,9 +278,12 @@ def submit(question, services, session_attempts):
         else:
             st.error("Google could not complete the request. Please try again later. "
                      "No automatic retry was made.")
-    except (answers.EvidenceError, ValueError):
+    except (answers.EvidenceError, ValueError) as error:
+        if not isinstance(error, answers.EvidenceError):
+            log_unexpected(error)
         st.error("The Medicare manual information could not be checked. No answer is available.")
-    except Exception:
+    except Exception as error:
+        log_unexpected(error)
         st.error("The local app could not complete the request. No answer is available.")
     finally:
         lock.release()
@@ -304,5 +348,6 @@ def main():
 if __name__ == "__main__":
     try:
         main()
-    except Exception:
+    except Exception as error:
+        log_unexpected(error)
         st.error("The app could not complete the request. No answer is available.")
