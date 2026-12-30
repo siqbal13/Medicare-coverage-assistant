@@ -430,7 +430,7 @@ def missing_material_required(question, sections):
     return None
 
 
-def answer(question, retriever, selector):
+def answer(question, retriever, selector, warn_on_irrelevant=False):
     if individual_question(question):
         return {"status": "abstained",
                 "reason": "Individual coverage or eligibility decisions are outside scope.",
@@ -455,9 +455,12 @@ def answer(question, retriever, selector):
     selection = selector(question, passages)
     chosen, validation_reason = validate_passage_ids(selection, passages)
     if not chosen:
+        if warn_on_irrelevant and selection != {"passage_ids": []}:
+            raise ProviderError("Gemini returned an invalid selection; no answer was generated.")
         return {"status": "abstained", "reason": validation_reason,
                 "passages": [], "retired_notice": retriever.retired_notice(retired)}
-    if not retriever.passages_relevant(question, chosen):
+    relevant = retriever.passages_relevant(question, chosen)
+    if not relevant and not warn_on_irrelevant:
         return {"status": "abstained", "reason": "Selected text did not meet the local relevance threshold.",
                 "passages": [], "retired_notice": retriever.retired_notice(retired)}
     try:
@@ -469,8 +472,11 @@ def answer(question, retriever, selector):
     if missing:
         return {"status": "abstained", "reason": missing,
                 "passages": [], "retired_notice": retriever.retired_notice(retired)}
-    return {"status": "evidence", "reason": None, "passages": chosen,
-            "sections": sections, "retired_notice": retriever.retired_notice(retired)}
+    result = {"status": "evidence", "reason": None, "passages": chosen,
+              "sections": sections, "retired_notice": retriever.retired_notice(retired)}
+    if warn_on_irrelevant:
+        result["relevance_warning"] = not relevant
+    return result
 
 
 def render(question, result, retriever):

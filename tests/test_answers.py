@@ -110,6 +110,40 @@ class AnswerTests(unittest.TestCase):
         self.assertIn("relevance", result["reason"])
         self.assertEqual(result["passages"], [])
 
+    def test_warning_mode_keeps_valid_low_score_evidence(self):
+        retriever = FakeRetriever([self.passage])
+        retriever.passages_relevant = mock.Mock(return_value=False)
+        result = answers.answer("What does the manual say?", retriever,
+                                lambda q, p: {"passage_ids": ["p1"]},
+                                warn_on_irrelevant=True)
+        self.assertEqual(result["status"], "evidence")
+        self.assertTrue(result["relevance_warning"])
+        self.assertEqual(result["sections"][0]["pages"][0]["text"], self.passage["text"])
+        retriever.passages_relevant.return_value = True
+        result = answers.answer("What does the manual say?", retriever,
+                                lambda q, p: {"passage_ids": ["p1"]},
+                                warn_on_irrelevant=True)
+        self.assertFalse(result["relevance_warning"])
+
+    def test_warning_mode_does_not_accept_invalid_ids_or_missing_evidence(self):
+        retriever = FakeRetriever([self.passage])
+        with self.assertRaises(answers.ProviderError):
+            answers.answer("What does the manual say?", retriever,
+                           lambda q, p: {"passage_ids": ["bad"]},
+                           warn_on_irrelevant=True)
+        result = answers.answer("What does the manual say?", retriever,
+                                lambda q, p: {"passage_ids": []},
+                                warn_on_irrelevant=True)
+        self.assertEqual(result["status"], "abstained")
+        self.assertIn("empty passage_ids", result["reason"])
+        retriever.resolve_sections = mock.Mock(
+            side_effect=answers.EvidenceError("incomplete_text", "Source is incomplete."))
+        result = answers.answer("What does the manual say?", retriever,
+                                lambda q, p: {"passage_ids": ["p1"]},
+                                warn_on_irrelevant=True)
+        self.assertEqual(result["status"], "abstained")
+        self.assertIn("incomplete", result["reason"])
+
     def test_answer_displays_complete_reviewed_section(self):
         first = "The source describes a specific policy with an applicable condition."
         second = " Other source text is not part of this selected answer."
@@ -129,6 +163,18 @@ class AnswerTests(unittest.TestCase):
         retriever.model.embed.return_value = iter([np.array([0.0, 1.0])])
         passages = [{"retrieval_text": "A complete but unrelated sentence."}]
         self.assertFalse(retriever.passages_relevant("Question", passages))
+
+    def test_warning_mode_keeps_the_retrieval_cutoff(self):
+        retriever = answers.LocalRetriever.__new__(answers.LocalRetriever)
+        retriever.model = mock.Mock()
+        retriever.model.query_embed.return_value = iter([np.array([1.0, 0.0])])
+        retriever.vectors = np.array([[0.4, 0.0]], dtype=np.float32)
+        retriever.chunks = [{"chunk_id": "low", "part": 1, "section_id": "20.1"}]
+        selector = mock.Mock()
+        result = answers.answer("What does the manual say?", retriever, selector,
+                                warn_on_irrelevant=True)
+        self.assertEqual(result["status"], "abstained")
+        selector.assert_not_called()
 
     def test_unrelated_and_individual_eligibility_questions_do_not_call_selector(self):
         selector = mock.Mock(side_effect=AssertionError("must not call backend"))
