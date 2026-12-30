@@ -290,7 +290,16 @@ def submit(question, services, session_attempts):
 
 
 def capture_question():
-    st.session_state["submitted_question"] = st.session_state.get("question_entry", "")
+    question = st.session_state.get("question_entry", "")
+    st.session_state["submitted_question"] = question
+    if question.strip():
+        st.session_state["asked_question"] = question.strip()
+
+
+def show_asked_question():
+    asked = st.session_state.get("asked_question")
+    if asked:
+        st.text(f"You asked: {asked}")
 
 
 def choose_example(question):
@@ -325,6 +334,8 @@ def main():
     question_area = st.container()
     result_area = st.container()
     question = st.session_state.pop("submitted_question", None)
+    with result_area:
+        show_asked_question()
     if question is not None:
         preserve_question = False
         with result_area:
@@ -350,4 +361,5 @@ if __name__ == "__main__":
         main()
     except Exception as error:
         log_unexpected(error)
+        show_asked_question()
         st.error("The app could not complete the request. No answer is available.")

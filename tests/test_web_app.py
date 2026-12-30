@@ -664,6 +664,90 @@ class StreamlitTests(unittest.TestCase):
                 self.assertIn(expected, [item.value for item in app.warning])
                 self.assertEqual(app.text_input[0].value, "What does the manual say?")
 
+    def test_asked_line_is_above_every_outcome(self):
+        question = "What does the manual say?"
+        outcomes = (
+            {"return_value": {"passage_ids": ["p1"]}},
+            {"return_value": {"passage_ids": []}},
+            {"side_effect": answers.ProviderError("down", status_code=503)},
+            {"side_effect": RuntimeError("boom")},
+        )
+        for outcome in outcomes:
+            with self.subTest(outcome=outcome):
+                st.cache_resource.clear()
+                with (
+                    mock.patch.object(answers, "load_key", return_value="fake-key"),
+                    mock.patch.object(answers, "LocalRetriever", return_value=fake_retriever()),
+                    mock.patch.object(answers, "select_with_gemini", **outcome),
+                    contextlib.redirect_stderr(io.StringIO()),
+                ):
+                    app = AppTest.from_file("app.py").run()
+                    self.assertFalse(app.text)
+                    app.checkbox[0].check()
+                    app.text_input[0].set_value(question)
+                    ask_button(app).click().run()
+                self.assertEqual([item.value for item in app.text], [f"You asked: {question}"])
+                elements = list(app.main)
+                asked = next(i for i, element in enumerate(elements) if element.type == "text")
+                self.assertIn(elements[asked + 1].type, ("subheader", "info", "error"))
+
+    def test_asked_line_stays_until_next_submission_and_is_not_kept(self):
+        first = "**bold** <b>x</b> :red[y] `code`\nSENTINEL second line"
+        second = "What does the manual say next?"
+        clock = Clock()
+        limiter = web_support.RequestLimiter(clock)
+        output = io.StringIO()
+        with (
+            mock.patch.object(web_support, "RequestLimiter", return_value=limiter),
+            mock.patch.object(answers, "load_key", return_value="fake-key"),
+            mock.patch.object(answers, "LocalRetriever", return_value=fake_retriever()),
+            mock.patch.object(answers, "select_with_gemini",
+                              return_value={"passage_ids": ["p1"]}) as selector,
+            contextlib.redirect_stdout(output), contextlib.redirect_stderr(output),
+        ):
+            app = AppTest.from_file("app.py").run()
+            app.checkbox[0].check()
+            app.text_input[0].set_value(first)
+            ask_button(app).click().run()
+            asked = [item.value for item in app.text]
+            self.assertEqual(len(asked), 1)
+            self.assertIn("**bold** <b>x</b> :red[y] `code`", asked[0])
+            self.assertFalse(any("SENTINEL" in item.value for item in app.markdown))
+            app.text_input[0].set_value("typed but not submitted").run()
+            self.assertEqual([item.value for item in app.text], asked)
+            app.button(key="example_0").click().run()
+            self.assertEqual([item.value for item in app.text], asked)
+            app.text_input[0].set_value("   ")
+            ask_button(app).click().run()
+            self.assertEqual([item.value for item in app.text], asked)
+            app.text_input[0].set_value(second)
+            ask_button(app).click().run()
+            self.assertEqual(selector.call_count, 1)
+            self.assertEqual([item.value for item in app.text], [f"You asked: {second}"])
+            self.assertEqual(app.text_input[0].value, second)
+            self.assertIn("Please wait 60 seconds before asking another question.",
+                          [item.value for item in app.warning])
+            clock.value = 61
+            app.text_input[0].set_value("A third question?")
+            ask_button(app).click().run()
+            self.assertEqual([item.value for item in app.text], ["You asked: A third question?"])
+            refreshed = AppTest.from_file("app.py").run()
+        self.assertFalse(refreshed.text)
+        self.assertNotIn("SENTINEL", output.getvalue())
+
+    def test_asked_line_is_shown_when_search_setup_fails_after_submission(self):
+        with mock.patch.object(answers, "LocalRetriever",
+                               side_effect=[fake_retriever(), OSError("changed")]):
+            app = AppTest.from_file("app.py").run()
+            app.checkbox[0].check()
+            app.text_input[0].set_value("What does the manual say?")
+            self.input_context.return_value = ("new snapshot", "model-path", {})
+            with contextlib.redirect_stderr(io.StringIO()):
+                ask_button(app).click().run()
+        self.assertEqual([item.value for item in app.text],
+                         ["You asked: What does the manual say?"])
+        self.assertTrue(app.error)
+
     def test_ui_rate_limit_blocks_a_second_provider_attempt(self):
         with (
             mock.patch.object(answers, "load_key", return_value="fake-key"),
