@@ -13,6 +13,7 @@ from streamlit.testing.v1 import AppTest
 import answers
 import app as app_module
 import chunk_comparison
+import embedding_cache
 import web_support
 from test_answers import FakeRetriever
 
@@ -69,13 +70,14 @@ class LimiterTests(unittest.TestCase):
         limiter = web_support.RequestLimiter(clock)
         session = []
         limiter.acquire(session)
-        with self.assertRaisesRegex(web_support.LimitReached, "in progress"):
+        with self.assertRaises(web_support.LimitReached) as caught:
             limiter.acquire([])
+        self.assertEqual(caught.exception.reason, "in_progress")
         limiter.release()
         clock.value = 59
         with self.assertRaises(web_support.LimitReached) as caught:
             limiter.acquire(session)
-        self.assertEqual(caught.exception.wait_seconds, 1)
+        self.assertEqual((caught.exception.reason, caught.exception.wait_seconds), ("minute", 1))
         for i in range(1, 10):
             clock.value = i * 60
             limiter.acquire(session)
@@ -83,7 +85,8 @@ class LimiterTests(unittest.TestCase):
         clock.value = 600
         with self.assertRaises(web_support.LimitReached) as caught:
             limiter.acquire(session)
-        self.assertEqual(caught.exception.wait_seconds, 86400 - 600)
+        self.assertEqual((caught.exception.reason, caught.exception.wait_seconds),
+                         ("daily", 86400 - 600))
         clock.value = 86400
         limiter.acquire(session)
         limiter.release()
@@ -208,6 +211,10 @@ def ask_button(app):
 class StreamlitTests(unittest.TestCase):
     def setUp(self):
         st.cache_resource.clear()
+        context = mock.patch.object(embedding_cache, "input_context",
+                                    return_value=("snapshot", "model-path", {}))
+        self.input_context = context.start()
+        self.addCleanup(context.stop)
 
     def tearDown(self):
         st.cache_resource.clear()
@@ -286,6 +293,7 @@ class StreamlitTests(unittest.TestCase):
                     for item in chunk_comparison.load_questions()}
         with (
             mock.patch.object(answers, "load_key") as key,
+            mock.patch.object(answers, "LocalRetriever", return_value=fake_retriever()) as retriever,
             mock.patch.object(answers, "select_with_gemini") as selector,
             mock.patch.object(answers, "post_json") as network,
         ):
@@ -298,6 +306,108 @@ class StreamlitTests(unittest.TestCase):
             key.assert_not_called()
             selector.assert_not_called()
             network.assert_not_called()
+            self.assertEqual(retriever.call_count, 1)
+
+    def test_follow_up_questions_submit_after_one_minute(self):
+        examples = [question for _, question in app_module.EXAMPLES]
+        typed = "What does the manual say about a screening?"
+        sequences = (
+            (("example", 0), ("example", 1)),
+            (("typed", typed), ("example", 0)),
+            (("example", 0), ("typed", typed)),
+        )
+        for sequence in sequences:
+            with self.subTest(sequence=sequence):
+                st.cache_resource.clear()
+                clock = Clock()
+                limiter = web_support.RequestLimiter(clock)
+                with (
+                    mock.patch.object(web_support, "RequestLimiter", return_value=limiter),
+                    mock.patch.object(answers, "load_key", return_value="fake-key"),
+                    mock.patch.object(answers, "LocalRetriever", return_value=fake_retriever()),
+                    mock.patch.object(answers, "select_with_gemini",
+                                      return_value={"passage_ids": ["p1"]}) as selector,
+                    mock.patch.object(answers, "post_json") as network,
+                ):
+                    app = AppTest.from_file("app.py").run()
+                    app.checkbox[0].check().run()
+                    expected = []
+                    for index, (kind, value) in enumerate(sequence):
+                        if kind == "example":
+                            app.button(key=f"example_{value}").click().run()
+                            question = examples[value]
+                            self.assertEqual(app.text_input[0].value, question)
+                        else:
+                            question = value
+                            app.text_input[0].set_value(question)
+                        expected.append(question)
+                        if index:
+                            clock.value = 61
+                        ask_button(app).click().run()
+                        self.assertFalse(app.exception)
+                        self.assertEqual(selector.call_count, index + 1)
+                        self.assertEqual(selector.call_args.args[0], question)
+                        self.assertTrue(any("Written policy text" in item.value
+                                            for item in app.markdown))
+                    self.assertEqual([call.args[0] for call in selector.call_args_list], expected)
+                    network.assert_not_called()
+
+    def test_rate_limit_preserves_example_and_retry_submits_it(self):
+        clock = Clock()
+        limiter = web_support.RequestLimiter(clock)
+        examples = [question for _, question in app_module.EXAMPLES]
+        with (
+            mock.patch.object(web_support, "RequestLimiter", return_value=limiter),
+            mock.patch.object(answers, "load_key", return_value="fake-key"),
+            mock.patch.object(answers, "LocalRetriever", return_value=fake_retriever()),
+            mock.patch.object(answers, "select_with_gemini",
+                              return_value={"passage_ids": ["p1"]}) as selector,
+            mock.patch.object(answers, "post_json") as network,
+        ):
+            app = AppTest.from_file("app.py").run()
+            app.checkbox[0].check().run()
+            app.button(key="example_0").click().run()
+            ask_button(app).click().run()
+            self.assertEqual(selector.call_count, 1)
+            app.button(key="example_1").click().run()
+            self.assertEqual(app.text_input[0].value, examples[1])
+            ask_button(app).click().run()
+            self.assertEqual(selector.call_count, 1)
+            self.assertIn("Please wait 60 seconds before asking another question.",
+                          [item.value for item in app.warning])
+            self.assertEqual(app.text_input[0].value, examples[1])
+            clock.value = 61
+            ask_button(app).click().run()
+            self.assertEqual(selector.call_count, 2)
+            self.assertEqual(selector.call_args.args[0], examples[1])
+            self.assertEqual(app.text_input[0].value, "")
+            network.assert_not_called()
+
+    def test_setup_reuses_resources_and_rebuilds_after_inputs_change(self):
+        with (
+            mock.patch.object(answers, "LocalRetriever", side_effect=lambda **_: fake_retriever()) as factory,
+            mock.patch.object(st, "spinner", wraps=st.spinner) as spinner,
+        ):
+            app = AppTest.from_file("app.py").run()
+            app.button(key="example_0").click().run()
+            self.assertEqual(factory.call_count, 1)
+            self.assertEqual(spinner.call_count, 1)
+            self.input_context.return_value = ("changed-snapshot", "model-path", {})
+            app.run()
+            self.assertFalse(app.exception)
+            self.assertEqual(factory.call_count, 2)
+            self.assertEqual(spinner.call_count, 2)
+
+    def test_setup_fails_closed_when_inputs_change_during_loading(self):
+        self.input_context.side_effect = [
+            ("before", "model-path", {}), ("after", "model-path", {}),
+        ]
+        with mock.patch.object(answers, "LocalRetriever", return_value=fake_retriever()):
+            app = AppTest.from_file("app.py").run()
+        self.assertFalse(app.exception)
+        self.assertTrue(app.error)
+        self.assertFalse(app.text_input)
+        self.assertNotIn("before", app.error[0].value)
 
     def test_empty_selection_abstains_and_provider_error_does_not_retry_or_leak(self):
         fake_question = "Distinctive private test question 231"
@@ -449,7 +559,8 @@ class StreamlitTests(unittest.TestCase):
                 "private passage_ids", status_code=403)):
             with self.subTest(error=type(error).__name__):
                 st.cache_resource.clear()
-                with mock.patch.object(answers, "load_key", side_effect=error):
+                with (mock.patch.object(answers, "load_key", side_effect=error),
+                      mock.patch.object(answers, "LocalRetriever", return_value=fake_retriever())):
                     app = AppTest.from_file("app.py").run()
                     app.checkbox[0].check()
                     app.text_input[0].set_value("What does the manual say?")
@@ -457,20 +568,25 @@ class StreamlitTests(unittest.TestCase):
                 self.assertFalse(app.exception)
                 self.assertTrue(app.error)
                 self.assertNotIn("passage_ids", " ".join(item.value for item in app.error))
-        st.cache_resource.clear()
-        with (
-            mock.patch.object(answers, "load_key", return_value="fake-key"),
-            mock.patch.object(answers, "LocalRetriever", return_value=fake_retriever()),
-            mock.patch.object(answers, "answer", side_effect=web_support.LimitReached(
-                "private passage_ids", wait_seconds=15)),
+        for reason, expected in (
+            ("minute", "Please wait 15 seconds before asking another question."),
+            ("daily", app_module.DAILY_LIMIT_MESSAGE),
+            ("in_progress", app_module.PROCESSING_MESSAGE),
         ):
-            app = AppTest.from_file("app.py").run()
-            app.checkbox[0].check()
-            app.text_input[0].set_value("What does the manual say?")
-            ask_button(app).click().run()
-        visible = " ".join(item.value for item in app.warning)
-        self.assertIn("15 seconds", visible)
-        self.assertNotIn("passage_ids", visible)
+            with self.subTest(reason=reason):
+                st.cache_resource.clear()
+                with (
+                    mock.patch.object(answers, "load_key", return_value="fake-key"),
+                    mock.patch.object(answers, "LocalRetriever", return_value=fake_retriever()),
+                    mock.patch.object(answers, "answer", side_effect=web_support.LimitReached(
+                        reason, wait_seconds=15)),
+                ):
+                    app = AppTest.from_file("app.py").run()
+                    app.checkbox[0].check()
+                    app.text_input[0].set_value("What does the manual say?")
+                    ask_button(app).click().run()
+                self.assertIn(expected, [item.value for item in app.warning])
+                self.assertEqual(app.text_input[0].value, "What does the manual say?")
 
     def test_ui_rate_limit_blocks_a_second_provider_attempt(self):
         with (
@@ -486,8 +602,7 @@ class StreamlitTests(unittest.TestCase):
             app.text_input[0].set_value("What does the manual say next?")
             ask_button(app).click().run()
         self.assertEqual(selector.call_count, 1)
-        self.assertTrue(any("free-use limit" in item.value for item in app.warning))
-        self.assertTrue(any("No automatic retry" in item.value for item in app.warning))
+        self.assertTrue(any(item.value.startswith("Please wait ") for item in app.warning))
 
 
 if __name__ == "__main__":

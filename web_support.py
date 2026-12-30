@@ -14,8 +14,9 @@ DAY = 24 * 60 * 60.0
 
 
 class LimitReached(Exception):
-    def __init__(self, message, wait_seconds=None):
-        super().__init__(message)
+    def __init__(self, reason, wait_seconds=None):
+        super().__init__(reason)
+        self.reason = reason  # "minute", "daily" or "in_progress"
         self.wait_seconds = wait_seconds
 
 
@@ -34,16 +35,17 @@ class RequestLimiter:
             self._attempts[:] = [stamp for stamp in self._attempts if now - stamp < DAY]
             session_attempts[:] = [stamp for stamp in session_attempts if now - stamp < DAY]
             if self._in_flight:
-                raise LimitReached("Another request is in progress. Please try again later.")
+                raise LimitReached("in_progress")
             waits = []
             for attempts, daily_limit in ((self._attempts, 30), (session_attempts, 10)):
                 if attempts and now - attempts[-1] < MINUTE:
-                    waits.append(MINUTE - (now - attempts[-1]))
+                    waits.append((MINUTE - (now - attempts[-1]), "minute"))
                 if len(attempts) >= daily_limit:
-                    waits.append(DAY - (now - attempts[-daily_limit]))
+                    waits.append((DAY - (now - attempts[-daily_limit]), "daily"))
             if waits:
-                raise LimitReached("The local free-use limit has been reached.",
-                                   max(1, math.ceil(max(waits))))
+                # Report whichever limit keeps the visitor waiting longest.
+                wait, reason = max(waits)
+                raise LimitReached(reason, max(1, math.ceil(wait)))
             self._attempts.append(now)
             session_attempts.append(now)
             self._in_flight = True

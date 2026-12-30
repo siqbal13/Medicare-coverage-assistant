@@ -16,6 +16,7 @@ from fastembed import TextEmbedding
 from tokenizers import Tokenizer
 
 import audit
+import embedding_cache
 import retrieval
 import section_catalog
 
@@ -190,7 +191,7 @@ def verified_sections():
 
 class LocalRetriever:
     def __init__(self, context_limit=section_catalog.MAX_CONTEXT_BYTES,
-                 chunk_strategy="section_aware"):
+                 chunk_strategy="section_aware", cache_context=None):
         if chunk_strategy not in {"fixed_overlap", "section_aware"}:
             raise ValueError(f"Unknown chunk strategy: {chunk_strategy}")
         self.context_limit = context_limit
@@ -202,7 +203,10 @@ class LocalRetriever:
             raise ValueError("Duplicate reviewed section metadata")
         self.catalog = section_catalog.SectionCatalog(
             self.sections, section_catalog.snapshot_graphics(self.sections), reviewed)
-        model_path, self.model_hashes = retrieval.model_files(local_only=True)
+        if cache_context is None:
+            model_path, self.model_hashes = retrieval.model_files(local_only=True)
+        else:
+            _, model_path, self.model_hashes = cache_context
         tokenizer = Tokenizer.from_file(str(model_path / "tokenizer.json"))
         tokenizer.no_truncation()
         self.model = TextEmbedding(retrieval.MODEL, specific_model_path=str(model_path),
@@ -218,12 +222,21 @@ class LocalRetriever:
             self.chunks.extend({**chunk, "source_url": doc["source_url"]}
                                for chunk in retrieval.make_chunks(part, section, pages,
                                                                   tokenizer, chunk_strategy))
-        self.vectors = np.asarray(list(self.model.embed(
-            [chunk["embedding_text"] for chunk in self.chunks], batch_size=32)), dtype=np.float32)
-        norms = np.linalg.norm(self.vectors, axis=1, keepdims=True)
-        if np.any(norms == 0) or not np.isfinite(self.vectors).all():
-            raise ValueError("Invalid document embeddings")
-        self.vectors /= norms
+        cache_path = embedding_cache.CACHE_DIR / f"{chunk_strategy}.npz"
+        key = (embedding_cache.cache_key(cache_context[0], chunk_strategy, self.chunks)
+               if cache_context is not None else None)
+        self.vectors = (embedding_cache.load(cache_path, key,
+                                             (len(self.chunks), self.model.embedding_size))
+                        if key is not None else None)
+        if self.vectors is None:
+            self.vectors = np.asarray(list(self.model.embed(
+                [chunk["embedding_text"] for chunk in self.chunks], batch_size=32)), dtype=np.float32)
+            norms = np.linalg.norm(self.vectors, axis=1, keepdims=True)
+            if np.any(norms == 0) or not np.isfinite(self.vectors).all():
+                raise ValueError("Invalid document embeddings")
+            self.vectors /= norms
+            if key is not None:
+                embedding_cache.save(cache_path, key, self.vectors)
 
     def candidates(self, question):
         vector = np.asarray(next(iter(self.model.query_embed(question))), dtype=np.float32)

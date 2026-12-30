@@ -7,6 +7,7 @@ import threading
 import streamlit as st
 
 import answers
+import embedding_cache
 import web_support
 
 EXAMPLES = (
@@ -22,6 +23,8 @@ MARKER_ONLY = re.compile(r"^(?:[•◦▪‣●○‧\-–]|(?:\d+|[A-Za-z]|[ivx
 TEXT_FENCE = re.compile(r"(?ms)^```(?:text|json)\n(.*?)\n```(?=\n|$)")
 NO_ANSWER = ("I don't know. I couldn't find an answer to this in the Medicare "
              "coverage manual sections I searched.")
+DAILY_LIMIT_MESSAGE = "The daily question limit has been reached. Please try again later."
+PROCESSING_MESSAGE = "Another question is still being processed. Please try again in a moment."
 RENDERED_EXPLANATION = (
     "The model selected passage IDs; the following is verbatim extracted section text and its "
     "detected references, not a model-written answer. Extraction and reference detection may "
@@ -76,7 +79,24 @@ def show_full_result(rendered):
 @st.cache_resource
 def shared_services():
     return {"limiter": web_support.RequestLimiter(), "retriever": None,
-            "retriever_lock": threading.Lock()}
+            "retriever_lock": threading.Lock(), "setup_lock": threading.Lock(),
+            "input_digest": None}
+
+
+def prepare_services():
+    services = shared_services()
+    with services["setup_lock"]:
+        context = embedding_cache.input_context()
+        if services["retriever"] is None or services["input_digest"] != context[0]:
+            with st.spinner("Preparing the Medicare manual for search. This may take a little while."):
+                with services["retriever_lock"]:
+                    retriever = answers.LocalRetriever(chunk_strategy="section_aware",
+                                                       cache_context=context)
+                    if embedding_cache.input_context()[0] != context[0]:
+                        raise ValueError("Retrieval inputs changed during initialization")
+                    services["retriever"] = retriever
+                    services["input_digest"] = context[0]
+    return services
 
 
 def show_warnings(result, retriever):
@@ -139,6 +159,15 @@ def show_warnings(result, retriever):
         st.warning("\n\n".join(f"- {warning}" for warning in warnings))
 
 
+def limit_message(error):
+    if error.reason == "minute":
+        unit = "second" if error.wait_seconds == 1 else "seconds"
+        return f"Please wait {error.wait_seconds} {unit} before asking another question."
+    if error.reason == "daily":
+        return DAILY_LIMIT_MESSAGE
+    return PROCESSING_MESSAGE
+
+
 def submit(question, services, session_attempts):
     try:
         key = answers.load_key(env={})
@@ -148,11 +177,9 @@ def submit(question, services, session_attempts):
         return
     lock = services["retriever_lock"]
     if not lock.acquire(blocking=False):
-        st.warning("Another question is being processed. Please try again later.")
-        return
+        st.warning(PROCESSING_MESSAGE)
+        return False
     try:
-        if services["retriever"] is None:
-            services["retriever"] = answers.LocalRetriever(chunk_strategy="section_aware")
         retriever = services["retriever"]
 
         def selector(text, passages):
@@ -199,9 +226,8 @@ def submit(question, services, session_attempts):
             if hasattr(retriever, "last_candidate_scores"):
                 del retriever.last_candidate_scores
     except web_support.LimitReached as error:
-        detail = f" Try again in at least {error.wait_seconds} seconds." if error.wait_seconds else ""
-        st.warning(f"The free-use limit has been reached or another question is being processed."
-                   f"{detail} No automatic retry was made.")
+        st.warning(limit_message(error))
+        return False
     except answers.ProviderError as error:
         if error.status_code == 429:
             st.error("Google's free limit has been reached. Please try again later. "
@@ -221,7 +247,6 @@ def submit(question, services, session_attempts):
 
 def capture_question():
     st.session_state["submitted_question"] = st.session_state.get("question_entry", "")
-    st.session_state["question_entry"] = ""
 
 
 def choose_example(question):
@@ -248,23 +273,32 @@ def main():
             "and human reviewers may read, annotate, and process them.")
     st.caption("[Google Gemini API terms](https://aistudio.google.com/docs/terms#data-use-unpaid). "
                "Browser, server, network and provider retention are outside this app's control.")
+    services = prepare_services()
     st.caption("Try a verified example question (selecting one does not submit it):")
     for index, (column, (label, example)) in enumerate(zip(st.columns(len(EXAMPLES)), EXAMPLES)):
         with column:
             st.button(label, key=f"example_{index}", on_click=choose_example, args=(example,))
-    with st.form("question_form", clear_on_submit=True):
-        st.text_input("Question", max_chars=500, key="question_entry")
-        submitted = st.form_submit_button("Ask", on_click=capture_question)
-    if submitted:
-        question = st.session_state.pop("submitted_question", "")
-        if not confirmed:
-            st.warning("Confirm the free-tier and permitted-use conditions before asking.")
-        elif not question.strip():
-            st.warning("Enter a question.")
-        else:
-            if "rate_attempts" not in st.session_state:
-                st.session_state["rate_attempts"] = []
-            submit(question.strip(), shared_services(), st.session_state["rate_attempts"])
+    question_area = st.container()
+    result_area = st.container()
+    question = st.session_state.pop("submitted_question", None)
+    if question is not None:
+        preserve_question = False
+        with result_area:
+            if not confirmed:
+                st.warning("Confirm the free-tier and permitted-use conditions before asking.")
+            elif not question.strip():
+                st.warning("Enter a question.")
+            else:
+                if "rate_attempts" not in st.session_state:
+                    st.session_state["rate_attempts"] = []
+                preserve_question = submit(question.strip(), services,
+                                           st.session_state["rate_attempts"]) is False
+        if not preserve_question:
+            st.session_state["question_entry"] = ""
+    with question_area:
+        with st.form("question_form"):
+            st.text_input("Question", max_chars=500, key="question_entry")
+            st.form_submit_button("Ask", on_click=capture_question)
 
 
 if __name__ == "__main__":
