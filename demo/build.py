@@ -21,26 +21,18 @@ sys.path.insert(0, str(ROOT))
 
 import answers  # noqa: E402
 import app  # noqa: E402
-import audit  # noqa: E402
-import chunk_comparison  # noqa: E402
 import section_catalog  # noqa: E402
 import web_support  # noqa: E402
 
 OUTPUT = ROOT / "demo" / "index.html"
 TEMPLATE = ROOT / "demo" / "template.html"
 REPOSITORY_URL = "https://github.com/siqbal13/Medicare-coverage-assistant"
-SOURCE_FILES = (
-    chunk_comparison.EVALUATION_PATH,
-    web_support.REFERENCE_PATH,
-    ROOT / "data" / "reviewed_sections.json",
-    ROOT / "data" / "snapshots" / "manifest.json",
-)
 WARNING_LINK = re.compile(r"\[([^\[\]]+)\]\((https://[^()\s]+)\)")
 
 
 def load_source():
     """The verified snapshot, without the embedding model the app also loads."""
-    sections, manifest = answers.verified_sections()
+    sections, _ = answers.verified_sections()
     reviewed = json.loads((ROOT / "data" / "reviewed_sections.json").read_text(
         encoding="utf-8"))["sections"]
     source = SimpleNamespace(
@@ -49,7 +41,7 @@ def load_source():
                      for part, section, pages, doc in sections},
         catalog=section_catalog.SectionCatalog(
             sections, section_catalog.snapshot_graphics(sections), reviewed))
-    return source, manifest
+    return source
 
 
 def warning_parts(message):
@@ -107,19 +99,6 @@ def example_buttons(records):
                      for label, question in app.EXAMPLES)
 
 
-def provenance(manifest):
-    rows = [(path.relative_to(ROOT).as_posix(),
-             hashlib.sha256(path.read_bytes()).hexdigest()) for path in SOURCE_FILES]
-    for doc in manifest["documents"]:
-        path = audit.SNAPSHOTS / doc["file"]
-        digest = hashlib.sha256(path.read_bytes()).hexdigest()
-        if digest != doc["sha256"]:
-            raise ValueError(f"{doc['file']} does not match the snapshot manifest")
-        rows.append((path.relative_to(ROOT).as_posix(), digest))
-    return "".join(f"<li><code>{html.escape(name)}</code><br>SHA-256 <code>{digest}</code></li>"
-                   for name, digest in rows)
-
-
 def csp_hash(page, tag):
     """Allow only this page's own inline block, so nothing else can load or run."""
     body = re.search(rf"<{tag}>(.*?)</{tag}>", page, re.DOTALL)[1]
@@ -127,22 +106,21 @@ def csp_hash(page, tag):
 
 
 def build():
-    source, manifest = load_source()
-    data = {"reference_label": app.REFERENCE_LABEL, "reference_scope": app.REFERENCE_SCOPE,
-            "refusal": app.REFERENCE_REFUSAL, "questions": question_records(source)}
+    source = load_source()
+    data = {"refusal": app.REFERENCE_REFUSAL, "questions": question_records(source)}
     # "<" is escaped so source text can never close the script element.
     encoded = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     values = {
         "REPOSITORY_URL": REPOSITORY_URL,
         "TAGLINE": html.escape(app.TAGLINE),
-        "STATUS_LINE": html.escape(app.STATUS_LINE),
+        "REFERENCE_LABEL": html.escape(app.REFERENCE_LABEL),
+        "REFERENCE_SCOPE": html.escape(app.REFERENCE_SCOPE),
         "EXAMPLES": example_buttons(data["questions"]),
         "CARDS": result_cards(),
         "TEST_SCOPE": html.escape(app.TEST_SCOPE),
         "TEST_NOTE": html.escape(app.TEST_NOTE),
         "TEST_CONTEXT": html.escape(app.TEST_CONTEXT),
         "SNAPSHOT_TERM": html.escape(app.USAGE_TERMS[1]),
-        "PROVENANCE": provenance(manifest),
     }
     page = TEMPLATE.read_text(encoding="utf-8")
     for name, value in values.items():

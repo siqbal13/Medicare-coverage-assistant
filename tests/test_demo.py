@@ -1,5 +1,6 @@
 """The static demo, checked against the reviewed data. Offline; no model calls."""
 
+import hashlib
 import html
 import importlib.util
 import json
@@ -19,17 +20,39 @@ except ImportError:
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = ROOT / "demo" / "index.html"
-NOTICE = ("Demo of reviewed test questions, not live search. Not medical or coverage advice. "
-          "Manual snapshot 2026-12-23. Not affiliated with CMS.")
+STATUS = ("Demo of reviewed test questions, not live search · Not medical or coverage advice · "
+          "Not affiliated with CMS · Snapshot 2026-12-23")
+SUMMARY = "Small self-reviewed test from the full app; not a measure of general accuracy."
 CAVEATS = (
+    "Reviewed reference passage, not a live answer.",
+    "The reviewed quote is shown with its surrounding sentences and lists, "
+    "word for word from the manual snapshot.",
     "Checked against the full selected sections, including text under Show more, "
     "not only the first passage shown.",
     "Small self-reviewed test, run before the latest gate change; "
     "not a measure of general accuracy.",
     "Scoring was AI-assisted and self-reviewed. Response time covers the Gemini call only, "
     "not search or display.",
-    "The extended context shown around them was not independently reviewed.",
+    "These results are from the app, which uses a model to select passages. "
+    "This page makes no model calls.",
+    "PDF links open the files on cms.gov, which may differ from the saved snapshot.",
+    "The author reviewed the original supporting quotations on 2026-12-28.",
+    "The author checked the 20 displayed passages on 2026-12-31; "
+    "they have not been independently reviewed.",
+    "A passage answers only the narrow question and is not a complete list of coverage "
+    "requirements.",
 )
+# The reviewed files the page is built from. Update a digest only after reviewing the change.
+SOURCE_DIGESTS = {
+    "data/reference_passages.json":
+        "88df5759065b55b4474a49a7597ebffd725a52661a455ee0dd65c444819973ec",
+    "data/reviewed_sections.json":
+        "ff5706ed0c40651caaa0d5684c771fb28e570b40938adf2390e400a28fc7eaa3",
+    "data/snapshots/manifest.json":
+        "7ad062abdac19eab1603a16b92f9b647c4f37ade34cc4d4db5be067f781ba00a",
+    "reports/evaluation-set-draft.md":
+        "8cbbcd59f8e0da88389833ed4eb56448abe46f8c00c41b343b49228131b22df6",
+}
 
 spec = importlib.util.spec_from_file_location("demo_build", ROOT / "demo" / "build.py")
 demo_build = importlib.util.module_from_spec(spec)
@@ -53,6 +76,15 @@ class DemoDataTests(unittest.TestCase):
     def test_committed_page_is_what_the_source_data_generates(self):
         self.assertTrue(self.page == demo_build.build(),
                         "demo/index.html is out of date; run: .venv/bin/python demo/build.py")
+
+    def test_reviewed_source_files_are_unchanged(self):
+        for name, digest in SOURCE_DIGESTS.items():
+            self.assertEqual(hashlib.sha256((ROOT / name).read_bytes()).hexdigest(), digest, name)
+        manifest = json.loads((audit.SNAPSHOTS / "manifest.json").read_text(encoding="utf-8"))
+        for doc in manifest["documents"]:
+            pdf = (audit.SNAPSHOTS / doc["file"]).read_bytes()
+            self.assertEqual(hashlib.sha256(pdf).hexdigest(), doc["sha256"], doc["file"])
+        self.assertIsNone(re.search(r"SHA-256|demo/build\.py|\b[0-9a-f]{64}\b", self.page))
 
     def test_questions_quotes_sections_and_page_links_match_the_reviewed_sources(self):
         records = chunk_comparison.load_questions()
@@ -108,10 +140,15 @@ class DemoDataTests(unittest.TestCase):
     def test_notice_results_and_repository_link_are_in_the_page(self):
         # The page keeps dates on one line with non-breaking hyphens.
         text = html.unescape(self.page).replace("\u2011", "-")
-        for wording in (NOTICE, app.TAGLINE, "Not medical or coverage advice · Manual snapshot",
-                        "About this demo", *CAVEATS, "20/20", "10/10", "~1 s", "30 Questions Self Reviewed",
+        for wording in (app.TAGLINE, "20/20", "10/10", "~1 s", "30 Questions Self Reviewed",
                         'href="https://github.com/siqbal13/Medicare-coverage-assistant"'):
             self.assertIn(wording, text)
+        for wording in (STATUS, SUMMARY, *CAVEATS):
+            self.assertEqual(text.count(wording), 1, wording)
+        about = re.search(r"<details>.*?</details>", text, re.DOTALL)[0]
+        for wording in CAVEATS:
+            self.assertIn(wording, about)
+        self.assertNotIn("was not independently reviewed", text)
 
     def test_page_is_self_contained_with_no_inputs_or_network_code(self):
         markup = re.sub(r"<script.*?</script>", "", self.page, flags=re.DOTALL)
@@ -210,7 +247,7 @@ class DemoBrowserTests(unittest.TestCase):
 
     def test_stays_light_when_the_computer_is_dark_and_motion_is_reduced(self):
         page = self.open(color_scheme="dark", reduced_motion="reduce")
-        colors = page.evaluate("""() => ['body', '#picker', '.notice'].map((s) => {
+        colors = page.evaluate("""() => ['body', '#picker', '.status'].map((s) => {
             const style = getComputedStyle(document.querySelector(s));
             return [style.color, style.backgroundColor];
         })""")
@@ -224,7 +261,12 @@ class DemoBrowserTests(unittest.TestCase):
     def test_keyboard_and_narrow_window(self):
         page = self.open(viewport={"width": 320, "height": 640})
         outline = "e => getComputedStyle(e).outlineStyle"
-        for selector in ("#picker", "summary", ".examples button:first-child"):
+        self.assertFalse(page.eval_on_selector("details", "e => e.open"))
+        picker = page.locator("#picker").bounding_box()
+        first = page.locator(".examples button").first.bounding_box()
+        self.assertEqual(picker["height"], first["height"])
+        self.assertLess(first["y"] - (picker["y"] + picker["height"]), 16)
+        for selector in ("#picker", ".examples button:first-child"):
             page.keyboard.press("Tab")
             self.assertTrue(page.eval_on_selector(selector, "e => e === document.activeElement"),
                             selector)
@@ -238,7 +280,12 @@ class DemoBrowserTests(unittest.TestCase):
         page.keyboard.type("8. ")
         self.assertEqual(page.input_value("#picker"), "8")
         self.assertGreater(page.locator(".warnings li").count(), 0)
-        page.locator("summary").click()
+        self.assertTrue(page.locator(".warnings").is_visible())
+        page.locator("summary").focus()
+        page.keyboard.press("Enter")
+        self.assertTrue(page.eval_on_selector("details", "e => e.open"))
+        page.keyboard.press("Tab")
+        self.assertTrue(page.eval_on_selector(".repository a", "e => e === document.activeElement"))
         self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), 320)
         self.assertEqual(self.errors, [])
 

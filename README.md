@@ -111,6 +111,9 @@ rebuild and check it with the environment from **Run locally**:
 .venv/bin/python -m unittest tests.test_demo
 ```
 
+The tests pin the SHA-256 of the reviewed files; after reviewing a change to one,
+update its digest in `tests/test_demo.py`.
+
 The browser checks run only with Playwright installed
 (`.venv/bin/python -m pip install playwright`) and Google Chrome; otherwise they
 are skipped.
