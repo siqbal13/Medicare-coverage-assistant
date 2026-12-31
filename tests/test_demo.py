@@ -7,6 +7,7 @@ import re
 import unittest
 from pathlib import Path
 
+import app
 import audit
 import chunk_comparison
 import web_support
@@ -105,8 +106,10 @@ class DemoDataTests(unittest.TestCase):
                         self.assertRegex(part["url"], r"^https://www\.cms\.gov/.+\.pdf#page=\d+$")
 
     def test_notice_results_and_repository_link_are_in_the_page(self):
-        text = html.unescape(self.page)
-        for wording in (NOTICE, *CAVEATS, "20/20", "10/10", "~1 s", "30 Questions Self Reviewed",
+        # The page keeps dates on one line with non-breaking hyphens.
+        text = html.unescape(self.page).replace("\u2011", "-")
+        for wording in (NOTICE, app.TAGLINE, "Not medical or coverage advice · Manual snapshot",
+                        "About this demo", *CAVEATS, "20/20", "10/10", "~1 s", "30 Questions Self Reviewed",
                         'href="https://github.com/siqbal13/Medicare-coverage-assistant"'):
             self.assertIn(wording, text)
 
@@ -160,12 +163,12 @@ class DemoBrowserTests(unittest.TestCase):
                 if not item["passages"]:
                     self.assertEqual(result.locator(".info").text_content(),
                                      "Information unavailable")
-                    self.assertEqual(result.locator("a, blockquote, .warnings").count(), 0)
+                    self.assertEqual(result.locator("a, .passage, .warnings").count(), 0)
                     continue
-                self.assertEqual(result.locator("h3").all_text_contents(),
+                self.assertEqual(result.locator("h2").all_text_contents(),
                                  [f"NCD {p['ncd']} — {p['title']}" for p in item["passages"]])
                 pages = [(p, g) for p in item["passages"] for g in p["pages"]]
-                self.assertEqual(result.locator("blockquote p").all_text_contents(),
+                self.assertEqual(result.locator(".passage p").all_text_contents(),
                                  [text for _, g in pages for text in g["paragraphs"]])
                 self.assertEqual(result.locator(".page").all_text_contents(),
                                  [f"Part {p['part']}, PDF page {g['pdf_page']}" for p, g in pages])
@@ -182,9 +185,53 @@ class DemoBrowserTests(unittest.TestCase):
         self.assertEqual(self.requests, [PAGE.as_uri()])
         self.assertEqual(self.errors, [])
 
-    def test_keyboard_narrow_window_and_dark_mode(self):
-        page = self.open(viewport={"width": 320, "height": 640}, color_scheme="dark")
-        page.keyboard.press("Tab")
+    def test_example_buttons_show_their_reviewed_passages(self):
+        page = self.open(offline=True)
+        buttons = page.locator(".examples button")
+        self.assertEqual(buttons.all_text_contents(), [label for label, _ in app.EXAMPLES])
+        for index, (label, question) in enumerate(app.EXAMPLES):
+            with self.subTest(label=label):
+                item = next(q for q in self.data["questions"] if q["question"] == question)
+                buttons.nth(index).click()
+                self.assertEqual(page.input_value("#picker"), str(item["number"]))
+                self.assertEqual(page.locator("#result .question").text_content(), question)
+                self.assertEqual(page.locator("#result .passage p").all_text_contents(),
+                                 [text for p in item["passages"] for g in p["pages"]
+                                  for text in g["paragraphs"]])
+                self.assertEqual(page.locator("#result .warnings li").all_text_contents(),
+                                 [warning_text(parts) for parts in item["warnings"]])
+                self.assertEqual(
+                    [buttons.nth(i).get_attribute("aria-pressed") for i in range(3)],
+                    ["true" if i == index else "false" for i in range(3)])
+        page.select_option("#picker", "2")
+        self.assertEqual(page.locator('button[aria-pressed="true"]').count(), 0)
+        self.assertEqual(self.requests, [PAGE.as_uri()])
+        self.assertEqual(self.errors, [])
+
+    def test_stays_light_when_the_computer_is_dark_and_motion_is_reduced(self):
+        page = self.open(color_scheme="dark", reduced_motion="reduce")
+        colors = page.evaluate("""() => ['body', '#picker', '.notice'].map((s) => {
+            const style = getComputedStyle(document.querySelector(s));
+            return [style.color, style.backgroundColor];
+        })""")
+        ink, clear = "rgb(34, 34, 34)", "rgba(0, 0, 0, 0)"
+        self.assertEqual(colors, [[ink, "rgb(253, 251, 244)"], [ink, "rgb(255, 255, 255)"],
+                                  [ink, clear]])
+        page.locator(".examples button").first.click()
+        self.assertEqual(page.evaluate("document.getAnimations().length"), 0)
+        self.assertEqual(self.errors, [])
+
+    def test_keyboard_and_narrow_window(self):
+        page = self.open(viewport={"width": 320, "height": 640})
+        outline = "e => getComputedStyle(e).outlineStyle"
+        for selector in ("#picker", "summary", ".examples button:first-child"):
+            page.keyboard.press("Tab")
+            self.assertTrue(page.eval_on_selector(selector, "e => e === document.activeElement"),
+                            selector)
+            self.assertEqual(page.eval_on_selector(selector, outline), "solid")
+        page.keyboard.press("Enter")
+        self.assertEqual(page.input_value("#picker"), "1")
+        page.locator("#picker").focus()
         self.assertEqual(page.evaluate("document.activeElement.id"), "picker")
         self.assertEqual(page.eval_on_selector("#picker", "e => getComputedStyle(e).outlineStyle"),
                          "solid")
@@ -193,8 +240,6 @@ class DemoBrowserTests(unittest.TestCase):
         self.assertGreater(page.locator(".warnings li").count(), 0)
         page.locator("summary").click()
         self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), 320)
-        self.assertEqual(page.eval_on_selector("body", "e => getComputedStyle(e).backgroundColor"),
-                         "rgb(30, 29, 26)")
         self.assertEqual(self.errors, [])
 
     def test_only_expected_https_links_become_clickable(self):

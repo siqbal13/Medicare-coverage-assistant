@@ -99,6 +99,14 @@ def result_cards():
                    for value, label in cards)
 
 
+def example_buttons(records):
+    """The app's example buttons, each tied to the reviewed question with the same wording."""
+    numbers = {record["question"]: record["number"] for record in records}
+    return "\n".join(f'<button type="button" data-question="{numbers[question]}" '
+                     f'aria-pressed="false">{html.escape(label)}</button>'
+                     for label, question in app.EXAMPLES)
+
+
 def provenance(manifest):
     rows = [(path.relative_to(ROOT).as_posix(),
              hashlib.sha256(path.read_bytes()).hexdigest()) for path in SOURCE_FILES]
@@ -126,6 +134,9 @@ def build():
     encoded = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     values = {
         "REPOSITORY_URL": REPOSITORY_URL,
+        "TAGLINE": html.escape(app.TAGLINE),
+        "STATUS_LINE": html.escape(app.STATUS_LINE),
+        "EXAMPLES": example_buttons(data["questions"]),
         "CARDS": result_cards(),
         "TEST_SCOPE": html.escape(app.TEST_SCOPE),
         "TEST_NOTE": html.escape(app.TEST_NOTE),
