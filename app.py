@@ -67,7 +67,7 @@ TEST_CONTEXT = ("Scoring was AI-assisted and self-reviewed. Response time covers
 REFERENCE_LABEL = "Reviewed reference passage, not a live answer."
 REFERENCE_SCOPE = ("The reviewed quote is shown with its surrounding sentences and lists, "
                    "word for word from the manual snapshot.")
-REFERENCE_REFUSAL = "The documents don't answer this, so the app should say I don't know."
+REFERENCE_REFUSAL = "Information unavailable"
 BULLET = re.compile(r"^(?:[•◦▪‣●○‧\-–]|(?:\d+|[A-Za-z]|[ivxlcdmIVXLCDM]+)[.)])(?:\s+|$)")
 MARKER_ONLY = re.compile(r"^(?:[•◦▪‣●○‧\-–]|(?:\d+|[A-Za-z]|[ivxlcdmIVXLCDM]+)[.)])$")
 TEXT_FENCE = re.compile(r"(?ms)^```(?:text|json)\n(.*?)\n```(?=\n|$)")

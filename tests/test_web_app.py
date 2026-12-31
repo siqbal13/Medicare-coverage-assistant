@@ -1096,7 +1096,7 @@ class ReferenceTests(unittest.TestCase):
                     shown = [item.value for item in app.markdown]
                     captions = [item.value for item in app.caption]
                     if not entry["spans"]:
-                        self.assertIn(app_module.REFERENCE_REFUSAL,
+                        self.assertIn("Information unavailable",
                                       [item.value for item in app.info])
                         self.assertNotIn(app_module.REFERENCE_LABEL, captions)
                         self.assertFalse(any("PDF page" in value for value in shown))
