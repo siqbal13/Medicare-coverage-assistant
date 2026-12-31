@@ -1,0 +1,319 @@
+/* Visual styling only. Local system fonts; no external resources. */
+:root {
+    color-scheme: light;
+}
+
+/* One left-aligned column, 720px of content */
+[data-testid="stMainBlockContainer"] {
+    max-width: 47.5rem;
+    padding: 3.5rem 1.25rem 4rem;
+}
+
+[data-testid="stMainBlockContainer"] > [data-testid="stVerticalBlock"] {
+    gap: 1rem;
+}
+
+/* The Enter-key script needs no space on the page */
+.stElementContainer:has(iframe[title="st.iframe"]) {
+    display: none;
+}
+
+h1 {
+    padding: 0 !important;
+    font-size: clamp(1rem, 5.1vw, 1.75rem) !important;
+    font-weight: 600 !important;
+    line-height: 1.25 !important;
+    white-space: nowrap;
+}
+
+h2, h3 {
+    font-size: 1.2rem !important;
+    line-height: 1.35 !important;
+}
+
+[data-testid="stCaptionContainer"],
+[data-testid="stCaptionContainer"] p {
+    color: #222222;
+    opacity: 1;
+    font-size: 0.82rem;
+    line-height: 1.4;
+}
+
+a {
+    text-decoration: underline !important;
+    overflow-wrap: anywhere;
+}
+
+/* Buttons. Pink is only for Ask and the selected example. */
+[data-testid="stButton"] button,
+[data-testid="stFormSubmitButton"] button {
+    color: #222222;
+    border: 1px solid #222222;
+    border-radius: 0.625rem;
+    min-height: 2.5rem;
+    padding: 0.35rem 1rem;
+}
+
+[data-testid="stButton"] button {
+    background: #FFFFFF;
+}
+
+[data-testid="stButton"] button p {
+    font-size: 0.875rem;
+}
+
+[data-testid="stFormSubmitButton"] button {
+    background: #F7CFD8;
+    min-width: 5rem;
+}
+
+[data-testid="stButton"] button:hover,
+[data-testid="stFormSubmitButton"] button:hover {
+    color: #222222;
+    border-color: #222222;
+    box-shadow: 0 0 0 1px #222222;
+}
+
+[data-testid="stForm"] {
+    border: none;
+    padding: 0;
+}
+
+/* The examples wrap in a row */
+.st-key-examples {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.st-key-examples > * {
+    width: auto !important;
+    flex: 0 0 auto;
+}
+
+.st-key-examples > :first-child {
+    flex-basis: 100%;
+}
+
+.st-key-status {
+    margin: 0.5rem 0;
+}
+
+[data-testid="stCheckbox"] p {
+    font-size: 0.85rem;
+    line-height: 1.35;
+}
+
+[data-testid="stExpander"] details {
+    border: 1px solid #222222;
+    border-radius: 0.625rem;
+}
+
+/* The terms stay quiet: a faint edge and small text */
+[data-testid="stForm"] [data-testid="stExpander"] details {
+    border-color: #D8D6CE;
+}
+
+[data-testid="stForm"] summary p {
+    font-size: 0.85rem;
+}
+
+.st-key-tested {
+    border-top: 1px solid #D8D6CE;
+    padding-top: 0.5rem;
+    margin-top: 1.5rem;
+    gap: 0.6rem;
+}
+
+.test-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.5rem;
+    color: #222222;
+    text-align: center;
+}
+
+.test-cards div {
+    background: #FFFFFF;
+    border: 1px solid #D8D6CE;
+    border-radius: 0.625rem;
+    padding: 0.75rem 0.25rem;
+}
+
+.test-cards strong {
+    display: block;
+    font-size: clamp(1.3rem, 6vw, 1.9rem);
+    line-height: 1.3;
+}
+
+.test-cards span {
+    display: block;
+    font-size: 0.75rem;
+    line-height: 1.35;
+}
+
+[data-testid="stTextArea"] [data-baseweb="textarea"],
+[data-testid="stTextArea"] [data-baseweb="base-input"],
+[data-testid="stTextArea"] textarea {
+    background: #FFFFFF;
+}
+
+/* About two lines tall, growing with longer questions */
+[data-testid="stTextArea"] [data-baseweb="textarea"],
+[data-testid="stTextArea"] [data-baseweb="base-input"] {
+    height: auto !important;
+}
+
+[data-testid="stTextArea"] textarea {
+    resize: none;
+    field-sizing: content;
+    height: auto !important;
+    min-height: 4.5rem !important;
+    max-height: none !important;
+    line-height: 1.5;
+}
+
+/* Streamlit's hint names Cmd+Enter; plain Enter submits here. It sits on the label
+   line so it never covers the question. */
+[data-testid="stTextArea"] [data-testid="InputInstructions"] {
+    top: 0.15rem;
+    bottom: auto;
+    right: 0;
+    font-size: 0;
+}
+
+[data-testid="stTextArea"] [data-testid="InputInstructions"]::after {
+    content: "Enter to ask · 500 characters max";
+    font-size: 0.75rem;
+    color: #222222;
+}
+
+/* Compact notes */
+[data-testid="stAlertContainer"] {
+    border: 1px solid #222222;
+    border-radius: 0.625rem;
+    padding: 0.5rem 0.75rem;
+    color: #222222;
+    font-size: 0.9rem;
+}
+
+[data-testid="stAlertContainer"] p,
+[data-testid="stAlertContainer"] li {
+    color: #222222;
+}
+
+[data-testid="stAlertContainer"]:has([data-testid="stAlertContentInfo"]) {
+    background: #D9E5DA;
+}
+
+/* Warnings and errors keep a coloured edge and a symbol */
+[data-testid="stAlertContainer"]:has([data-testid="stAlertContentWarning"]) {
+    background: #FFFFFF;
+    border-color: #8E2444;
+}
+
+[data-testid="stAlertContentWarning"]::before {
+    color: #8E2444;
+}
+
+[data-testid="stAlertContainer"]:has([data-testid="stAlertContentError"]) {
+    background: #FFFFFF;
+    border-color: #9B1C10;
+}
+
+[data-testid="stAlertContentError"]::before {
+    color: #9B1C10;
+}
+
+[data-testid="stAlertContentWarning"],
+[data-testid="stAlertContentError"] {
+    position: relative;
+    padding-left: 1.5rem;
+}
+
+[data-testid="stAlertContentWarning"]::before,
+[data-testid="stAlertContentError"]::before {
+    content: "⚠";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+/* "You asked" and other plain text: body font, wraps in narrow windows */
+[data-testid="stText"],
+[data-testid="stText"] div {
+    font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* "Thinking!" is the only loading indicator. Connection errors are not hidden. */
+[data-testid="stStatusWidget"],
+[data-testid="stAppDeployButton"],
+[data-testid="stDecoration"],
+[data-testid="stSpinner"],
+[data-testid="stAppSkeleton"] {
+    display: none !important;
+}
+
+.thinking {
+    color: #222222;
+    font-weight: 600;
+    text-align: center;
+}
+
+.thinking-startup {
+    max-width: 20rem;
+    margin: 0 auto;
+}
+
+.thinking-track {
+    height: 0.9rem;
+    margin-top: 0.35rem;
+    overflow: hidden;
+    background: #D9E5DA;
+    border: 1px solid #222222;
+    border-radius: 1rem;
+}
+
+.thinking-track div {
+    width: 40%;
+    height: 100%;
+    background: #F7CFD8;
+    border: 1px solid #222222;
+    border-radius: 1rem;
+    animation: thinking-slide 1.4s ease-in-out infinite alternate;
+}
+
+@keyframes thinking-slide {
+    from { transform: translateX(0); }
+    to { transform: translateX(150%); }
+}
+
+/* Still stripes, so a stopped bar is not read as a percentage */
+@media (prefers-reduced-motion: reduce) {
+    .thinking-track div {
+        width: 100%;
+        animation: none;
+        background: repeating-linear-gradient(135deg, #F7CFD8 0 0.5rem, #D9E5DA 0.5rem 1rem);
+    }
+}
+
+/* Hide the previous result while the next one is being prepared. Not for the startup
+   bar, which sits above the notices. */
+.stElementContainer:has(.thinking:not(.thinking-startup)) ~ * {
+    display: none !important;
+}
+
+/* Keyboard focus */
+button:focus-visible,
+a:focus-visible,
+summary:focus-visible,
+[data-testid="stCheckbox"] label:has(input:focus-visible),
+[data-testid="stTextArea"] [data-baseweb="textarea"]:focus-within {
+    outline: 3px solid #222222 !important;
+    outline-offset: 3px;
+}

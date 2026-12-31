@@ -1,0 +1,5750 @@
+{
+  "part": 4,
+  "toc_pdf_pages": [
+    1,
+    4
+  ],
+  "body_pdf_pages": [
+    5,
+    125
+  ],
+  "appendix_start_pdf_page": 126,
+  "entries": [
+    {
+      "id": "200",
+      "title": "Pharmacology",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "200",
+          "title": "Pharmacology",
+          "pdf_page": 5,
+          "offset": 0,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "200.1",
+      "title": "Nesiritide for Treatment of Heart Failure Patients (Effective March 2, 2006)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "200.1",
+          "title": "Nesiritide for Treatment of Heart Failure Patients (Effective March 2, 2006)",
+          "pdf_page": 5,
+          "offset": 72,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "200.2",
+      "title": "Nebulized Beta Adrenergic Agonist Therapy for Lung Diseases - (Effective September 10, 2007)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "200.2",
+          "title": "Nebulized Beta Adrenergic Agonist Therapy for Lung Diseases – (Effective September 10, 2007)",
+          "pdf_page": 5,
+          "offset": 1378,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "200.3",
+      "title": "Monoclonal Antibodies Directed Against Amyloid for the Treatment of Alzheimer’s Disease (AD)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "200.3",
+          "title": "Monoclonal Antibodies Directed Against Amyloid for the Treatment of Alzheimer’s Disease (AD)",
+          "pdf_page": 6,
+          "offset": 606,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "210",
+      "title": "Prevention",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "210",
+          "title": "Prevention",
+          "pdf_page": 8,
+          "offset": 1571,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "210.1",
+      "title": "Prostate Cancer Screening Tests",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "210.1",
+          "title": "Prostate Cancer Screening Tests",
+          "pdf_page": 8,
+          "offset": 1611,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "210.2",
+      "title": "Screening Pap Smears and Pelvic Examinations for Early Detection of Cervical or Vaginal Cancer",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "210.2",
+          "title": "Screening Pap Smears and Pelvic Examinations for Early Detection of Cervical or Vaginal Cancer",
+          "pdf_page": 9,
+          "offset": 1548,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "210.2.1",
+      "title": "Screening for Cervical Cancer with Human Papillomavirus (HPV) Testing (Effective July 9, 2015)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "210.2.1",
+          "title": "Screening for Cervical Cancer with Human Papillomavirus (HPV) Testing (Effective July 9, 2015)",
+          "pdf_page": 10,
+          "offset": 2448,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "210.3",
+      "title": "Colorectal Cancer Screening Tests",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "210.3",
+          "title": "Colorectal Cancer Screening Tests",
+          "pdf_page": 11,
+          "offset": 1340,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "210.4",
+      "title": "Smoking and Tobacco-Use Cessation Counseling (Effective March 22, 2005) (RETIRED)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "210.4",
+          "title": "Smoking and Tobacco-Use Cessation Counseling (RETIRED)",
+          "pdf_page": 13,
+          "offset": 1987,
+          "revision_on_page": true,
+          "title_similarity": 0.812
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "210.4.1",
+      "title": "Counseling to Prevent Tobacco Use (Effective August 25, 2010)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "210.4.1",
+          "title": "Counseling to Prevent Tobacco Use (Effective August 25, 2010)",
+          "pdf_page": 13,
+          "offset": 2284,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "210.5",
+      "title": "Diabetes Screening Tests (Effective January 1, 2005)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "210.5",
+          "title": "Diabetes Screening Tests (Effective January 1, 2005)",
+          "pdf_page": 14,
+          "offset": 2954,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "210.6",
+      "title": "Screening for Hepatitis B Virus (HBV) Infection",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "210.6",
+          "title": "Screening for Hepatitis B Virus (HBV) Infection",
+          "pdf_page": 14,
+          "offset": 3026,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "210.7",
+      "title": "Screening for Human Immunodeficiency Virus (HIV)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "210.7",
+          "title": "Screening for Human Immunodeficiency Virus (HIV)",
+          "pdf_page": 16,
+          "offset": 467,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "210.8",
+      "title": "Screening and Behavioral Counseling Interventions in Primary Care to Reduce Alcohol Misuse (Effective October 14, 2011)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "210.8",
+          "title": "Screening and Behavioral Counseling Interventions in Primary Care to Reduce Alcohol Misuse (Effective October 14, 2011)",
+          "pdf_page": 17,
+          "offset": 2781,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "210.9",
+      "title": "Screening for Depression in Adults (Effective October 14, 2011)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "210.9",
+          "title": "Screening for Depression in Adults (Effective October 14, 2011)",
+          "pdf_page": 19,
+          "offset": 1286,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "210.10",
+      "title": "Screening for Sexually Transmitted Infections (STIs) and High Intensity Behavioral Counseling (HIBC) to Prevent STIs",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "210.10",
+          "title": "Screening for Sexually Transmitted Infections (STIs) and High Intensity Behavioral Counseling (HIBC) to Prevent STIs",
+          "pdf_page": 20,
+          "offset": 1546,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "210.11",
+      "title": "Intensive Behavioral Therapy for Cardiovascular Disease",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "210.11",
+          "title": "Intensive Behavioral Therapy for Cardiovascular Disease (CVD) (Effective November 8, 2011)",
+          "pdf_page": 23,
+          "offset": 1412,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "210.12",
+      "title": "Intensive Behavioral Therapy for Obesity",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "210.12",
+          "title": "Intensive Behavioral Therapy for Obesity (Effective November 29, 2011)",
+          "pdf_page": 25,
+          "offset": 630,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "210.13",
+      "title": "Screening for Hepatitis C Virus (HCV) in Adults",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "210.13",
+          "title": "Screening for Hepatitis C Virus (HCV) in Adults",
+          "pdf_page": 27,
+          "offset": 128,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "210.14",
+      "title": "Lung Cancer Screening with Low Dose Computed Tomography (LDCT)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "210.14",
+          "title": "Lung Cancer Screening with Low Dose Computed Tomography (LDCT)",
+          "pdf_page": 28,
+          "offset": 3010,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "210.15",
+      "title": "Pre-Exposure Prophylaxis (PrEP) for Human Immunodeficiency Virus (HIV) Prevention",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "210.15",
+          "title": "Pre-Exposure Prophylaxis (PrEP) for Human Immunodeficiency Virus (HIV) Prevention",
+          "pdf_page": 30,
+          "offset": 320,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220",
+      "title": "Radiology",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "220",
+          "title": "Radiology",
+          "pdf_page": 31,
+          "offset": 88,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.1",
+      "title": "Computed Tomography (CT)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "220.1",
+          "title": "Computed Tomography (CT)",
+          "pdf_page": 31,
+          "offset": 115,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.2",
+      "title": "Magnetic Resonance Imaging (MRI) (Various Effective Dates Below)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "220.2",
+          "title": "Magnetic Resonance Imaging (MRI) (Various Effective Dates Below)",
+          "pdf_page": 33,
+          "offset": 1029,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.2.1",
+      "title": "Magnetic Resonance Spectroscopy (RETIRED)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "220.2.1",
+          "title": "Magnetic Resonance Spectroscopy (RETIRED)",
+          "pdf_page": 39,
+          "offset": 1292,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.3",
+      "title": "Magnetic Resonance Angiography (RETIRED)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "220.3",
+          "title": "Magnetic Resonance Angiography (RETIRED)",
+          "pdf_page": 39,
+          "offset": 1789,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.4",
+      "title": "Mammograms",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "220.4",
+          "title": "Mammograms",
+          "pdf_page": 39,
+          "offset": 2043,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.5",
+      "title": "Ultrasound Diagnostic Procedures (Effective May 22, 2007)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "220.5",
+          "title": "Ultrasound Diagnostic Procedures (Effective May 22, 2007)",
+          "pdf_page": 40,
+          "offset": 800,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.6",
+      "title": "Positron Emission Tomography (PET) Scans  (Effective April 6, 2009) (RETIRED)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "220.6",
+          "title": "Positron Emission Tomography (PET) Scans (RETIRED)",
+          "pdf_page": 42,
+          "offset": 469,
+          "revision_on_page": true,
+          "title_similarity": 0.8
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.6.1",
+      "title": "PET for Perfusion of the Heart (Various Effective Dates)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.6.1",
+          "title": "PET for Perfusion of the Heart (Various Effective Dates)",
+          "pdf_page": 42,
+          "offset": 1236,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.6.2",
+      "title": "FDG PET for Lung Cancer (RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.6.2",
+          "title": "FDG PET for Lung Cancer (RETIRED)",
+          "pdf_page": 43,
+          "offset": 678,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.6.3",
+      "title": "FDG PET for Esophageal Cancer (RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.6.3",
+          "title": "FDG PET for Esophageal Cancer (RETIRED)",
+          "pdf_page": 43,
+          "offset": 935,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.6.4",
+      "title": "FDG PET for Colorectal Cancer (RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.6.4",
+          "title": "FDG PET for Colorectal Cancer (RETIRED)",
+          "pdf_page": 43,
+          "offset": 1196,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.6.5",
+      "title": "FDG PET for Lymphoma (RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.6.5",
+          "title": "FDG PET for Lymphoma (RETIRED)",
+          "pdf_page": 43,
+          "offset": 1458,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.6.6",
+      "title": "FDG PET for Melanoma (RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.6.6",
+          "title": "FDG PET for Melanoma (RETIRED)",
+          "pdf_page": 43,
+          "offset": 1710,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.6.7",
+      "title": "FDG PET for Head and Neck Cancers (RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.6.7",
+          "title": "FDG PET for Head and Neck Cancers (RETIRED)",
+          "pdf_page": 43,
+          "offset": 1964,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.6.8",
+      "title": "FDG PET for Myocardial Viability",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.6.8",
+          "title": "FDG PET for Myocardial Viability (Various Effective Dates Below)",
+          "pdf_page": 43,
+          "offset": 2229,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.6.9",
+      "title": "FDG PET for Refractory Seizures",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.6.9",
+          "title": "FDG PET for Refractory Seizures (Effective July 1, 2001)",
+          "pdf_page": 44,
+          "offset": 1125,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.6.10",
+      "title": "FDG PET for Breast Cancer (RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.6.10",
+          "title": "FDG PET for Breast Cancer (RETIRED)",
+          "pdf_page": 44,
+          "offset": 1702,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.6.11",
+      "title": "FDG PET for Thyroid Cancer (RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.6.11",
+          "title": "FDG PET for Thyroid Cancer (RETIRED)",
+          "pdf_page": 44,
+          "offset": 1961,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.6.12",
+      "title": "FDG PET for Soft Tissue Sarcoma (RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.6.12",
+          "title": "FDG PET for Soft Tissue Sarcoma (RETIRED)",
+          "pdf_page": 44,
+          "offset": 2221,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.6.13",
+      "title": "FDG Positron Emission Tomography (PET) for Dementia and Neurodegenerative Diseases (Effective September 15, 2004)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.6.13",
+          "title": "FDG Positron Emission Tomography (PET) for Dementia and Neurodegenerative Diseases (Effective September 15, 2004)",
+          "pdf_page": 44,
+          "offset": 2486,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.6.14",
+      "title": "FDG PET for Brain, Cervical, Ovarian, Pancreatic, Small Cell Lung, and Testicular Cancers (RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.6.14",
+          "title": "FDG PET for Brain, Cervical, Ovarian, Pancreatic, Small Cell Lung, and Testicular Cancers (RETIRED)",
+          "pdf_page": 46,
+          "offset": 2570,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.6.15",
+      "title": "FDG PET for All Other Cancer Indications Not Previously Specified (RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.6.15",
+          "title": "FDG PET for All Other Cancer Indications Not Previously Specified (RETIRED)",
+          "pdf_page": 46,
+          "offset": 2895,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.6.16",
+      "title": "FDG PET for Infection and Inflammation (Effective March 19, 2008) (RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.6.16",
+          "title": "FDG PET for Infection and Inflammation (RETIRED)",
+          "pdf_page": 47,
+          "offset": 133,
+          "revision_on_page": true,
+          "title_similarity": 0.793
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.6.17",
+      "title": "Positron Emission Tomography (PET) (FDG) for Oncologic Conditions - (Effective June 11, 2013)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.6.17",
+          "title": "Positron Emission Tomography (FDG PET) for Oncologic Conditions (Effective June 11, 2013)",
+          "pdf_page": 47,
+          "offset": 644,
+          "revision_on_page": true,
+          "title_similarity": 0.952
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.6.19",
+      "title": "Positron Emission Tomography NaF-18 (NaF-18 PET) to Identify Bone Metastasis of Cancer (Effective February 26, 2010)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.6.19",
+          "title": "Positron Emission Tomography NaF-18 (NaF-18 PET) to Identify Bone Metastasis of Cancer (Effective February 26, 2010)",
+          "pdf_page": 49,
+          "offset": 1277,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.6.20",
+      "title": "Beta Amyloid Positron Emission Tomography (PET) in Dementia and Neurodegenerative Disease (RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.6.20",
+          "title": "Beta Amyloid Positron Emission Tomography in Dementia and Neurodegenerative Disease (RETIRED)",
+          "pdf_page": 50,
+          "offset": 227,
+          "revision_on_page": true,
+          "title_similarity": 0.978
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.7",
+      "title": "Xenon Scan (RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.7",
+          "title": "Xenon Scan (RETIRED)",
+          "pdf_page": 50,
+          "offset": 698,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.8",
+      "title": "Nuclear Radiology Procedure (RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.8",
+          "title": "Nuclear Radiology Procedure (RETIRED)",
+          "pdf_page": 50,
+          "offset": 865,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.9",
+      "title": "Digital Subtraction Angiography (DSA)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.9",
+          "title": "Digital Subtraction Angiography (DSA)",
+          "pdf_page": 50,
+          "offset": 1049,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.10",
+      "title": "Portable Hand-Held X-Ray Instrument",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.10",
+          "title": "Portable Hand-Held X-Ray Instrument",
+          "pdf_page": 50,
+          "offset": 1998,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.11",
+      "title": "Thermography",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.11",
+          "title": "Thermography",
+          "pdf_page": 51,
+          "offset": 0,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.12",
+      "title": "Single Photon Emission Computed Tomograph (SPECT)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.12",
+          "title": "Single Photon Emission Computed Tomograph (SPECT)",
+          "pdf_page": 51,
+          "offset": 962,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "220.13",
+      "title": "Percutaneous Image-Guided Breast Biopsy",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "220.13",
+          "title": "Percutaneous Image-Guided Breast Biopsy",
+          "pdf_page": 51,
+          "offset": 1932,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "230",
+      "title": "Renal and Genitourinary System - ESRD Services",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "230",
+          "title": "Renal and Genitourinary System - ESRD Services",
+          "pdf_page": 52,
+          "offset": 356,
+          "revision_on_page": false,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "230.1",
+      "title": "Treatment of Kidney Stones",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "230.1",
+          "title": "Treatment of Kidney Stones",
+          "pdf_page": 52,
+          "offset": 412,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "230.2",
+      "title": "Uroflowmetric Evaluations",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "230.2",
+          "title": "Uroflowmetric Evaluations",
+          "pdf_page": 52,
+          "offset": 2950,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "230.3",
+      "title": "Sterilization",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "230.3",
+          "title": "Sterilization",
+          "pdf_page": 52,
+          "offset": 3230,
+          "revision_on_page": false,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "230.4",
+      "title": "Diagnosis and Treatment of Impotence",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "230.4",
+          "title": "Diagnosis and Treatment of Impotence",
+          "pdf_page": 53,
+          "offset": 1770,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "230.5",
+      "title": "Gravlee Jet Washer",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "230.5",
+          "title": "Gravlee Jet Washer",
+          "pdf_page": 53,
+          "offset": 2642,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "230.6",
+      "title": "Vabra Aspirator",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "230.6",
+          "title": "Vabra Aspirator",
+          "pdf_page": 53,
+          "offset": 3342,
+          "revision_on_page": false,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "230.7",
+      "title": "Water Purification and Softening Systems Used in Conjunction With Home Dialysis",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "230.7",
+          "title": "Water Purification and Softening Systems Used in Conjunction With Home Dialysis",
+          "pdf_page": 54,
+          "offset": 762,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "230.8",
+      "title": "Non-Implantable Pelvic Floor Electrical Stimulator",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "230.8",
+          "title": "Non-Implantable Pelvic Floor Electrical Stimulator",
+          "pdf_page": 55,
+          "offset": 1855,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "230.9",
+      "title": "Cryosurgery of Prostate",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "230.9",
+          "title": "Cryosurgery of Prostate",
+          "pdf_page": 55,
+          "offset": 3242,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "230.10",
+      "title": "Incontinence Control Devices",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "230.10",
+          "title": "Incontinence Control Devices",
+          "pdf_page": 56,
+          "offset": 771,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "230.11",
+      "title": "Diagnostic Pap Smears (RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "230.11",
+          "title": "Diagnostic Pap Smears (RETIRED)",
+          "pdf_page": 57,
+          "offset": 943,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "230.12",
+      "title": "Dimethyl Sulfoxide (DMSO)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "230.12",
+          "title": "Dimethyl Sulfoxide (DMSO)",
+          "pdf_page": 57,
+          "offset": 1103,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "230.13",
+      "title": "Peridex CAPD Filter Set",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "230.13",
+          "title": "Peridex CAPD Filter Set",
+          "pdf_page": 57,
+          "offset": 1699,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "230.14",
+      "title": "Ultrafiltration Monitor",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "230.14",
+          "title": "Ultrafiltration Monitor",
+          "pdf_page": 57,
+          "offset": 2389,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "230.15",
+      "title": "Electrical Continence Aid",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "230.15",
+          "title": "Electrical Continence Aid",
+          "pdf_page": 58,
+          "offset": 410,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "230.16",
+      "title": "Bladder Stimulators (Pacemakers)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "230.16",
+          "title": "Bladder Stimulators (Pacemakers)",
+          "pdf_page": 58,
+          "offset": 1317,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "230.17",
+      "title": "Urinary Drainage Bags",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "230.17",
+          "title": "Urinary Drainage Bags",
+          "pdf_page": 58,
+          "offset": 2328,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "230.18",
+      "title": "Sacral Nerve Stimulation for Urinary Incontinence",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "230.18",
+          "title": "Sacral Nerve Stimulation for Urinary Incontinence",
+          "pdf_page": 58,
+          "offset": 3057,
+          "revision_on_page": false,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "230.19",
+      "title": "Levocarnitine for Use in the Treatment of Carnitine Deficiency in ESRD Patients",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "230.19",
+          "title": "Levocarnitine for Use in the Treatment of Carnitine Deficiency in ESRD Patients",
+          "pdf_page": 59,
+          "offset": 1450,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "240",
+      "title": "Respiratory System",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "240",
+          "title": "Respiratory System",
+          "pdf_page": 60,
+          "offset": 1117,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "240.1",
+      "title": "Lung Volume Reduction Surgery (Reduction Pneumoplasty) (Various Effective Dates Below)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "240.1",
+          "title": "Lung Volume Reduction Surgery (Reduction Pneumoplasty) (Various Effective Dates Below)",
+          "pdf_page": 60,
+          "offset": 1165,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "240.2",
+      "title": "Home Use of Oxygen",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "240.2",
+          "title": "Home Use of Oxygen",
+          "pdf_page": 62,
+          "offset": 2314,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "240.2.1",
+      "title": "Home Use of Oxygen in Approved Clinical Trials (Effective March 20, 2006)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "240.2.1",
+          "title": "Home Use of Oxygen in Approved Clinical Trials (Effective March 20, 2006)",
+          "pdf_page": 64,
+          "offset": 1574,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "240.2.2",
+      "title": "Home Oxygen Use to Treat Cluster Headache (CH) (Effective January 4, 2011) (RETIRED)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "240.2.2",
+          "title": "Home Oxygen Use to Treat Cluster Headache (CH) (RETIRED)",
+          "pdf_page": 65,
+          "offset": 358,
+          "revision_on_page": true,
+          "title_similarity": 0.806
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "240.3",
+      "title": "Heat Treatment, Including the Use of Diathermy and Ultra-Sound for Pulmonary Conditions",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "240.3",
+          "title": "Heat Treatment, Including the Use of Diathermy and Ultra-Sound for Pulmonary Conditions",
+          "pdf_page": 65,
+          "offset": 977,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "240.4",
+      "title": "Continuous Positive Airway Pressure (CPAP) Therapy for Obstructive Sleep Apnea (OSA) (Effective March 13, 2008)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "240.4",
+          "title": "Continuous Positive Airway Pressure (CPAP) Therapy For Obstructive Sleep Apnea (OSA) (Effective April 4, 2005) (Effective March 13, 2008)",
+          "pdf_page": 65,
+          "offset": 1471,
+          "revision_on_page": true,
+          "title_similarity": 0.9
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "240.4.1",
+      "title": "Sleep Testing for Obstructive Sleep Apnea (OSA) (Effective March 3, 2009)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "240.4.1",
+          "title": "Sleep Testing for Obstructive Sleep Apnea (OSA) (Effective March 3, 2009)",
+          "pdf_page": 68,
+          "offset": 60,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "240.5",
+      "title": "Intrapulmonary Percussive Ventilator (IPV)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "240.5",
+          "title": "Intrapulmonary Percussive Ventilator (IPV)",
+          "pdf_page": 69,
+          "offset": 350,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "240.6",
+      "title": "Transvenous (Catheter) Pulmonary Embolectomy (RETIRED)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "240.6",
+          "title": "Transverse (Catheter) Pulmonary Embolectomy (RETIRED)",
+          "pdf_page": 69,
+          "offset": 1159,
+          "revision_on_page": true,
+          "title_similarity": 0.949
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "240.7",
+      "title": "Postural Drainage Procedures and Pulmonary Exercises",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "240.7",
+          "title": "Postural Drainage Procedures and Pulmonary Exercises",
+          "pdf_page": 69,
+          "offset": 1650,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "240.8",
+      "title": "Pulmonary Rehabilitation Services",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "240.8",
+          "title": "Pulmonary Rehabilitation Services - (Effective September 25, 2007)",
+          "pdf_page": 70,
+          "offset": 721,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "240.9",
+      "title": "Noninvasive Positive Pressure Ventilation (NIPPV) in the Home for the Treatment of Chronic Respiratory Failure (CRF) Consequent to Chronic Obstructive Pulmonary Disease (COPD)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "240.9",
+          "title": "Noninvasive Positive Pressure Ventilation (NIPPV) in the Home for the Treatment of Chronic Respiratory Failure (CRF) Consequent to Chronic Obstructive Pulmonary Disease (COPD)",
+          "pdf_page": 71,
+          "offset": 0,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "250",
+      "title": "Skin",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "250",
+          "title": "Skin",
+          "pdf_page": 75,
+          "offset": 0,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "250.1",
+      "title": "Treatment of Psoriasis",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "250.1",
+          "title": "Treatment of Psoriasis",
+          "pdf_page": 75,
+          "offset": 34,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "250.2",
+      "title": "Hemorheograph",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "250.2",
+          "title": "Hemorheograph",
+          "pdf_page": 75,
+          "offset": 1092,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "250.3",
+      "title": "Intravenous Immune Globulin for the Treatment of Autoimmune Mucocutaneous Blistering Diseases",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "250.3",
+          "title": "Intravenous Immune Globulin for the Treatment of Autoimmune Mucocutaneous Blistering Diseases",
+          "pdf_page": 75,
+          "offset": 2033,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "250.4",
+      "title": "Treatment of Actinic Keratosis",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "250.4",
+          "title": "Treatment of Actinic Keratosis",
+          "pdf_page": 76,
+          "offset": 1400,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "250.5",
+      "title": "Dermal Injections for the Treatment of Facila Lipodystrophy Syndrome (LDS)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "250.5",
+          "title": "Dermal Injections for the Treatment of Facial Lipodystrophy Syndrome (LDS) - Effective March 23, 2010",
+          "pdf_page": 76,
+          "offset": 2545,
+          "revision_on_page": true,
+          "title_similarity": 0.845
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "260",
+      "title": "Transplantation - Solid Organ Transplants",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "260",
+          "title": "Transplantation - Solid Organ Transplants",
+          "pdf_page": 77,
+          "offset": 1814,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "260.1",
+      "title": "Adult Liver Transplantation",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "260.1",
+          "title": "Adult Liver Transplantation",
+          "pdf_page": 77,
+          "offset": 1885,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "260.2",
+      "title": "Pediatric Liver Transplantation",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "260.2",
+          "title": "Pediatric Liver Transplantation",
+          "pdf_page": 79,
+          "offset": 646,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "260.3",
+      "title": "Pancreas Transplants (Effective April 26, 2006)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "260.3",
+          "title": "Pancreas Transplants (Effective April 26, 2006)",
+          "pdf_page": 79,
+          "offset": 1796,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "260.3.1",
+      "title": "Islet Cell Transplantation in the Context of a Clinical Trial",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "260.3.1",
+          "title": "Islet Cell Transplantation in the Context of A Clinical Trial (Effective October 1, 2004)",
+          "pdf_page": 81,
+          "offset": 395,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "260.4",
+      "title": "Reserved",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "260.4",
+          "title": "Reserved",
+          "pdf_page": 82,
+          "offset": 580,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "260.5",
+      "title": "Intestinal and Multi-Visceral Transplantation (Effective May 11, 2006)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "260.5",
+          "title": "Intestinal and Multi-Visceral Transplantation (Effective May 11, 2006)",
+          "pdf_page": 82,
+          "offset": 620,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "260.6",
+      "title": "Dental Examination Prior to Kidney Transplantation",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "260.6",
+          "title": "Dental Examination Prior to Kidney Transplantation",
+          "pdf_page": 83,
+          "offset": 2232,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "260.7",
+      "title": "Lymphocyte Immune Globulin, Anti-Thymocyte Globulin (Equine)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "260.7",
+          "title": "Lymphocyte Immune Globulin, Anti-Thymocyte Globulin (Equine)",
+          "pdf_page": 84,
+          "offset": 1274,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "260.8",
+      "title": "Reserved",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "260.8",
+          "title": "Reserved",
+          "pdf_page": 84,
+          "offset": 2591,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "260.9",
+      "title": "Heart Transplants",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "260.9",
+          "title": "Heart Transplants",
+          "pdf_page": 84,
+          "offset": 2641,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "260.10",
+      "title": "Heartsbreath Test for Heart Transplant Rejection (Effective December 8, 2008)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "260.10",
+          "title": "Heartsbreath Test for Heart Transplant Rejection (Effective December 8, 2008)",
+          "pdf_page": 86,
+          "offset": 1331,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "270",
+      "title": "Wound Treatment",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "270",
+          "title": "Wound Treatment",
+          "pdf_page": 87,
+          "offset": 606,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "270.1",
+      "title": "Electrical Stimulation (ES) and Electromagnetic Therapy for the Treatment of Wounds – (Effective July 1, 2004)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "270.1",
+          "title": "Electrical Stimulation (ES) and Electromagnetic Therapy for the Treatment of Wounds – (Effective July 1, 2004)",
+          "pdf_page": 87,
+          "offset": 650,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "270.2",
+      "title": "Noncontact Normothermic Wound Therapy (NNWT)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "270.2",
+          "title": "Noncontact Normothermic Wound Therapy (NNWT)",
+          "pdf_page": 88,
+          "offset": 1966,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "270.3",
+      "title": "Blood-Derived Products for Chronic Non-Healing Wounds – (Various Effective Dates Below)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "270.3",
+          "title": "Blood-Derived Products for Chronic Non-Healing Wounds",
+          "pdf_page": 88,
+          "offset": 2510,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "270.4",
+      "title": "Treatment of Decubitus Ulcers",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "270.4",
+          "title": "Treatment of Decubitus Ulcers",
+          "pdf_page": 90,
+          "offset": 617,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "270.5",
+      "title": "Porcine Skin and Gradient Pressure Dressings",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "270.5",
+          "title": "Porcine Skin and Gradient Pressure Dressings",
+          "pdf_page": 90,
+          "offset": 1412,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "270.6",
+      "title": "Infrared Therapy Devices (Effective October 24, 2006)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "270.6",
+          "title": "Infrared Therapy Devices (Effective October 24, 2006)",
+          "pdf_page": 90,
+          "offset": 1900,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "280",
+      "title": "Medical and Surgical Supplies",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "280",
+          "title": "Medical and Surgical Supplies",
+          "pdf_page": 91,
+          "offset": 1480,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "280.1",
+      "title": "Durable Medical Equipment Reference List (Effective May 5, 2005)",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "280.1",
+          "title": "Durable Medical Equipment Reference List (Effective May 5, 2005)",
+          "pdf_page": 91,
+          "offset": 1539,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "280.2",
+      "title": "White Cane for Use by a Blind Person",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "280.2",
+          "title": "White Cane for Use by a Blind Person",
+          "pdf_page": 101,
+          "offset": 2009,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "280.3",
+      "title": "Mobility Assistive Equipment (MAE) (Effective May 5, 2005)",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "280.3",
+          "title": "Mobility Assistive Equipment (MAE) (Effective May 5, 2005)",
+          "pdf_page": 102,
+          "offset": 195,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "280.4",
+      "title": "Seat Lift",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "280.4",
+          "title": "Seat Lift",
+          "pdf_page": 107,
+          "offset": 748,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "280.6",
+      "title": "Pneumatic Compression Devices",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "280.6",
+          "title": "Pneumatic Compression Devices",
+          "pdf_page": 107,
+          "offset": 2192,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "280.7",
+      "title": "Hospital Beds",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "280.7",
+          "title": "Hospital Beds",
+          "pdf_page": 109,
+          "offset": 1111,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "280.8",
+      "title": "Air-Fluidized Bed",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "280.8",
+          "title": "Air-Fluidized Bed",
+          "pdf_page": 110,
+          "offset": 2345,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "280.10",
+      "title": "Prosthetic Shoe",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "280.10",
+          "title": "Prosthetic Shoe",
+          "pdf_page": 112,
+          "offset": 1917,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "280.11",
+      "title": "Corset Used as Hernia Support",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "280.11",
+          "title": "Corset Used as Hernia Support",
+          "pdf_page": 113,
+          "offset": 824,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "280.12",
+      "title": "Sykes Hernia Control",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "280.12",
+          "title": "Sykes Hernia Control",
+          "pdf_page": 113,
+          "offset": 1150,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "280.13",
+      "title": "Transcutaneous Electrical Nerve Stimulators (TENS) (RETIRED)",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "280.13",
+          "title": "Transcutaneous Electrical Nerve Stimulators (TENS) (RETIRED)",
+          "pdf_page": 113,
+          "offset": 1902,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "280.14",
+      "title": "Infusion Pumps",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "280.14",
+          "title": "Infusion Pumps",
+          "pdf_page": 113,
+          "offset": 2180,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "280.15",
+      "title": "INDEPENDENCE iBOT 4000 Mobility System (Effective July 27, 2006)",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "280.15",
+          "title": "INDEPENDENCE iBOT 4000 Mobility System (Effective July 27, 2006)",
+          "pdf_page": 118,
+          "offset": 765,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "280.16",
+      "title": "Seat Elevation Equipment (Power Operated) on Power Wheelchairs (Effective May 16, 2023)",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "280.16",
+          "title": "Seat Elevation Equipment (Power Operated) on Power Wheelchairs",
+          "pdf_page": 119,
+          "offset": 855,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "290",
+      "title": "Nursing Services",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "290",
+          "title": "Nursing Services",
+          "pdf_page": 120,
+          "offset": 1387,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "290.1",
+      "title": "Home Health Visits to a Blind Diabetic",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "290.1",
+          "title": "Home Health Visits to a Blind Diabetic",
+          "pdf_page": 120,
+          "offset": 1433,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "290.2",
+      "title": "Home Health Nurses’ Visits to Patients Requiring Heparin Injections",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "290.2",
+          "title": "Home Health Nurses’ Visits to Patients Requiring Heparin Injections",
+          "pdf_page": 122,
+          "offset": 300,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "300",
+      "title": "Diagnostic Tests Not Otherwise Classified",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "300",
+          "title": "Diagnostic Tests Not Otherwise Classified",
+          "pdf_page": 122,
+          "offset": 2175,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "300.1",
+      "title": "Obsolete or Unreliable Diagnostic Tests",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "300.1",
+          "title": "Obsolete or Unreliable Diagnostic Tests",
+          "pdf_page": 122,
+          "offset": 2234,
+          "revision_on_page": false,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "310",
+      "title": "Clinical Trials",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "310",
+          "title": "Clinical Trials",
+          "pdf_page": 124,
+          "offset": 1020,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "310.1",
+      "title": "Routine Costs in Clinical Trials (Effective July 9, 2007)",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "310.1",
+          "title": "Routine Costs in Clinical Trials (Effective July 9, 2007)",
+          "pdf_page": 124,
+          "offset": 1065,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    }
+  ],
+  "duplicate_toc_ids": {},
+  "extras": [],
+  "foreword": null,
+  "sections": [
+    {
+      "id": "200",
+      "title": "Pharmacology",
+      "pdf_page": 5,
+      "offset": 0,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 5,
+        "offset": 0
+      },
+      "end_exclusive": {
+        "pdf_page": 5,
+        "offset": 72
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "200.1",
+      "title": "Nesiritide for Treatment of Heart Failure Patients (Effective March 2, 2006)",
+      "pdf_page": 5,
+      "offset": 72,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 5,
+        "offset": 72
+      },
+      "end_exclusive": {
+        "pdf_page": 5,
+        "offset": 1378
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "200.2",
+      "title": "Nebulized Beta Adrenergic Agonist Therapy for Lung Diseases – (Effective September 10, 2007)",
+      "pdf_page": 5,
+      "offset": 1378,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 5,
+        "offset": 1378
+      },
+      "end_exclusive": {
+        "pdf_page": 6,
+        "offset": 606
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "200.3",
+      "title": "Monoclonal Antibodies Directed Against Amyloid for the Treatment of Alzheimer’s Disease (AD)",
+      "pdf_page": 6,
+      "offset": 606,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 6,
+        "offset": 606
+      },
+      "end_exclusive": {
+        "pdf_page": 8,
+        "offset": 1571
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "210",
+      "title": "Prevention",
+      "pdf_page": 8,
+      "offset": 1571,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 8,
+        "offset": 1571
+      },
+      "end_exclusive": {
+        "pdf_page": 8,
+        "offset": 1611
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "210.1",
+      "title": "Prostate Cancer Screening Tests",
+      "pdf_page": 8,
+      "offset": 1611,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 8,
+        "offset": 1611
+      },
+      "end_exclusive": {
+        "pdf_page": 9,
+        "offset": 1548
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "210.2",
+      "title": "Screening Pap Smears and Pelvic Examinations for Early Detection of Cervical or Vaginal Cancer",
+      "pdf_page": 9,
+      "offset": 1548,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 9,
+        "offset": 1548
+      },
+      "end_exclusive": {
+        "pdf_page": 10,
+        "offset": 2448
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "210.2.1",
+      "title": "Screening for Cervical Cancer with Human Papillomavirus (HPV) Testing (Effective July 9, 2015)",
+      "pdf_page": 10,
+      "offset": 2448,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 10,
+        "offset": 2448
+      },
+      "end_exclusive": {
+        "pdf_page": 11,
+        "offset": 1340
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "210.3",
+      "title": "Colorectal Cancer Screening Tests",
+      "pdf_page": 11,
+      "offset": 1340,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 11,
+        "offset": 1340
+      },
+      "end_exclusive": {
+        "pdf_page": 13,
+        "offset": 1987
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "210.4",
+      "title": "Smoking and Tobacco-Use Cessation Counseling (RETIRED)",
+      "pdf_page": 13,
+      "offset": 1987,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 13,
+        "offset": 1987
+      },
+      "end_exclusive": {
+        "pdf_page": 13,
+        "offset": 2284
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 13,
+            "text": "Smoking and Tobacco-Use Cessation Counseling (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 1,
+            "text": "Smoking and Tobacco-Use Cessation Counseling (Effective March 22, 2005) (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 13,
+            "text": " Effective September 30, 2015 this section is deleted and the remaining NCD entitled Counseling to Prevent Tobacco Use (210.4.1) rema"
+          }
+        ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "210.4.1",
+      "title": "Counseling to Prevent Tobacco Use (Effective August 25, 2010)",
+      "pdf_page": 13,
+      "offset": 2284,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 13,
+        "offset": 2284
+      },
+      "end_exclusive": {
+        "pdf_page": 14,
+        "offset": 2954
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "210.5",
+      "title": "Diabetes Screening Tests (Effective January 1, 2005)",
+      "pdf_page": 14,
+      "offset": 2954,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 14,
+        "offset": 2954
+      },
+      "end_exclusive": {
+        "pdf_page": 14,
+        "offset": 3026
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "210.6",
+      "title": "Screening for Hepatitis B Virus (HBV) Infection",
+      "pdf_page": 14,
+      "offset": 3026,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 14,
+        "offset": 3026
+      },
+      "end_exclusive": {
+        "pdf_page": 16,
+        "offset": 467
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "210.7",
+      "title": "Screening for Human Immunodeficiency Virus (HIV)",
+      "pdf_page": 16,
+      "offset": 467,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 16,
+        "offset": 467
+      },
+      "end_exclusive": {
+        "pdf_page": 17,
+        "offset": 2781
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "210.8",
+      "title": "Screening and Behavioral Counseling Interventions in Primary Care to Reduce Alcohol Misuse (Effective October 14, 2011)",
+      "pdf_page": 17,
+      "offset": 2781,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 17,
+        "offset": 2781
+      },
+      "end_exclusive": {
+        "pdf_page": 19,
+        "offset": 1286
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "210.9",
+      "title": "Screening for Depression in Adults (Effective October 14, 2011)",
+      "pdf_page": 19,
+      "offset": 1286,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 19,
+        "offset": 1286
+      },
+      "end_exclusive": {
+        "pdf_page": 20,
+        "offset": 1546
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "210.10",
+      "title": "Screening for Sexually Transmitted Infections (STIs) and High Intensity Behavioral Counseling (HIBC) to Prevent STIs",
+      "pdf_page": 20,
+      "offset": 1546,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 20,
+        "offset": 1546
+      },
+      "end_exclusive": {
+        "pdf_page": 23,
+        "offset": 1412
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "210.11",
+      "title": "Intensive Behavioral Therapy for Cardiovascular Disease (CVD) (Effective November 8, 2011)",
+      "pdf_page": 23,
+      "offset": 1412,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 23,
+        "offset": 1412
+      },
+      "end_exclusive": {
+        "pdf_page": 25,
+        "offset": 630
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "210.12",
+      "title": "Intensive Behavioral Therapy for Obesity (Effective November 29, 2011)",
+      "pdf_page": 25,
+      "offset": 630,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 25,
+        "offset": 630
+      },
+      "end_exclusive": {
+        "pdf_page": 27,
+        "offset": 128
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "210.13",
+      "title": "Screening for Hepatitis C Virus (HCV) in Adults",
+      "pdf_page": 27,
+      "offset": 128,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 27,
+        "offset": 128
+      },
+      "end_exclusive": {
+        "pdf_page": 28,
+        "offset": 3010
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "210.14",
+      "title": "Lung Cancer Screening with Low Dose Computed Tomography (LDCT)",
+      "pdf_page": 28,
+      "offset": 3010,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 28,
+        "offset": 3010
+      },
+      "end_exclusive": {
+        "pdf_page": 30,
+        "offset": 320
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "210.15",
+      "title": "Pre-Exposure Prophylaxis (PrEP) for Human Immunodeficiency Virus (HIV) Prevention",
+      "pdf_page": 30,
+      "offset": 320,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 30,
+        "offset": 320
+      },
+      "end_exclusive": {
+        "pdf_page": 31,
+        "offset": 88
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220",
+      "title": "Radiology",
+      "pdf_page": 31,
+      "offset": 88,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 31,
+        "offset": 88
+      },
+      "end_exclusive": {
+        "pdf_page": 31,
+        "offset": 115
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.1",
+      "title": "Computed Tomography (CT)",
+      "pdf_page": 31,
+      "offset": 115,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 31,
+        "offset": 115
+      },
+      "end_exclusive": {
+        "pdf_page": 33,
+        "offset": 1029
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.2",
+      "title": "Magnetic Resonance Imaging (MRI) (Various Effective Dates Below)",
+      "pdf_page": 33,
+      "offset": 1029,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 33,
+        "offset": 1029
+      },
+      "end_exclusive": {
+        "pdf_page": 39,
+        "offset": 1292
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.2.1",
+      "title": "Magnetic Resonance Spectroscopy (RETIRED)",
+      "pdf_page": 39,
+      "offset": 1292,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 39,
+        "offset": 1292
+      },
+      "end_exclusive": {
+        "pdf_page": 39,
+        "offset": 1789
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 39,
+            "text": "Magnetic Resonance Spectroscopy (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 1,
+            "text": "Magnetic Resonance Spectroscopy (RETIRED)"
+          }
+        ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.3",
+      "title": "Magnetic Resonance Angiography (RETIRED)",
+      "pdf_page": 39,
+      "offset": 1789,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 39,
+        "offset": 1789
+      },
+      "end_exclusive": {
+        "pdf_page": 39,
+        "offset": 2043
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 39,
+            "text": "Magnetic Resonance Angiography (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 1,
+            "text": "Magnetic Resonance Angiography (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 39,
+            "text": "ntation:04-10-23) Please note section 220.3 has been removed from the NCD Manual and merged with section 220.2 effective June 3, 2010."
+          }
+        ],
+        "replacements": [
+          {
+            "section_id": "220.2",
+            "pdf_page": 39,
+            "evidence": "section 220.3 has been removed from the NCD Manual and merged with section 220.2"
+          }
+        ],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.4",
+      "title": "Mammograms",
+      "pdf_page": 39,
+      "offset": 2043,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 39,
+        "offset": 2043
+      },
+      "end_exclusive": {
+        "pdf_page": 40,
+        "offset": 800
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.5",
+      "title": "Ultrasound Diagnostic Procedures (Effective May 22, 2007)",
+      "pdf_page": 40,
+      "offset": 800,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 40,
+        "offset": 800
+      },
+      "end_exclusive": {
+        "pdf_page": 42,
+        "offset": 469
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.6",
+      "title": "Positron Emission Tomography (PET) Scans (RETIRED)",
+      "pdf_page": 42,
+      "offset": 469,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 42,
+        "offset": 469
+      },
+      "end_exclusive": {
+        "pdf_page": 42,
+        "offset": 1236
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 42,
+            "text": "Positron Emission Tomography (PET) Scans (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 1,
+            "text": "Positron Emission Tomography (PET) Scans  (Effective April 6, 2009) (RETIRED)"
+          }
+        ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.6.1",
+      "title": "PET for Perfusion of the Heart (Various Effective Dates)",
+      "pdf_page": 42,
+      "offset": 1236,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 42,
+        "offset": 1236
+      },
+      "end_exclusive": {
+        "pdf_page": 43,
+        "offset": 678
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.6.2",
+      "title": "FDG PET for Lung Cancer (RETIRED)",
+      "pdf_page": 43,
+      "offset": 678,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 43,
+        "offset": 678
+      },
+      "end_exclusive": {
+        "pdf_page": 43,
+        "offset": 935
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 43,
+            "text": "FDG PET for Lung Cancer (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "FDG PET for Lung Cancer (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 43,
+            "text": "ntation:04-10-23) Please note section 220.6.2 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+          }
+        ],
+        "replacements": [
+          {
+            "section_id": "220.6.17",
+            "pdf_page": 43,
+            "evidence": "section 220.6.2 has been removed from the NCD Manual and replaced with section 220.6.17"
+          }
+        ],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.6.3",
+      "title": "FDG PET for Esophageal Cancer (RETIRED)",
+      "pdf_page": 43,
+      "offset": 935,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 43,
+        "offset": 935
+      },
+      "end_exclusive": {
+        "pdf_page": 43,
+        "offset": 1196
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 43,
+            "text": "FDG PET for Esophageal Cancer (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "FDG PET for Esophageal Cancer (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 43,
+            "text": "ntation:04-10-23) Please note section 220.6.3 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+          }
+        ],
+        "replacements": [
+          {
+            "section_id": "220.6.17",
+            "pdf_page": 43,
+            "evidence": "section 220.6.3 has been removed from the NCD Manual and replaced with section 220.6.17"
+          }
+        ],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.6.4",
+      "title": "FDG PET for Colorectal Cancer (RETIRED)",
+      "pdf_page": 43,
+      "offset": 1196,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 43,
+        "offset": 1196
+      },
+      "end_exclusive": {
+        "pdf_page": 43,
+        "offset": 1458
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 43,
+            "text": "FDG PET for Colorectal Cancer (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "FDG PET for Colorectal Cancer (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 43,
+            "text": "ntation:04-10-23) Please note section 220.6.4 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+          }
+        ],
+        "replacements": [
+          {
+            "section_id": "220.6.17",
+            "pdf_page": 43,
+            "evidence": "section 220.6.4 has been removed from the NCD Manual and replaced with section 220.6.17"
+          }
+        ],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.6.5",
+      "title": "FDG PET for Lymphoma (RETIRED)",
+      "pdf_page": 43,
+      "offset": 1458,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 43,
+        "offset": 1458
+      },
+      "end_exclusive": {
+        "pdf_page": 43,
+        "offset": 1710
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 43,
+            "text": "FDG PET for Lymphoma (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "FDG PET for Lymphoma (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 43,
+            "text": "ntation:04-10-23) Please note section 220.6.5 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+          }
+        ],
+        "replacements": [
+          {
+            "section_id": "220.6.17",
+            "pdf_page": 43,
+            "evidence": "section 220.6.5 has been removed from the NCD Manual and replaced with section 220.6.17"
+          }
+        ],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.6.6",
+      "title": "FDG PET for Melanoma (RETIRED)",
+      "pdf_page": 43,
+      "offset": 1710,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 43,
+        "offset": 1710
+      },
+      "end_exclusive": {
+        "pdf_page": 43,
+        "offset": 1964
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 43,
+            "text": "FDG PET for Melanoma (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "FDG PET for Melanoma (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 43,
+            "text": "ntation:04-10-23) Please note section 220.6.6 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+          }
+        ],
+        "replacements": [
+          {
+            "section_id": "220.6.17",
+            "pdf_page": 43,
+            "evidence": "section 220.6.6 has been removed from the NCD Manual and replaced with section 220.6.17"
+          }
+        ],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.6.7",
+      "title": "FDG PET for Head and Neck Cancers (RETIRED)",
+      "pdf_page": 43,
+      "offset": 1964,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 43,
+        "offset": 1964
+      },
+      "end_exclusive": {
+        "pdf_page": 43,
+        "offset": 2229
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 43,
+            "text": "FDG PET for Head and Neck Cancers (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "FDG PET for Head and Neck Cancers (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 43,
+            "text": "ntation:04-10-23) Please note section 220.6.7 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+          }
+        ],
+        "replacements": [
+          {
+            "section_id": "220.6.17",
+            "pdf_page": 43,
+            "evidence": "section 220.6.7 has been removed from the NCD Manual and replaced with section 220.6.17"
+          }
+        ],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.6.8",
+      "title": "FDG PET for Myocardial Viability (Various Effective Dates Below)",
+      "pdf_page": 43,
+      "offset": 2229,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 43,
+        "offset": 2229
+      },
+      "end_exclusive": {
+        "pdf_page": 44,
+        "offset": 1125
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.6.9",
+      "title": "FDG PET for Refractory Seizures (Effective July 1, 2001)",
+      "pdf_page": 44,
+      "offset": 1125,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 44,
+        "offset": 1125
+      },
+      "end_exclusive": {
+        "pdf_page": 44,
+        "offset": 1702
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.6.10",
+      "title": "FDG PET for Breast Cancer (RETIRED)",
+      "pdf_page": 44,
+      "offset": 1702,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 44,
+        "offset": 1702
+      },
+      "end_exclusive": {
+        "pdf_page": 44,
+        "offset": 1961
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 44,
+            "text": "FDG PET for Breast Cancer (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "FDG PET for Breast Cancer (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 44,
+            "text": "ntation:04-10-23) Please note section 220.6.10 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+          }
+        ],
+        "replacements": [
+          {
+            "section_id": "220.6.17",
+            "pdf_page": 44,
+            "evidence": "section 220.6.10 has been removed from the NCD Manual and replaced with section 220.6.17"
+          }
+        ],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.6.11",
+      "title": "FDG PET for Thyroid Cancer (RETIRED)",
+      "pdf_page": 44,
+      "offset": 1961,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 44,
+        "offset": 1961
+      },
+      "end_exclusive": {
+        "pdf_page": 44,
+        "offset": 2221
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 44,
+            "text": "FDG PET for Thyroid Cancer (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "FDG PET for Thyroid Cancer (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 44,
+            "text": "ntation:04-10-23) Please note section 220.6.11 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+          }
+        ],
+        "replacements": [
+          {
+            "section_id": "220.6.17",
+            "pdf_page": 44,
+            "evidence": "section 220.6.11 has been removed from the NCD Manual and replaced with section 220.6.17"
+          }
+        ],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.6.12",
+      "title": "FDG PET for Soft Tissue Sarcoma (RETIRED)",
+      "pdf_page": 44,
+      "offset": 2221,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 44,
+        "offset": 2221
+      },
+      "end_exclusive": {
+        "pdf_page": 44,
+        "offset": 2486
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 44,
+            "text": "FDG PET for Soft Tissue Sarcoma (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "FDG PET for Soft Tissue Sarcoma (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 44,
+            "text": "ntation:04-10-23) Please note section 220.6.12 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+          }
+        ],
+        "replacements": [
+          {
+            "section_id": "220.6.17",
+            "pdf_page": 44,
+            "evidence": "section 220.6.12 has been removed from the NCD Manual and replaced with section 220.6.17"
+          }
+        ],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.6.13",
+      "title": "FDG Positron Emission Tomography (PET) for Dementia and Neurodegenerative Diseases (Effective September 15, 2004)",
+      "pdf_page": 44,
+      "offset": 2486,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 44,
+        "offset": 2486
+      },
+      "end_exclusive": {
+        "pdf_page": 46,
+        "offset": 2570
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.6.14",
+      "title": "FDG PET for Brain, Cervical, Ovarian, Pancreatic, Small Cell Lung, and Testicular Cancers (RETIRED)",
+      "pdf_page": 46,
+      "offset": 2570,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 46,
+        "offset": 2570
+      },
+      "end_exclusive": {
+        "pdf_page": 46,
+        "offset": 2895
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 46,
+            "text": "FDG PET for Brain, Cervical, Ovarian, Pancreatic, Small Cell Lung, and Testicular Cancers (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "FDG PET for Brain, Cervical, Ovarian, Pancreatic, Small Cell Lung, and Testicular Cancers (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 46,
+            "text": "ntation:04-10-23) Please note section 220.6.14 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+          }
+        ],
+        "replacements": [
+          {
+            "section_id": "220.6.17",
+            "pdf_page": 46,
+            "evidence": "section 220.6.14 has been removed from the NCD Manual and replaced with section 220.6.17"
+          }
+        ],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.6.15",
+      "title": "FDG PET for All Other Cancer Indications Not Previously Specified (RETIRED)",
+      "pdf_page": 46,
+      "offset": 2895,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 46,
+        "offset": 2895
+      },
+      "end_exclusive": {
+        "pdf_page": 47,
+        "offset": 133
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 46,
+            "text": "FDG PET for All Other Cancer Indications Not Previously Specified (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "FDG PET for All Other Cancer Indications Not Previously Specified (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 47,
+            "text": "Please note section 220.6.15 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+          }
+        ],
+        "replacements": [
+          {
+            "section_id": "220.6.17",
+            "pdf_page": 47,
+            "evidence": "section 220.6.15 has been removed from the NCD Manual and replaced with section 220.6.17"
+          }
+        ],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.6.16",
+      "title": "FDG PET for Infection and Inflammation (RETIRED)",
+      "pdf_page": 47,
+      "offset": 133,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 47,
+        "offset": 133
+      },
+      "end_exclusive": {
+        "pdf_page": 47,
+        "offset": 644
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 47,
+            "text": "FDG PET for Infection and Inflammation (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "FDG PET for Infection and Inflammation (Effective March 19, 2008) (RETIRED)"
+          }
+        ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.6.17",
+      "title": "Positron Emission Tomography (FDG PET) for Oncologic Conditions (Effective June 11, 2013)",
+      "pdf_page": 47,
+      "offset": 644,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 47,
+        "offset": 644
+      },
+      "end_exclusive": {
+        "pdf_page": 49,
+        "offset": 1277
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.6.19",
+      "title": "Positron Emission Tomography NaF-18 (NaF-18 PET) to Identify Bone Metastasis of Cancer (Effective February 26, 2010)",
+      "pdf_page": 49,
+      "offset": 1277,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 49,
+        "offset": 1277
+      },
+      "end_exclusive": {
+        "pdf_page": 50,
+        "offset": 227
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.6.20",
+      "title": "Beta Amyloid Positron Emission Tomography in Dementia and Neurodegenerative Disease (RETIRED)",
+      "pdf_page": 50,
+      "offset": 227,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 50,
+        "offset": 227
+      },
+      "end_exclusive": {
+        "pdf_page": 50,
+        "offset": 698
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 50,
+            "text": "Beta Amyloid Positron Emission Tomography in Dementia and Neurodegenerative Disease (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "Beta Amyloid Positron Emission Tomography (PET) in Dementia and Neurodegenerative Disease (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 50,
+            "text": ") Effective October 13, 2023, CMS removed NCD 220.6.20, ending CED for PET beta amyloid imaging and permitting Medicare coverage deter"
+          }
+        ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.7",
+      "title": "Xenon Scan (RETIRED)",
+      "pdf_page": 50,
+      "offset": 698,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 50,
+        "offset": 698
+      },
+      "end_exclusive": {
+        "pdf_page": 50,
+        "offset": 865
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 50,
+            "text": "Xenon Scan (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "Xenon Scan (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 50,
+            "text": " Effective December 18, 2014, NCD 220.7 is retired."
+          }
+        ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.8",
+      "title": "Nuclear Radiology Procedure (RETIRED)",
+      "pdf_page": 50,
+      "offset": 865,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 50,
+        "offset": 865
+      },
+      "end_exclusive": {
+        "pdf_page": 50,
+        "offset": 1049
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 50,
+            "text": "Nuclear Radiology Procedure (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "Nuclear Radiology Procedure (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 50,
+            "text": " Effective December 18, 2014, NCD 220.8 is retired."
+          }
+        ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.9",
+      "title": "Digital Subtraction Angiography (DSA)",
+      "pdf_page": 50,
+      "offset": 1049,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 50,
+        "offset": 1049
+      },
+      "end_exclusive": {
+        "pdf_page": 50,
+        "offset": 1998
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.10",
+      "title": "Portable Hand-Held X-Ray Instrument",
+      "pdf_page": 50,
+      "offset": 1998,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 50,
+        "offset": 1998
+      },
+      "end_exclusive": {
+        "pdf_page": 51,
+        "offset": 0
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.11",
+      "title": "Thermography",
+      "pdf_page": 51,
+      "offset": 0,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 51,
+        "offset": 0
+      },
+      "end_exclusive": {
+        "pdf_page": 51,
+        "offset": 962
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.12",
+      "title": "Single Photon Emission Computed Tomograph (SPECT)",
+      "pdf_page": 51,
+      "offset": 962,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 51,
+        "offset": 962
+      },
+      "end_exclusive": {
+        "pdf_page": 51,
+        "offset": 1932
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "220.13",
+      "title": "Percutaneous Image-Guided Breast Biopsy",
+      "pdf_page": 51,
+      "offset": 1932,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 51,
+        "offset": 1932
+      },
+      "end_exclusive": {
+        "pdf_page": 52,
+        "offset": 356
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "230",
+      "title": "Renal and Genitourinary System - ESRD Services",
+      "pdf_page": 52,
+      "offset": 356,
+      "revision_on_page": false,
+      "start": {
+        "pdf_page": 52,
+        "offset": 356
+      },
+      "end_exclusive": {
+        "pdf_page": 52,
+        "offset": 412
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "230.1",
+      "title": "Treatment of Kidney Stones",
+      "pdf_page": 52,
+      "offset": 412,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 52,
+        "offset": 412
+      },
+      "end_exclusive": {
+        "pdf_page": 52,
+        "offset": 2950
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "230.2",
+      "title": "Uroflowmetric Evaluations",
+      "pdf_page": 52,
+      "offset": 2950,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 52,
+        "offset": 2950
+      },
+      "end_exclusive": {
+        "pdf_page": 52,
+        "offset": 3230
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "230.3",
+      "title": "Sterilization",
+      "pdf_page": 52,
+      "offset": 3230,
+      "revision_on_page": false,
+      "start": {
+        "pdf_page": 52,
+        "offset": 3230
+      },
+      "end_exclusive": {
+        "pdf_page": 53,
+        "offset": 1770
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "230.4",
+      "title": "Diagnosis and Treatment of Impotence",
+      "pdf_page": 53,
+      "offset": 1770,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 53,
+        "offset": 1770
+      },
+      "end_exclusive": {
+        "pdf_page": 53,
+        "offset": 2642
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "230.5",
+      "title": "Gravlee Jet Washer",
+      "pdf_page": 53,
+      "offset": 2642,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 53,
+        "offset": 2642
+      },
+      "end_exclusive": {
+        "pdf_page": 53,
+        "offset": 3342
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "230.6",
+      "title": "Vabra Aspirator",
+      "pdf_page": 53,
+      "offset": 3342,
+      "revision_on_page": false,
+      "start": {
+        "pdf_page": 53,
+        "offset": 3342
+      },
+      "end_exclusive": {
+        "pdf_page": 54,
+        "offset": 762
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "230.7",
+      "title": "Water Purification and Softening Systems Used in Conjunction With Home Dialysis",
+      "pdf_page": 54,
+      "offset": 762,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 54,
+        "offset": 762
+      },
+      "end_exclusive": {
+        "pdf_page": 55,
+        "offset": 1855
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "230.8",
+      "title": "Non-Implantable Pelvic Floor Electrical Stimulator",
+      "pdf_page": 55,
+      "offset": 1855,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 55,
+        "offset": 1855
+      },
+      "end_exclusive": {
+        "pdf_page": 55,
+        "offset": 3242
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "230.9",
+      "title": "Cryosurgery of Prostate",
+      "pdf_page": 55,
+      "offset": 3242,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 55,
+        "offset": 3242
+      },
+      "end_exclusive": {
+        "pdf_page": 56,
+        "offset": 771
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "230.10",
+      "title": "Incontinence Control Devices",
+      "pdf_page": 56,
+      "offset": 771,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 56,
+        "offset": 771
+      },
+      "end_exclusive": {
+        "pdf_page": 57,
+        "offset": 943
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "230.11",
+      "title": "Diagnostic Pap Smears (RETIRED)",
+      "pdf_page": 57,
+      "offset": 943,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 57,
+        "offset": 943
+      },
+      "end_exclusive": {
+        "pdf_page": 57,
+        "offset": 1103
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 57,
+            "text": "Diagnostic Pap Smears (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "Diagnostic Pap Smears (RETIRED)"
+          }
+        ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "230.12",
+      "title": "Dimethyl Sulfoxide (DMSO)",
+      "pdf_page": 57,
+      "offset": 1103,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 57,
+        "offset": 1103
+      },
+      "end_exclusive": {
+        "pdf_page": 57,
+        "offset": 1699
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "230.13",
+      "title": "Peridex CAPD Filter Set",
+      "pdf_page": 57,
+      "offset": 1699,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 57,
+        "offset": 1699
+      },
+      "end_exclusive": {
+        "pdf_page": 57,
+        "offset": 2389
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "230.14",
+      "title": "Ultrafiltration Monitor",
+      "pdf_page": 57,
+      "offset": 2389,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 57,
+        "offset": 2389
+      },
+      "end_exclusive": {
+        "pdf_page": 58,
+        "offset": 410
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "230.15",
+      "title": "Electrical Continence Aid",
+      "pdf_page": 58,
+      "offset": 410,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 58,
+        "offset": 410
+      },
+      "end_exclusive": {
+        "pdf_page": 58,
+        "offset": 1317
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "230.16",
+      "title": "Bladder Stimulators (Pacemakers)",
+      "pdf_page": 58,
+      "offset": 1317,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 58,
+        "offset": 1317
+      },
+      "end_exclusive": {
+        "pdf_page": 58,
+        "offset": 2328
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "230.17",
+      "title": "Urinary Drainage Bags",
+      "pdf_page": 58,
+      "offset": 2328,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 58,
+        "offset": 2328
+      },
+      "end_exclusive": {
+        "pdf_page": 58,
+        "offset": 3057
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "230.18",
+      "title": "Sacral Nerve Stimulation for Urinary Incontinence",
+      "pdf_page": 58,
+      "offset": 3057,
+      "revision_on_page": false,
+      "start": {
+        "pdf_page": 58,
+        "offset": 3057
+      },
+      "end_exclusive": {
+        "pdf_page": 59,
+        "offset": 1450
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "230.19",
+      "title": "Levocarnitine for Use in the Treatment of Carnitine Deficiency in ESRD Patients",
+      "pdf_page": 59,
+      "offset": 1450,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 59,
+        "offset": 1450
+      },
+      "end_exclusive": {
+        "pdf_page": 60,
+        "offset": 1117
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "240",
+      "title": "Respiratory System",
+      "pdf_page": 60,
+      "offset": 1117,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 60,
+        "offset": 1117
+      },
+      "end_exclusive": {
+        "pdf_page": 60,
+        "offset": 1165
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "240.1",
+      "title": "Lung Volume Reduction Surgery (Reduction Pneumoplasty) (Various Effective Dates Below)",
+      "pdf_page": 60,
+      "offset": 1165,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 60,
+        "offset": 1165
+      },
+      "end_exclusive": {
+        "pdf_page": 62,
+        "offset": 2314
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "240.2",
+      "title": "Home Use of Oxygen",
+      "pdf_page": 62,
+      "offset": 2314,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 62,
+        "offset": 2314
+      },
+      "end_exclusive": {
+        "pdf_page": 64,
+        "offset": 1574
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "240.2.1",
+      "title": "Home Use of Oxygen in Approved Clinical Trials (Effective March 20, 2006)",
+      "pdf_page": 64,
+      "offset": 1574,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 64,
+        "offset": 1574
+      },
+      "end_exclusive": {
+        "pdf_page": 65,
+        "offset": 358
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "240.2.2",
+      "title": "Home Oxygen Use to Treat Cluster Headache (CH) (RETIRED)",
+      "pdf_page": 65,
+      "offset": 358,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 65,
+        "offset": 358
+      },
+      "end_exclusive": {
+        "pdf_page": 65,
+        "offset": 977
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 65,
+            "text": "Home Oxygen Use to Treat Cluster Headache (CH) (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 3,
+            "text": "Home Oxygen Use to Treat Cluster Headache (CH) (Effective January 4, 2011) (RETIRED)"
+          }
+        ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "240.3",
+      "title": "Heat Treatment, Including the Use of Diathermy and Ultra-Sound for Pulmonary Conditions",
+      "pdf_page": 65,
+      "offset": 977,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 65,
+        "offset": 977
+      },
+      "end_exclusive": {
+        "pdf_page": 65,
+        "offset": 1471
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "240.4",
+      "title": "Continuous Positive Airway Pressure (CPAP) Therapy For Obstructive Sleep Apnea (OSA) (Effective April 4, 2005) (Effective March 13, 2008)",
+      "pdf_page": 65,
+      "offset": 1471,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 65,
+        "offset": 1471
+      },
+      "end_exclusive": {
+        "pdf_page": 68,
+        "offset": 60
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "240.4.1",
+      "title": "Sleep Testing for Obstructive Sleep Apnea (OSA) (Effective March 3, 2009)",
+      "pdf_page": 68,
+      "offset": 60,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 68,
+        "offset": 60
+      },
+      "end_exclusive": {
+        "pdf_page": 69,
+        "offset": 350
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "240.5",
+      "title": "Intrapulmonary Percussive Ventilator (IPV)",
+      "pdf_page": 69,
+      "offset": 350,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 69,
+        "offset": 350
+      },
+      "end_exclusive": {
+        "pdf_page": 69,
+        "offset": 1159
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "240.6",
+      "title": "Transverse (Catheter) Pulmonary Embolectomy (RETIRED)",
+      "pdf_page": 69,
+      "offset": 1159,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 69,
+        "offset": 1159
+      },
+      "end_exclusive": {
+        "pdf_page": 69,
+        "offset": 1650
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 69,
+            "text": "Transverse (Catheter) Pulmonary Embolectomy (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 3,
+            "text": "Transvenous (Catheter) Pulmonary Embolectomy (RETIRED)"
+          }
+        ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "240.7",
+      "title": "Postural Drainage Procedures and Pulmonary Exercises",
+      "pdf_page": 69,
+      "offset": 1650,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 69,
+        "offset": 1650
+      },
+      "end_exclusive": {
+        "pdf_page": 70,
+        "offset": 721
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "240.8",
+      "title": "Pulmonary Rehabilitation Services - (Effective September 25, 2007)",
+      "pdf_page": 70,
+      "offset": 721,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 70,
+        "offset": 721
+      },
+      "end_exclusive": {
+        "pdf_page": 71,
+        "offset": 0
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "240.9",
+      "title": "Noninvasive Positive Pressure Ventilation (NIPPV) in the Home for the Treatment of Chronic Respiratory Failure (CRF) Consequent to Chronic Obstructive Pulmonary Disease (COPD)",
+      "pdf_page": 71,
+      "offset": 0,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 71,
+        "offset": 0
+      },
+      "end_exclusive": {
+        "pdf_page": 75,
+        "offset": 0
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "250",
+      "title": "Skin",
+      "pdf_page": 75,
+      "offset": 0,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 75,
+        "offset": 0
+      },
+      "end_exclusive": {
+        "pdf_page": 75,
+        "offset": 34
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "250.1",
+      "title": "Treatment of Psoriasis",
+      "pdf_page": 75,
+      "offset": 34,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 75,
+        "offset": 34
+      },
+      "end_exclusive": {
+        "pdf_page": 75,
+        "offset": 1092
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "250.2",
+      "title": "Hemorheograph",
+      "pdf_page": 75,
+      "offset": 1092,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 75,
+        "offset": 1092
+      },
+      "end_exclusive": {
+        "pdf_page": 75,
+        "offset": 2033
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "250.3",
+      "title": "Intravenous Immune Globulin for the Treatment of Autoimmune Mucocutaneous Blistering Diseases",
+      "pdf_page": 75,
+      "offset": 2033,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 75,
+        "offset": 2033
+      },
+      "end_exclusive": {
+        "pdf_page": 76,
+        "offset": 1400
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "250.4",
+      "title": "Treatment of Actinic Keratosis",
+      "pdf_page": 76,
+      "offset": 1400,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 76,
+        "offset": 1400
+      },
+      "end_exclusive": {
+        "pdf_page": 76,
+        "offset": 2545
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "250.5",
+      "title": "Dermal Injections for the Treatment of Facial Lipodystrophy Syndrome (LDS) - Effective March 23, 2010",
+      "pdf_page": 76,
+      "offset": 2545,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 76,
+        "offset": 2545
+      },
+      "end_exclusive": {
+        "pdf_page": 77,
+        "offset": 1814
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "260",
+      "title": "Transplantation - Solid Organ Transplants",
+      "pdf_page": 77,
+      "offset": 1814,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 77,
+        "offset": 1814
+      },
+      "end_exclusive": {
+        "pdf_page": 77,
+        "offset": 1885
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "260.1",
+      "title": "Adult Liver Transplantation",
+      "pdf_page": 77,
+      "offset": 1885,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 77,
+        "offset": 1885
+      },
+      "end_exclusive": {
+        "pdf_page": 79,
+        "offset": 646
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "260.2",
+      "title": "Pediatric Liver Transplantation",
+      "pdf_page": 79,
+      "offset": 646,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 79,
+        "offset": 646
+      },
+      "end_exclusive": {
+        "pdf_page": 79,
+        "offset": 1796
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "260.3",
+      "title": "Pancreas Transplants (Effective April 26, 2006)",
+      "pdf_page": 79,
+      "offset": 1796,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 79,
+        "offset": 1796
+      },
+      "end_exclusive": {
+        "pdf_page": 81,
+        "offset": 395
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "260.3.1",
+      "title": "Islet Cell Transplantation in the Context of A Clinical Trial (Effective October 1, 2004)",
+      "pdf_page": 81,
+      "offset": 395,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 81,
+        "offset": 395
+      },
+      "end_exclusive": {
+        "pdf_page": 82,
+        "offset": 580
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "260.4",
+      "title": "Reserved",
+      "pdf_page": 82,
+      "offset": 580,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 82,
+        "offset": 580
+      },
+      "end_exclusive": {
+        "pdf_page": 82,
+        "offset": 620
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "260.5",
+      "title": "Intestinal and Multi-Visceral Transplantation (Effective May 11, 2006)",
+      "pdf_page": 82,
+      "offset": 620,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 82,
+        "offset": 620
+      },
+      "end_exclusive": {
+        "pdf_page": 83,
+        "offset": 2232
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "260.6",
+      "title": "Dental Examination Prior to Kidney Transplantation",
+      "pdf_page": 83,
+      "offset": 2232,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 83,
+        "offset": 2232
+      },
+      "end_exclusive": {
+        "pdf_page": 84,
+        "offset": 1274
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "260.7",
+      "title": "Lymphocyte Immune Globulin, Anti-Thymocyte Globulin (Equine)",
+      "pdf_page": 84,
+      "offset": 1274,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 84,
+        "offset": 1274
+      },
+      "end_exclusive": {
+        "pdf_page": 84,
+        "offset": 2591
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "260.8",
+      "title": "Reserved",
+      "pdf_page": 84,
+      "offset": 2591,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 84,
+        "offset": 2591
+      },
+      "end_exclusive": {
+        "pdf_page": 84,
+        "offset": 2641
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "260.9",
+      "title": "Heart Transplants",
+      "pdf_page": 84,
+      "offset": 2641,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 84,
+        "offset": 2641
+      },
+      "end_exclusive": {
+        "pdf_page": 86,
+        "offset": 1331
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "260.10",
+      "title": "Heartsbreath Test for Heart Transplant Rejection (Effective December 8, 2008)",
+      "pdf_page": 86,
+      "offset": 1331,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 86,
+        "offset": 1331
+      },
+      "end_exclusive": {
+        "pdf_page": 87,
+        "offset": 606
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "270",
+      "title": "Wound Treatment",
+      "pdf_page": 87,
+      "offset": 606,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 87,
+        "offset": 606
+      },
+      "end_exclusive": {
+        "pdf_page": 87,
+        "offset": 650
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "270.1",
+      "title": "Electrical Stimulation (ES) and Electromagnetic Therapy for the Treatment of Wounds – (Effective July 1, 2004)",
+      "pdf_page": 87,
+      "offset": 650,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 87,
+        "offset": 650
+      },
+      "end_exclusive": {
+        "pdf_page": 88,
+        "offset": 1966
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "270.2",
+      "title": "Noncontact Normothermic Wound Therapy (NNWT)",
+      "pdf_page": 88,
+      "offset": 1966,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 88,
+        "offset": 1966
+      },
+      "end_exclusive": {
+        "pdf_page": 88,
+        "offset": 2510
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "270.3",
+      "title": "Blood-Derived Products for Chronic Non-Healing Wounds",
+      "pdf_page": 88,
+      "offset": 2510,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 88,
+        "offset": 2510
+      },
+      "end_exclusive": {
+        "pdf_page": 90,
+        "offset": 617
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "270.4",
+      "title": "Treatment of Decubitus Ulcers",
+      "pdf_page": 90,
+      "offset": 617,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 90,
+        "offset": 617
+      },
+      "end_exclusive": {
+        "pdf_page": 90,
+        "offset": 1412
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "270.5",
+      "title": "Porcine Skin and Gradient Pressure Dressings",
+      "pdf_page": 90,
+      "offset": 1412,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 90,
+        "offset": 1412
+      },
+      "end_exclusive": {
+        "pdf_page": 90,
+        "offset": 1900
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "270.6",
+      "title": "Infrared Therapy Devices (Effective October 24, 2006)",
+      "pdf_page": 90,
+      "offset": 1900,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 90,
+        "offset": 1900
+      },
+      "end_exclusive": {
+        "pdf_page": 91,
+        "offset": 1480
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "280",
+      "title": "Medical and Surgical Supplies",
+      "pdf_page": 91,
+      "offset": 1480,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 91,
+        "offset": 1480
+      },
+      "end_exclusive": {
+        "pdf_page": 91,
+        "offset": 1539
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "280.1",
+      "title": "Durable Medical Equipment Reference List (Effective May 5, 2005)",
+      "pdf_page": 91,
+      "offset": 1539,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 91,
+        "offset": 1539
+      },
+      "end_exclusive": {
+        "pdf_page": 101,
+        "offset": 2009
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "280.2",
+      "title": "White Cane for Use by a Blind Person",
+      "pdf_page": 101,
+      "offset": 2009,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 101,
+        "offset": 2009
+      },
+      "end_exclusive": {
+        "pdf_page": 102,
+        "offset": 195
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "280.3",
+      "title": "Mobility Assistive Equipment (MAE) (Effective May 5, 2005)",
+      "pdf_page": 102,
+      "offset": 195,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 102,
+        "offset": 195
+      },
+      "end_exclusive": {
+        "pdf_page": 107,
+        "offset": 748
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      },
+      "source_use_constraints": {
+        "written_text_only_for_answers": true,
+        "flowchart_pdf_page": 106,
+        "no_individual_eligibility_decisions": true
+      }
+    },
+    {
+      "id": "280.4",
+      "title": "Seat Lift",
+      "pdf_page": 107,
+      "offset": 748,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 107,
+        "offset": 748
+      },
+      "end_exclusive": {
+        "pdf_page": 107,
+        "offset": 2192
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "280.6",
+      "title": "Pneumatic Compression Devices",
+      "pdf_page": 107,
+      "offset": 2192,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 107,
+        "offset": 2192
+      },
+      "end_exclusive": {
+        "pdf_page": 109,
+        "offset": 1111
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "280.7",
+      "title": "Hospital Beds",
+      "pdf_page": 109,
+      "offset": 1111,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 109,
+        "offset": 1111
+      },
+      "end_exclusive": {
+        "pdf_page": 110,
+        "offset": 2345
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "280.8",
+      "title": "Air-Fluidized Bed",
+      "pdf_page": 110,
+      "offset": 2345,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 110,
+        "offset": 2345
+      },
+      "end_exclusive": {
+        "pdf_page": 112,
+        "offset": 1917
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "280.10",
+      "title": "Prosthetic Shoe",
+      "pdf_page": 112,
+      "offset": 1917,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 112,
+        "offset": 1917
+      },
+      "end_exclusive": {
+        "pdf_page": 113,
+        "offset": 824
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "280.11",
+      "title": "Corset Used as Hernia Support",
+      "pdf_page": 113,
+      "offset": 824,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 113,
+        "offset": 824
+      },
+      "end_exclusive": {
+        "pdf_page": 113,
+        "offset": 1150
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "280.12",
+      "title": "Sykes Hernia Control",
+      "pdf_page": 113,
+      "offset": 1150,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 113,
+        "offset": 1150
+      },
+      "end_exclusive": {
+        "pdf_page": 113,
+        "offset": 1902
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "280.13",
+      "title": "Transcutaneous Electrical Nerve Stimulators (TENS) (RETIRED)",
+      "pdf_page": 113,
+      "offset": 1902,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 113,
+        "offset": 1902
+      },
+      "end_exclusive": {
+        "pdf_page": 113,
+        "offset": 2180
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 113,
+            "text": "Transcutaneous Electrical Nerve Stimulators (TENS) (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 4,
+            "text": "Transcutaneous Electrical Nerve Stimulators (TENS) (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 113,
+            "text": "ntation:04-10-23) Please note section 280.13 has been removed from the NCD Manual and incorporated into NCD 160.27 effective June 8, 2012."
+          }
+        ],
+        "replacements": [
+          {
+            "section_id": "160.27",
+            "pdf_page": 113,
+            "evidence": "section 280.13 has been removed from the NCD Manual and incorporated into NCD 160.27"
+          }
+        ],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "280.14",
+      "title": "Infusion Pumps",
+      "pdf_page": 113,
+      "offset": 2180,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 113,
+        "offset": 2180
+      },
+      "end_exclusive": {
+        "pdf_page": 118,
+        "offset": 765
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "280.15",
+      "title": "INDEPENDENCE iBOT 4000 Mobility System (Effective July 27, 2006)",
+      "pdf_page": 118,
+      "offset": 765,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 118,
+        "offset": 765
+      },
+      "end_exclusive": {
+        "pdf_page": 119,
+        "offset": 855
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "280.16",
+      "title": "Seat Elevation Equipment (Power Operated) on Power Wheelchairs",
+      "pdf_page": 119,
+      "offset": 855,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 119,
+        "offset": 855
+      },
+      "end_exclusive": {
+        "pdf_page": 120,
+        "offset": 1387
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "290",
+      "title": "Nursing Services",
+      "pdf_page": 120,
+      "offset": 1387,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 120,
+        "offset": 1387
+      },
+      "end_exclusive": {
+        "pdf_page": 120,
+        "offset": 1433
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "290.1",
+      "title": "Home Health Visits to a Blind Diabetic",
+      "pdf_page": 120,
+      "offset": 1433,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 120,
+        "offset": 1433
+      },
+      "end_exclusive": {
+        "pdf_page": 122,
+        "offset": 300
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "290.2",
+      "title": "Home Health Nurses’ Visits to Patients Requiring Heparin Injections",
+      "pdf_page": 122,
+      "offset": 300,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 122,
+        "offset": 300
+      },
+      "end_exclusive": {
+        "pdf_page": 122,
+        "offset": 2175
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "300",
+      "title": "Diagnostic Tests Not Otherwise Classified",
+      "pdf_page": 122,
+      "offset": 2175,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 122,
+        "offset": 2175
+      },
+      "end_exclusive": {
+        "pdf_page": 122,
+        "offset": 2234
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "300.1",
+      "title": "Obsolete or Unreliable Diagnostic Tests",
+      "pdf_page": 122,
+      "offset": 2234,
+      "revision_on_page": false,
+      "start": {
+        "pdf_page": 122,
+        "offset": 2234
+      },
+      "end_exclusive": {
+        "pdf_page": 124,
+        "offset": 1020
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "310",
+      "title": "Clinical Trials",
+      "pdf_page": 124,
+      "offset": 1020,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 124,
+        "offset": 1020
+      },
+      "end_exclusive": {
+        "pdf_page": 124,
+        "offset": 1065
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "310.1",
+      "title": "Routine Costs in Clinical Trials (Effective July 9, 2007)",
+      "pdf_page": 124,
+      "offset": 1065,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 124,
+        "offset": 1065
+      },
+      "end_exclusive": {
+        "pdf_page": 126,
+        "offset": 0
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    }
+  ],
+  "empty_text_pdf_pages": [
+    106
+  ],
+  "image_only_pdf_pages": [
+    106
+  ]
+}

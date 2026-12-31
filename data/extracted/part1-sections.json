@@ -1,0 +1,4532 @@
+{
+  "part": 1,
+  "toc_pdf_pages": [
+    1,
+    4
+  ],
+  "body_pdf_pages": [
+    5,
+    131
+  ],
+  "appendix_start_pdf_page": 132,
+  "entries": [
+    {
+      "id": "10",
+      "title": "Anesthesia and Pain Management",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "10",
+          "title": "Anesthesia and Pain Management",
+          "pdf_page": 6,
+          "offset": 855,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "10.1",
+      "title": "Use of Visual Tests Prior to and General Anesthesia During Cataract Surgery",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "10.1",
+          "title": "Use of Visual Tests Prior to and General Anesthesia During Cataract Surgery A.  Pre-Surgery Evaluations",
+          "pdf_page": 6,
+          "offset": 914,
+          "revision_on_page": false,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "10.2",
+      "title": "Transcutaneous Electrical Nerve Stimulation (TENS) for Acute Post- Operative Pain",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "10.2",
+          "title": "Transcutaneous Electrical Nerve Stimulation (TENS) for Acute Post-Operative Pain",
+          "pdf_page": 7,
+          "offset": 240,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "10.3",
+      "title": "Inpatient Hospital Pain Rehabilitation Programs",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "10.3",
+          "title": "Inpatient Hospital Pain Rehabilitation Programs",
+          "pdf_page": 7,
+          "offset": 1895,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "10.4",
+      "title": "Outpatient Hospital Pain Rehabilitation Programs",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "10.4",
+          "title": "Outpatient Hospital Pain Rehabilitation Programs",
+          "pdf_page": 9,
+          "offset": 157,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "10.5",
+      "title": "Autogenous Epidural Blood Graft",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "10.5",
+          "title": "Autogenous Epidural Blood Graft",
+          "pdf_page": 9,
+          "offset": 1551,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "10.6",
+      "title": "Anesthesia in Cardiac Pacemaker Surgery",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "10.6",
+          "title": "Anesthesia in Cardiac Pacemaker Surgery",
+          "pdf_page": 9,
+          "offset": 1973,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20",
+      "title": "Cardiovascular System",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "20",
+          "title": "Cardiovascular System",
+          "pdf_page": 10,
+          "offset": 26,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.1",
+      "title": "Vertebral Artery Surgery",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "20.1",
+          "title": "Vertebral Artery Surgery",
+          "pdf_page": 10,
+          "offset": 76,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.2",
+      "title": "Extracranial - Intracranial (EC-IC) Arterial Bypass Surgery",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "20.2",
+          "title": "Extracranial - Intracranial (EC-IC) Arterial Bypass Surgery",
+          "pdf_page": 12,
+          "offset": 178,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.3",
+      "title": "Thoracic Duct Drainage (TDD) in Renal Transplants",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "20.3",
+          "title": "Thoracic Duct Drainage (TDD) in Renal Transplants",
+          "pdf_page": 12,
+          "offset": 1032,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.4",
+      "title": "Implantable Cardioverter Defibrillators (ICDs)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "20.4",
+          "title": "Implantable Cardioverter Defibrillators (ICDs)",
+          "pdf_page": 12,
+          "offset": 1862,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.5",
+      "title": "Extracorporeal Immunoadsorption (ECI) Using Protein A Columns (RETIRED)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "20.5",
+          "title": "Extracorporeal Immunoadsorption (ECI) Using Protein A Columns (RETIRED)",
+          "pdf_page": 16,
+          "offset": 2,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.6",
+      "title": "Transmyocardial Revascularization (TMR)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "20.6",
+          "title": "Transmyocardial Revascularization (TMR)",
+          "pdf_page": 16,
+          "offset": 552,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.7",
+      "title": "Percutaneous Transluminal Angioplasty (PTA) (Various Effective Dates Below)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "20.7",
+          "title": "Percutaneous Transluminal Angioplasty (PTA) (Various Effective Dates Below)",
+          "pdf_page": 17,
+          "offset": 1518,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.8",
+      "title": "Cardiac Pacemakers (Various Effective Dates Below)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "20.8",
+          "title": "Cardiac Pacemakers (Various Effective Dates Below)",
+          "pdf_page": 20,
+          "offset": 1626,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.8.1",
+      "title": "Cardiac Pacemaker Evaluation Services",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "20.8.1",
+          "title": "Cardiac Pacemaker Evaluation Services",
+          "pdf_page": 25,
+          "offset": 2223,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.8.1.1",
+      "title": "Transtelephonic Monitoring of Cardiac Pacemakers",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "20.8.1.1",
+          "title": "Transtelephonic Monitoring of Cardiac Pacemakers",
+          "pdf_page": 26,
+          "offset": 2838,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.8.2",
+      "title": "Self-Contained Pacemaker Monitors",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "20.8.2",
+          "title": "Self-Contained Pacemaker Monitors",
+          "pdf_page": 29,
+          "offset": 1275,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.8.3",
+      "title": "Single Chamber and Dual Chamber Permanent Cardiac Pacemakers",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.8.3",
+          "title": "Single Chamber and Dual Chamber Permanent Cardiac Pacemakers",
+          "pdf_page": 30,
+          "offset": 804,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.8.4",
+      "title": "Leadless Pacemakers",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.8.4",
+          "title": "Leadless Pacemakers",
+          "pdf_page": 32,
+          "offset": 2,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.9",
+      "title": "Artificial Hearts And Related Devices (RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.9",
+          "title": "Artificial Hearts and Related Devices (RETIRED)",
+          "pdf_page": 34,
+          "offset": 1709,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.9.1",
+      "title": "Ventricular Assist Devices (Various Effective Dates Below)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.9.1",
+          "title": "Ventricular Assist Devices (VADs)",
+          "pdf_page": 34,
+          "offset": 1962,
+          "revision_on_page": true,
+          "title_similarity": 0.69
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.10",
+      "title": "Cardiac Rehabilitation Programs(RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.10",
+          "title": "Cardiac Rehabilitation Programs (RETIRED)",
+          "pdf_page": 38,
+          "offset": 988,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.10.1",
+      "title": "Cardiac Rehabilitation Programs for Chronic Heart Failure",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.10.1",
+          "title": "Cardiac Rehabilitation Programs for Chronic Heart Failure",
+          "pdf_page": 38,
+          "offset": 1333,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.11",
+      "title": "Intraoperative Ventricular Mapping",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.11",
+          "title": "Intraoperative Ventricular Mapping",
+          "pdf_page": 39,
+          "offset": 1532,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.12",
+      "title": "Diagnostic Endocardial Electrical Stimulation (Pacing)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.12",
+          "title": "Diagnostic Endocardial Electrical Stimulation (Pacing)",
+          "pdf_page": 40,
+          "offset": 602,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.13",
+      "title": "HIS Bundle Study",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.13",
+          "title": "HIS Bundle Study",
+          "pdf_page": 40,
+          "offset": 2154,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.14",
+      "title": "Plethysmography",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.14",
+          "title": "Plethysmography",
+          "pdf_page": 41,
+          "offset": 738,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.15",
+      "title": "Electrocardiographic Services",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.15",
+          "title": "Electrocardiographic Services",
+          "pdf_page": 43,
+          "offset": 150,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.16",
+      "title": "Cardiac Output Monitoring By Thoracic Electrical Bioimpedance (TEB) – Various Effective Dates Below",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.16",
+          "title": "Cardiac Output Monitoring By Thoracic Electrical Bioimpedance (TEB) – Various Effective Dates Below",
+          "pdf_page": 47,
+          "offset": 1266,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.17",
+      "title": "Noninvasive Tests of Carotid Function",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.17",
+          "title": "Noninvasive Tests of Carotid Function",
+          "pdf_page": 49,
+          "offset": 539,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.18",
+      "title": "Carotid Body Resection/Carotid Body Denervation",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.18",
+          "title": "Carotid Body Resection/Carotid Body Denervation",
+          "pdf_page": 49,
+          "offset": 1822,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.19",
+      "title": "Ambulatory Blood Pressure Monitoring",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.19",
+          "title": "Ambulatory Blood Pressure Monitoring",
+          "pdf_page": 50,
+          "offset": 1561,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.20",
+      "title": "External Counterpulsation (ECP) Therapy for Severe Angina (Effective March 20, 2006)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.20",
+          "title": "External Counterpulsation (ECP) Therapy for Severe Angina (Effective March 20, 2006)",
+          "pdf_page": 51,
+          "offset": 1405,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.21",
+      "title": "Chelation Therapy for Treatment of Atherosclerosis",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.21",
+          "title": "Chelation Therapy for Treatment of Atherosclerosis",
+          "pdf_page": 52,
+          "offset": 2515,
+          "revision_on_page": false,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.22",
+      "title": "Ethylenediamine-Tetra-Acetic (EDTA) Chelation Therapy for Treatment of Atherosclerosis",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.22",
+          "title": "Ethylenediamine-Tetra-Acetic (EDTA) Chelation Therapy for Treatment of Atherosclerosis",
+          "pdf_page": 53,
+          "offset": 1100,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.23",
+      "title": "Fabric Wrapping of Abdominal Aneurysms",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.23",
+          "title": "Fabric Wrapping of Abdominal Aneurysms",
+          "pdf_page": 53,
+          "offset": 1519,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.24",
+      "title": "Displacement Cardiography",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.24",
+          "title": "Displacement Cardiography",
+          "pdf_page": 53,
+          "offset": 2285,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.25",
+      "title": "Cardiac Catheterization Performed in Other Than a Hospital Setting (RETIRED)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.25",
+          "title": "Cardiac Catheterization Performed in Other Than a Hospital Setting (RETIRED)",
+          "pdf_page": 54,
+          "offset": 709,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.26",
+      "title": "Partial Ventriculectomy",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.26",
+          "title": "Partial Ventriculectomy",
+          "pdf_page": 54,
+          "offset": 943,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.27",
+      "title": "Cardiointegram (CIG) as an Alternative to Stress Test or Thallium Stress Test",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.27",
+          "title": "Cardiointegram (CIG) as an Alternative to Stress Test or Thallium Stress Test",
+          "pdf_page": 55,
+          "offset": 47,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.28",
+      "title": "Therapeutic Embolization",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.28",
+          "title": "Therapeutic Embolization",
+          "pdf_page": 55,
+          "offset": 821,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.29",
+      "title": "Hyperbaric Oxygen Therapy",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.29",
+          "title": "Hyperbaric Oxygen Therapy",
+          "pdf_page": 55,
+          "offset": 1365,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.30",
+      "title": "Microvolt T-Wave Alternans (MTWA)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.30",
+          "title": "Microvolt T-Wave Alternans (MTWA)",
+          "pdf_page": 57,
+          "offset": 1239,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.31",
+      "title": "Intensive Cardiac Rehabilitation (ICR) Programs",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.31",
+          "title": "Intensive Cardiac Rehabilitation (ICR) Programs",
+          "pdf_page": 58,
+          "offset": 1223,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.31.1",
+      "title": "Pritikin Program (Effective August 12, 2010)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.31.1",
+          "title": "The Pritikin Program (Effective August 12, 2010)",
+          "pdf_page": 59,
+          "offset": 0,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.31.2",
+      "title": "Ornish Program for Reversing Heart Disease (Effective August 12, 2010",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.31.2",
+          "title": "Ornish Program for Reversing Heart Disease (Effective August 12, 2010)",
+          "pdf_page": 59,
+          "offset": 1550,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.31.3",
+      "title": "Benson-Henry Institute Cardiac Wellness Program (Effective May 6, 2014)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.31.3",
+          "title": "Benson-Henry Institute Cardiac Wellness Program (Effective May 6, 2014)",
+          "pdf_page": 60,
+          "offset": 733,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.32",
+      "title": "Transcatheter Aortic Valve Replacement (TAVR)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "20.32",
+          "title": "Transcatheter Aortic Valve Replacement (TAVR)",
+          "pdf_page": 61,
+          "offset": 251,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.33",
+      "title": "Transcatheter Edge-to-Edge Repair (TEER) for Mitral Valve Regurgitation",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "20.33",
+          "title": "Transcatheter Edge-to-Edge Repair (TEER) for Mitral Valve Regurgitation",
+          "pdf_page": 66,
+          "offset": 1490,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.34",
+      "title": "Percutaneous Left Atrial Appendage Closure (LAAC)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "20.34",
+          "title": "Percutaneous Left Atrial Appendage Closure (LAAC)",
+          "pdf_page": 72,
+          "offset": 1749,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.35",
+      "title": "Supervised Exercise Therapy (SET) for Symptomatic Peripheral Artery Disease (PAD)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "20.35",
+          "title": "Supervised Exercise Therapy (SET) for Symptomatic Peripheral Artery Disease (PAD)",
+          "pdf_page": 77,
+          "offset": 1065,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.36",
+      "title": "Implantable Pulmonary Artery Pressure Sensors for Heart Failure Management",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "20.36",
+          "title": "Implantable Pulmonary Artery Pressure Sensors for Heart Failure Management",
+          "pdf_page": 78,
+          "offset": 1439,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.37",
+      "title": "Transcatheter Tricuspid Valve Replacement (TTVR)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "20.37",
+          "title": "Transcatheter Tricuspid Valve Replacement (TTVR)",
+          "pdf_page": 84,
+          "offset": 342,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.38",
+      "title": "Transcatheter Edge-to-Edge Repair for Tricuspid Valve Regurgitation (T-TEER)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "20.38",
+          "title": "Transcatheter Edge-to-Edge Repair for Tricuspid Valve Regurgitation (T-TEER)",
+          "pdf_page": 88,
+          "offset": 1358,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.39",
+      "title": "Cardiac Contractility Modulation (CCM) for Heart Failure (HF)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "20.39",
+          "title": "Cardiac Contractility Modulation (CCM) for Heart Failure (HF)",
+          "pdf_page": 92,
+          "offset": 2027,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "20.40",
+      "title": "Renal Denervation for Uncontrolled Hypertension",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "20.40",
+          "title": "Renal Denervation for Uncontrolled Hypertension",
+          "pdf_page": 96,
+          "offset": 1776,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "30",
+      "title": "Complementary and Alternative Medicine",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "30",
+          "title": "Complementary and Alternative Medicine",
+          "pdf_page": 102,
+          "offset": 47,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "30.1",
+      "title": "Biofeedback Therapy",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "30.1",
+          "title": "Biofeedback Therapy",
+          "pdf_page": 102,
+          "offset": 114,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "30.1.1",
+      "title": "Biofeedback Therapy for the Treatment of Urinary Incontinence",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "30.1.1",
+          "title": "Biofeedback Therapy for the Treatment of Urinary Incontinence",
+          "pdf_page": 102,
+          "offset": 1615,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "30.2",
+      "title": "Thermogenic Therapy",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "30.2",
+          "title": "Thermogenic Therapy",
+          "pdf_page": 103,
+          "offset": 399,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "30.3",
+      "title": "Acupuncture",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "30.3",
+          "title": "Acupuncture",
+          "pdf_page": 103,
+          "offset": 1440,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "30.3.1",
+      "title": "Acupuncture for Fibromyalgia",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "30.3.1",
+          "title": "Acupuncture for Fibromyalgia (Effective April 16, 2004)",
+          "pdf_page": 104,
+          "offset": 321,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "30.3.2",
+      "title": "Acupuncture for Osteoarthritis",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "30.3.2",
+          "title": "Acupuncture for Osteoarthritis (Effective April 16, 2004)",
+          "pdf_page": 104,
+          "offset": 1560,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "30.3.3",
+      "title": "Acupuncture for Chronic Lower Back Pain (cLBP)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "30.3.3",
+          "title": "Acupuncture for Chronic Lower Back Pain (cLBP)",
+          "pdf_page": 105,
+          "offset": 1040,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "30.4",
+      "title": "Electrosleep Therapy (RETIRED)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "30.4",
+          "title": "Electrosleep Therapy (RETIRED)",
+          "pdf_page": 106,
+          "offset": 1491,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "30.5",
+      "title": "Transcendental Meditation",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "30.5",
+          "title": "Transcendental Meditation",
+          "pdf_page": 107,
+          "offset": 108,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "30.6",
+      "title": "Intravenous Histamine Therapy",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "30.6",
+          "title": "Intravenous Histamine Therapy",
+          "pdf_page": 107,
+          "offset": 1495,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "30.7",
+      "title": "Laetrile and Related Substances",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "30.7",
+          "title": "Laetrile and Related Substances",
+          "pdf_page": 107,
+          "offset": 2241,
+          "revision_on_page": false,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "30.8",
+      "title": "Cellular Therapy",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "30.8",
+          "title": "Cellular Therapy",
+          "pdf_page": 108,
+          "offset": 1324,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "30.9",
+      "title": "Transillumination Light Scanning, or Diaphanography",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "30.9",
+          "title": "Transillumination Light Scanning, or Diaphanography",
+          "pdf_page": 108,
+          "offset": 1813,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "40",
+      "title": "Endocrine System and Metabolism",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "40",
+          "title": "Endocrine System and Metabolism",
+          "pdf_page": 109,
+          "offset": 95,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "40.1",
+      "title": "Diabetes Outpatient Self-Management Training",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "40.1",
+          "title": "Diabetes Outpatient Self-Management Training",
+          "pdf_page": 109,
+          "offset": 155,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "40.2",
+      "title": "Home Blood Glucose Monitors",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "40.2",
+          "title": "Home Blood Glucose Monitors",
+          "pdf_page": 109,
+          "offset": 333,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "40.3",
+      "title": "Closed-Loop Blood Glucose Control Device (CBGCD)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "40.3",
+          "title": "Closed-Loop Blood Glucose Control Device (CBGCD)",
+          "pdf_page": 110,
+          "offset": 1539,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "40.4",
+      "title": "Insulin Syringe",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "40.4",
+          "title": "Insulin Syringe",
+          "pdf_page": 111,
+          "offset": 214,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "40.5",
+      "title": "Treatment of Obesity",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "40.5",
+          "title": "Treatment of Obesity",
+          "pdf_page": 111,
+          "offset": 864,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "40.7",
+      "title": "Outpatient Intravenous Insulin Treatment (Effective December 23, 2009)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "40.7",
+          "title": "Outpatient Intravenous Insulin Treatment (Effective December 23, 2009)",
+          "pdf_page": 111,
+          "offset": 1071,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "50",
+      "title": "Ear, Nose and Throat (ENT)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "50",
+          "title": "Ear, Nose and Throat (ENT)",
+          "pdf_page": 112,
+          "offset": 1889,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "50.1",
+      "title": "Speech Generating Devices",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "50.1",
+          "title": "Speech Generating Devices",
+          "pdf_page": 112,
+          "offset": 2045,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "50.2",
+      "title": "Electronic Speech Aids",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "50.2",
+          "title": "Electronic Speech Aids",
+          "pdf_page": 114,
+          "offset": 1104,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "50.3",
+      "title": "Cochlear Implantation (Effective April 4, 2005)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "50.3",
+          "title": "Cochlear Implantation (Effective April 4, 2005)",
+          "pdf_page": 114,
+          "offset": 1878,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "50.4",
+      "title": "Tracheostomy Speaking Valve",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "50.4",
+          "title": "Tracheostomy Speaking Valve",
+          "pdf_page": 115,
+          "offset": 2117,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "50.5",
+      "title": "Oxygen Treatment of Inner Ear/Carbon Therapy",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "50.5",
+          "title": "Oxygen Treatment of Inner Ear/Carbon Therapy",
+          "pdf_page": 116,
+          "offset": 268,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "50.6",
+      "title": "Tinnitus Masking (RETIRED)",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "50.6",
+          "title": "Tinnitus Masking (RETIRED)",
+          "pdf_page": 116,
+          "offset": 636,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "50.7",
+      "title": "Cochleostomy With Neurovascular Transplant for Meniere’s Disease",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "50.7",
+          "title": "Cochleostomy With Neurovascular Transplant for Meniere’s Disease",
+          "pdf_page": 116,
+          "offset": 818,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "50.8",
+      "title": "Ultrasonic Surgery",
+      "toc_pdf_page": 3,
+      "candidates": [
+        {
+          "id": "50.8",
+          "title": "Ultrasonic Surgery",
+          "pdf_page": 116,
+          "offset": 1565,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "60",
+      "title": "Emergency Medicine",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "60",
+          "title": "Emergency Medicine",
+          "pdf_page": 117,
+          "offset": 493,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "70",
+      "title": "Evaluation and Management of Patients - Office/hospital/home",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "70",
+          "title": "Evaluation and Management of Patients - Office/hospital/home",
+          "pdf_page": 117,
+          "offset": 571,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "70.1",
+      "title": "Consultations With a Beneficiary’s Family and Associates",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "70.1",
+          "title": "Consultations With a Beneficiary’s Family and Associates",
+          "pdf_page": 117,
+          "offset": 660,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "70.2",
+      "title": "Consultation Services Rendered by a Podiatrist in a Skilled Nursing Facility",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "70.2",
+          "title": "Consultation Services Rendered by a Podiatrist in a Skilled Nursing Facility",
+          "pdf_page": 118,
+          "offset": 345,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "70.3",
+      "title": "Physician’s Office Within an Institution - Coverage of Services and Supplies Incident to a Physician’s Services",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "70.3",
+          "title": "Physician’s Office within an Institution - Coverage of Services and Supplies Incident to a Physician’s Services",
+          "pdf_page": 120,
+          "offset": 2,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "70.4",
+      "title": "Pronouncement of Death",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "70.4",
+          "title": "Pronouncement of Death",
+          "pdf_page": 121,
+          "offset": 496,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "70.5",
+      "title": "Hospital and Skilled Nursing Facility Admission Diagnostic Procedures",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "70.5",
+          "title": "Hospital and Skilled Nursing Facility Admission Diagnostic Procedures",
+          "pdf_page": 121,
+          "offset": 1049,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "80",
+      "title": "Eye",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "80",
+          "title": "Eye",
+          "pdf_page": 122,
+          "offset": 482,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "80.1",
+      "title": "Hydrophilic Contact Lens for Corneal Bandage",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "80.1",
+          "title": "Hydrophilic Contact Lens for Corneal Bandage",
+          "pdf_page": 122,
+          "offset": 514,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "80.2",
+      "title": "Photodynamic Therapy",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "80.2",
+          "title": "Photodynamic Therapy",
+          "pdf_page": 122,
+          "offset": 1782,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "80.2.1",
+      "title": "Ocular Photodynamic Therapy (OPT) - Effective April 3, 2013",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "80.2.1",
+          "title": "Ocular Photodynamic Therapy (OPT) - Effective April 3, 2013",
+          "pdf_page": 123,
+          "offset": 1273,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "80.3",
+      "title": "Photosensitive Drugs",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "80.3",
+          "title": "Photosensitive Drugs",
+          "pdf_page": 125,
+          "offset": 390,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "80.3.1",
+      "title": "Verteporfin - Effective April 3, 2013",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "80.3.1",
+          "title": "Verteporfin - Effective April 3, 2013",
+          "pdf_page": 125,
+          "offset": 2299,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "80.4",
+      "title": "Hydrophilic Contact Lenses",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "80.4",
+          "title": "Hydrophilic Contact Lenses",
+          "pdf_page": 127,
+          "offset": 242,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "80.5",
+      "title": "Scleral Shell",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "80.5",
+          "title": "Scleral Shell",
+          "pdf_page": 127,
+          "offset": 1272,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "80.6",
+      "title": "Intraocular Photography",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "80.6",
+          "title": "Intraocular Photography",
+          "pdf_page": 128,
+          "offset": 619,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "80.7",
+      "title": "Refractive Keratoplasty",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "80.7",
+          "title": "Refractive Keratoplasty",
+          "pdf_page": 128,
+          "offset": 1141,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "80.7.1",
+      "title": "Keratoplasty",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "80.7.1",
+          "title": "Keratoplasty",
+          "pdf_page": 129,
+          "offset": 144,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "80.8",
+      "title": "Endothelial Cell Photography",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "80.8",
+          "title": "Endothelial Cell Photography",
+          "pdf_page": 129,
+          "offset": 665,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "80.9",
+      "title": "Computer Enhanced Perimetry",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "80.9",
+          "title": "Computer Enhanced Perimetry",
+          "pdf_page": 129,
+          "offset": 2177,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "80.10",
+      "title": "Phaco-Emulsification Procedure - Cataract Extraction",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "80.10",
+          "title": "Phaco-Emulsification Procedure - Cataract Extraction",
+          "pdf_page": 130,
+          "offset": 268,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "80.11",
+      "title": "Vitrectomy",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "80.11",
+          "title": "Vitrectomy",
+          "pdf_page": 130,
+          "offset": 700,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "80.12",
+      "title": "Intraocular Lenses (IOLs)",
+      "toc_pdf_page": 4,
+      "candidates": [
+        {
+          "id": "80.12",
+          "title": "Intraocular Lenses (IOLs)",
+          "pdf_page": 130,
+          "offset": 1679,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    }
+  ],
+  "duplicate_toc_ids": {},
+  "extras": [
+    {
+      "id": "70.2.1",
+      "title": "Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+      "pdf_page": 118,
+      "offset": 1635,
+      "revision_on_page": true
+    }
+  ],
+  "foreword": {
+    "id": "Foreword",
+    "title": "Purpose for National Coverage Determinations (NCD) Manual",
+    "start": {
+      "pdf_page": 5,
+      "offset": 0
+    },
+    "end_exclusive": {
+      "pdf_page": 6,
+      "offset": 855
+    },
+    "policy_status": {
+      "value": "unknown",
+      "evidence": [],
+      "replacements": [],
+      "referrals": [],
+      "snapshot_answering_allowed": true,
+      "current_policy_presentation_allowed": false
+    }
+  },
+  "sections": [
+    {
+      "id": "Foreword",
+      "title": "Purpose for National Coverage Determinations (NCD) Manual",
+      "start": {
+        "pdf_page": 5,
+        "offset": 0
+      },
+      "end_exclusive": {
+        "pdf_page": 6,
+        "offset": 855
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "10",
+      "title": "Anesthesia and Pain Management",
+      "pdf_page": 6,
+      "offset": 855,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 6,
+        "offset": 855
+      },
+      "end_exclusive": {
+        "pdf_page": 6,
+        "offset": 914
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "10.1",
+      "title": "Use of Visual Tests Prior to and General Anesthesia During Cataract Surgery A.  Pre-Surgery Evaluations",
+      "pdf_page": 6,
+      "offset": 914,
+      "revision_on_page": false,
+      "start": {
+        "pdf_page": 6,
+        "offset": 914
+      },
+      "end_exclusive": {
+        "pdf_page": 7,
+        "offset": 240
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "10.2",
+      "title": "Transcutaneous Electrical Nerve Stimulation (TENS) for Acute Post-Operative Pain",
+      "pdf_page": 7,
+      "offset": 240,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 7,
+        "offset": 240
+      },
+      "end_exclusive": {
+        "pdf_page": 7,
+        "offset": 1895
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "10.3",
+      "title": "Inpatient Hospital Pain Rehabilitation Programs",
+      "pdf_page": 7,
+      "offset": 1895,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 7,
+        "offset": 1895
+      },
+      "end_exclusive": {
+        "pdf_page": 9,
+        "offset": 157
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "10.4",
+      "title": "Outpatient Hospital Pain Rehabilitation Programs",
+      "pdf_page": 9,
+      "offset": 157,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 9,
+        "offset": 157
+      },
+      "end_exclusive": {
+        "pdf_page": 9,
+        "offset": 1551
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "10.5",
+      "title": "Autogenous Epidural Blood Graft",
+      "pdf_page": 9,
+      "offset": 1551,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 9,
+        "offset": 1551
+      },
+      "end_exclusive": {
+        "pdf_page": 9,
+        "offset": 1973
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "10.6",
+      "title": "Anesthesia in Cardiac Pacemaker Surgery",
+      "pdf_page": 9,
+      "offset": 1973,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 9,
+        "offset": 1973
+      },
+      "end_exclusive": {
+        "pdf_page": 10,
+        "offset": 26
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20",
+      "title": "Cardiovascular System",
+      "pdf_page": 10,
+      "offset": 26,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 10,
+        "offset": 26
+      },
+      "end_exclusive": {
+        "pdf_page": 10,
+        "offset": 76
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.1",
+      "title": "Vertebral Artery Surgery",
+      "pdf_page": 10,
+      "offset": 76,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 10,
+        "offset": 76
+      },
+      "end_exclusive": {
+        "pdf_page": 12,
+        "offset": 178
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.2",
+      "title": "Extracranial - Intracranial (EC-IC) Arterial Bypass Surgery",
+      "pdf_page": 12,
+      "offset": 178,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 12,
+        "offset": 178
+      },
+      "end_exclusive": {
+        "pdf_page": 12,
+        "offset": 1032
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.3",
+      "title": "Thoracic Duct Drainage (TDD) in Renal Transplants",
+      "pdf_page": 12,
+      "offset": 1032,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 12,
+        "offset": 1032
+      },
+      "end_exclusive": {
+        "pdf_page": 12,
+        "offset": 1862
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.4",
+      "title": "Implantable Cardioverter Defibrillators (ICDs)",
+      "pdf_page": 12,
+      "offset": 1862,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 12,
+        "offset": 1862
+      },
+      "end_exclusive": {
+        "pdf_page": 16,
+        "offset": 2
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.5",
+      "title": "Extracorporeal Immunoadsorption (ECI) Using Protein A Columns (RETIRED)",
+      "pdf_page": 16,
+      "offset": 2,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 16,
+        "offset": 2
+      },
+      "end_exclusive": {
+        "pdf_page": 16,
+        "offset": 552
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 16,
+            "text": "Extracorporeal Immunoadsorption (ECI) Using Protein A Columns (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 1,
+            "text": "Extracorporeal Immunoadsorption (ECI) Using Protein A Columns (RETIRED)"
+          }
+        ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.6",
+      "title": "Transmyocardial Revascularization (TMR)",
+      "pdf_page": 16,
+      "offset": 552,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 16,
+        "offset": 552
+      },
+      "end_exclusive": {
+        "pdf_page": 17,
+        "offset": 1518
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.7",
+      "title": "Percutaneous Transluminal Angioplasty (PTA) (Various Effective Dates Below)",
+      "pdf_page": 17,
+      "offset": 1518,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 17,
+        "offset": 1518
+      },
+      "end_exclusive": {
+        "pdf_page": 20,
+        "offset": 1626
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.8",
+      "title": "Cardiac Pacemakers (Various Effective Dates Below)",
+      "pdf_page": 20,
+      "offset": 1626,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 20,
+        "offset": 1626
+      },
+      "end_exclusive": {
+        "pdf_page": 25,
+        "offset": 2223
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.8.1",
+      "title": "Cardiac Pacemaker Evaluation Services",
+      "pdf_page": 25,
+      "offset": 2223,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 25,
+        "offset": 2223
+      },
+      "end_exclusive": {
+        "pdf_page": 26,
+        "offset": 2838
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.8.1.1",
+      "title": "Transtelephonic Monitoring of Cardiac Pacemakers",
+      "pdf_page": 26,
+      "offset": 2838,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 26,
+        "offset": 2838
+      },
+      "end_exclusive": {
+        "pdf_page": 29,
+        "offset": 1275
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.8.2",
+      "title": "Self-Contained Pacemaker Monitors",
+      "pdf_page": 29,
+      "offset": 1275,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 29,
+        "offset": 1275
+      },
+      "end_exclusive": {
+        "pdf_page": 30,
+        "offset": 804
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.8.3",
+      "title": "Single Chamber and Dual Chamber Permanent Cardiac Pacemakers",
+      "pdf_page": 30,
+      "offset": 804,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 30,
+        "offset": 804
+      },
+      "end_exclusive": {
+        "pdf_page": 32,
+        "offset": 2
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.8.4",
+      "title": "Leadless Pacemakers",
+      "pdf_page": 32,
+      "offset": 2,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 32,
+        "offset": 2
+      },
+      "end_exclusive": {
+        "pdf_page": 34,
+        "offset": 1709
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.9",
+      "title": "Artificial Hearts and Related Devices (RETIRED)",
+      "pdf_page": 34,
+      "offset": 1709,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 34,
+        "offset": 1709
+      },
+      "end_exclusive": {
+        "pdf_page": 34,
+        "offset": 1962
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 34,
+            "text": "Artificial Hearts and Related Devices (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "Artificial Hearts And Related Devices (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 34,
+            "text": "-23; Implementation:04-10-23) This section has been removed from the NCD Manual and incorporated into NCD 20.9.1 effective December 1, 2020"
+          }
+        ],
+        "replacements": [
+          {
+            "section_id": "20.9.1",
+            "pdf_page": 34,
+            "evidence": "This section has been removed from the NCD Manual and incorporated into NCD 20.9.1"
+          }
+        ],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.9.1",
+      "title": "Ventricular Assist Devices (VADs)",
+      "pdf_page": 34,
+      "offset": 1962,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 34,
+        "offset": 1962
+      },
+      "end_exclusive": {
+        "pdf_page": 38,
+        "offset": 988
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.10",
+      "title": "Cardiac Rehabilitation Programs (RETIRED)",
+      "pdf_page": 38,
+      "offset": 988,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 38,
+        "offset": 988
+      },
+      "end_exclusive": {
+        "pdf_page": 38,
+        "offset": 1333
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 38,
+            "text": "Cardiac Rehabilitation Programs (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "Cardiac Rehabilitation Programs(RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 38,
+            "text": "-23; Implementation:04-10-23) This section of the NCD Manual was repealed February 22, 2010, as a result of section 144 of the Medicare Improvements for "
+          }
+        ],
+        "replacements": [],
+        "referrals": [
+          {
+            "publication": "100-04",
+            "chapter": "32",
+            "section_id": "140",
+            "pdf_page": 38,
+            "evidence": "Instead, refer to Pub. 100-04, chapter 32, section 140"
+          }
+        ],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.10.1",
+      "title": "Cardiac Rehabilitation Programs for Chronic Heart Failure",
+      "pdf_page": 38,
+      "offset": 1333,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 38,
+        "offset": 1333
+      },
+      "end_exclusive": {
+        "pdf_page": 39,
+        "offset": 1532
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.11",
+      "title": "Intraoperative Ventricular Mapping",
+      "pdf_page": 39,
+      "offset": 1532,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 39,
+        "offset": 1532
+      },
+      "end_exclusive": {
+        "pdf_page": 40,
+        "offset": 602
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.12",
+      "title": "Diagnostic Endocardial Electrical Stimulation (Pacing)",
+      "pdf_page": 40,
+      "offset": 602,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 40,
+        "offset": 602
+      },
+      "end_exclusive": {
+        "pdf_page": 40,
+        "offset": 2154
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.13",
+      "title": "HIS Bundle Study",
+      "pdf_page": 40,
+      "offset": 2154,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 40,
+        "offset": 2154
+      },
+      "end_exclusive": {
+        "pdf_page": 41,
+        "offset": 738
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.14",
+      "title": "Plethysmography",
+      "pdf_page": 41,
+      "offset": 738,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 41,
+        "offset": 738
+      },
+      "end_exclusive": {
+        "pdf_page": 43,
+        "offset": 150
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.15",
+      "title": "Electrocardiographic Services",
+      "pdf_page": 43,
+      "offset": 150,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 43,
+        "offset": 150
+      },
+      "end_exclusive": {
+        "pdf_page": 47,
+        "offset": 1266
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.16",
+      "title": "Cardiac Output Monitoring By Thoracic Electrical Bioimpedance (TEB) – Various Effective Dates Below",
+      "pdf_page": 47,
+      "offset": 1266,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 47,
+        "offset": 1266
+      },
+      "end_exclusive": {
+        "pdf_page": 49,
+        "offset": 539
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.17",
+      "title": "Noninvasive Tests of Carotid Function",
+      "pdf_page": 49,
+      "offset": 539,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 49,
+        "offset": 539
+      },
+      "end_exclusive": {
+        "pdf_page": 49,
+        "offset": 1822
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.18",
+      "title": "Carotid Body Resection/Carotid Body Denervation",
+      "pdf_page": 49,
+      "offset": 1822,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 49,
+        "offset": 1822
+      },
+      "end_exclusive": {
+        "pdf_page": 50,
+        "offset": 1561
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.19",
+      "title": "Ambulatory Blood Pressure Monitoring",
+      "pdf_page": 50,
+      "offset": 1561,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 50,
+        "offset": 1561
+      },
+      "end_exclusive": {
+        "pdf_page": 51,
+        "offset": 1405
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.20",
+      "title": "External Counterpulsation (ECP) Therapy for Severe Angina (Effective March 20, 2006)",
+      "pdf_page": 51,
+      "offset": 1405,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 51,
+        "offset": 1405
+      },
+      "end_exclusive": {
+        "pdf_page": 52,
+        "offset": 2515
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.21",
+      "title": "Chelation Therapy for Treatment of Atherosclerosis",
+      "pdf_page": 52,
+      "offset": 2515,
+      "revision_on_page": false,
+      "start": {
+        "pdf_page": 52,
+        "offset": 2515
+      },
+      "end_exclusive": {
+        "pdf_page": 53,
+        "offset": 1100
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.22",
+      "title": "Ethylenediamine-Tetra-Acetic (EDTA) Chelation Therapy for Treatment of Atherosclerosis",
+      "pdf_page": 53,
+      "offset": 1100,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 53,
+        "offset": 1100
+      },
+      "end_exclusive": {
+        "pdf_page": 53,
+        "offset": 1519
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.23",
+      "title": "Fabric Wrapping of Abdominal Aneurysms",
+      "pdf_page": 53,
+      "offset": 1519,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 53,
+        "offset": 1519
+      },
+      "end_exclusive": {
+        "pdf_page": 53,
+        "offset": 2285
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.24",
+      "title": "Displacement Cardiography",
+      "pdf_page": 53,
+      "offset": 2285,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 53,
+        "offset": 2285
+      },
+      "end_exclusive": {
+        "pdf_page": 54,
+        "offset": 709
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.25",
+      "title": "Cardiac Catheterization Performed in Other Than a Hospital Setting (RETIRED)",
+      "pdf_page": 54,
+      "offset": 709,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 54,
+        "offset": 709
+      },
+      "end_exclusive": {
+        "pdf_page": 54,
+        "offset": 943
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 54,
+            "text": "Cardiac Catheterization Performed in Other Than a Hospital Setting (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 2,
+            "text": "Cardiac Catheterization Performed in Other Than a Hospital Setting (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 54,
+            "text": "-23; Implementation:04-10-23) This section of the NCD Manual was repealed January 12, 2006."
+          }
+        ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.26",
+      "title": "Partial Ventriculectomy",
+      "pdf_page": 54,
+      "offset": 943,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 54,
+        "offset": 943
+      },
+      "end_exclusive": {
+        "pdf_page": 55,
+        "offset": 47
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.27",
+      "title": "Cardiointegram (CIG) as an Alternative to Stress Test or Thallium Stress Test",
+      "pdf_page": 55,
+      "offset": 47,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 55,
+        "offset": 47
+      },
+      "end_exclusive": {
+        "pdf_page": 55,
+        "offset": 821
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.28",
+      "title": "Therapeutic Embolization",
+      "pdf_page": 55,
+      "offset": 821,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 55,
+        "offset": 821
+      },
+      "end_exclusive": {
+        "pdf_page": 55,
+        "offset": 1365
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.29",
+      "title": "Hyperbaric Oxygen Therapy",
+      "pdf_page": 55,
+      "offset": 1365,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 55,
+        "offset": 1365
+      },
+      "end_exclusive": {
+        "pdf_page": 57,
+        "offset": 1239
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.30",
+      "title": "Microvolt T-Wave Alternans (MTWA)",
+      "pdf_page": 57,
+      "offset": 1239,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 57,
+        "offset": 1239
+      },
+      "end_exclusive": {
+        "pdf_page": 58,
+        "offset": 1223
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.31",
+      "title": "Intensive Cardiac Rehabilitation (ICR) Programs",
+      "pdf_page": 58,
+      "offset": 1223,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 58,
+        "offset": 1223
+      },
+      "end_exclusive": {
+        "pdf_page": 59,
+        "offset": 0
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.31.1",
+      "title": "The Pritikin Program (Effective August 12, 2010)",
+      "pdf_page": 59,
+      "offset": 0,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 59,
+        "offset": 0
+      },
+      "end_exclusive": {
+        "pdf_page": 59,
+        "offset": 1550
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.31.2",
+      "title": "Ornish Program for Reversing Heart Disease (Effective August 12, 2010)",
+      "pdf_page": 59,
+      "offset": 1550,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 59,
+        "offset": 1550
+      },
+      "end_exclusive": {
+        "pdf_page": 60,
+        "offset": 733
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.31.3",
+      "title": "Benson-Henry Institute Cardiac Wellness Program (Effective May 6, 2014)",
+      "pdf_page": 60,
+      "offset": 733,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 60,
+        "offset": 733
+      },
+      "end_exclusive": {
+        "pdf_page": 61,
+        "offset": 251
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.32",
+      "title": "Transcatheter Aortic Valve Replacement (TAVR)",
+      "pdf_page": 61,
+      "offset": 251,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 61,
+        "offset": 251
+      },
+      "end_exclusive": {
+        "pdf_page": 66,
+        "offset": 1490
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.33",
+      "title": "Transcatheter Edge-to-Edge Repair (TEER) for Mitral Valve Regurgitation",
+      "pdf_page": 66,
+      "offset": 1490,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 66,
+        "offset": 1490
+      },
+      "end_exclusive": {
+        "pdf_page": 72,
+        "offset": 1749
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.34",
+      "title": "Percutaneous Left Atrial Appendage Closure (LAAC)",
+      "pdf_page": 72,
+      "offset": 1749,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 72,
+        "offset": 1749
+      },
+      "end_exclusive": {
+        "pdf_page": 77,
+        "offset": 1065
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.35",
+      "title": "Supervised Exercise Therapy (SET) for Symptomatic Peripheral Artery Disease (PAD)",
+      "pdf_page": 77,
+      "offset": 1065,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 77,
+        "offset": 1065
+      },
+      "end_exclusive": {
+        "pdf_page": 78,
+        "offset": 1439
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.36",
+      "title": "Implantable Pulmonary Artery Pressure Sensors for Heart Failure Management",
+      "pdf_page": 78,
+      "offset": 1439,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 78,
+        "offset": 1439
+      },
+      "end_exclusive": {
+        "pdf_page": 84,
+        "offset": 342
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.37",
+      "title": "Transcatheter Tricuspid Valve Replacement (TTVR)",
+      "pdf_page": 84,
+      "offset": 342,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 84,
+        "offset": 342
+      },
+      "end_exclusive": {
+        "pdf_page": 88,
+        "offset": 1358
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.38",
+      "title": "Transcatheter Edge-to-Edge Repair for Tricuspid Valve Regurgitation (T-TEER)",
+      "pdf_page": 88,
+      "offset": 1358,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 88,
+        "offset": 1358
+      },
+      "end_exclusive": {
+        "pdf_page": 92,
+        "offset": 2027
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.39",
+      "title": "Cardiac Contractility Modulation (CCM) for Heart Failure (HF)",
+      "pdf_page": 92,
+      "offset": 2027,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 92,
+        "offset": 2027
+      },
+      "end_exclusive": {
+        "pdf_page": 96,
+        "offset": 1776
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "20.40",
+      "title": "Renal Denervation for Uncontrolled Hypertension",
+      "pdf_page": 96,
+      "offset": 1776,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 96,
+        "offset": 1776
+      },
+      "end_exclusive": {
+        "pdf_page": 102,
+        "offset": 47
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "30",
+      "title": "Complementary and Alternative Medicine",
+      "pdf_page": 102,
+      "offset": 47,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 102,
+        "offset": 47
+      },
+      "end_exclusive": {
+        "pdf_page": 102,
+        "offset": 114
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "30.1",
+      "title": "Biofeedback Therapy",
+      "pdf_page": 102,
+      "offset": 114,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 102,
+        "offset": 114
+      },
+      "end_exclusive": {
+        "pdf_page": 102,
+        "offset": 1615
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "30.1.1",
+      "title": "Biofeedback Therapy for the Treatment of Urinary Incontinence",
+      "pdf_page": 102,
+      "offset": 1615,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 102,
+        "offset": 1615
+      },
+      "end_exclusive": {
+        "pdf_page": 103,
+        "offset": 399
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "30.2",
+      "title": "Thermogenic Therapy",
+      "pdf_page": 103,
+      "offset": 399,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 103,
+        "offset": 399
+      },
+      "end_exclusive": {
+        "pdf_page": 103,
+        "offset": 1440
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "30.3",
+      "title": "Acupuncture",
+      "pdf_page": 103,
+      "offset": 1440,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 103,
+        "offset": 1440
+      },
+      "end_exclusive": {
+        "pdf_page": 104,
+        "offset": 321
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "30.3.1",
+      "title": "Acupuncture for Fibromyalgia (Effective April 16, 2004)",
+      "pdf_page": 104,
+      "offset": 321,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 104,
+        "offset": 321
+      },
+      "end_exclusive": {
+        "pdf_page": 104,
+        "offset": 1560
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "30.3.2",
+      "title": "Acupuncture for Osteoarthritis (Effective April 16, 2004)",
+      "pdf_page": 104,
+      "offset": 1560,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 104,
+        "offset": 1560
+      },
+      "end_exclusive": {
+        "pdf_page": 105,
+        "offset": 1040
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "30.3.3",
+      "title": "Acupuncture for Chronic Lower Back Pain (cLBP)",
+      "pdf_page": 105,
+      "offset": 1040,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 105,
+        "offset": 1040
+      },
+      "end_exclusive": {
+        "pdf_page": 106,
+        "offset": 1491
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "30.4",
+      "title": "Electrosleep Therapy (RETIRED)",
+      "pdf_page": 106,
+      "offset": 1491,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 106,
+        "offset": 1491
+      },
+      "end_exclusive": {
+        "pdf_page": 107,
+        "offset": 108
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 106,
+            "text": "Electrosleep Therapy (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 3,
+            "text": "Electrosleep Therapy (RETIRED)"
+          }
+        ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "30.5",
+      "title": "Transcendental Meditation",
+      "pdf_page": 107,
+      "offset": 108,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 107,
+        "offset": 108
+      },
+      "end_exclusive": {
+        "pdf_page": 107,
+        "offset": 1495
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "30.6",
+      "title": "Intravenous Histamine Therapy",
+      "pdf_page": 107,
+      "offset": 1495,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 107,
+        "offset": 1495
+      },
+      "end_exclusive": {
+        "pdf_page": 107,
+        "offset": 2241
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "30.7",
+      "title": "Laetrile and Related Substances",
+      "pdf_page": 107,
+      "offset": 2241,
+      "revision_on_page": false,
+      "start": {
+        "pdf_page": 107,
+        "offset": 2241
+      },
+      "end_exclusive": {
+        "pdf_page": 108,
+        "offset": 1324
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "30.8",
+      "title": "Cellular Therapy",
+      "pdf_page": 108,
+      "offset": 1324,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 108,
+        "offset": 1324
+      },
+      "end_exclusive": {
+        "pdf_page": 108,
+        "offset": 1813
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "30.9",
+      "title": "Transillumination Light Scanning, or Diaphanography",
+      "pdf_page": 108,
+      "offset": 1813,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 108,
+        "offset": 1813
+      },
+      "end_exclusive": {
+        "pdf_page": 109,
+        "offset": 95
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "40",
+      "title": "Endocrine System and Metabolism",
+      "pdf_page": 109,
+      "offset": 95,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 109,
+        "offset": 95
+      },
+      "end_exclusive": {
+        "pdf_page": 109,
+        "offset": 155
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "40.1",
+      "title": "Diabetes Outpatient Self-Management Training",
+      "pdf_page": 109,
+      "offset": 155,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 109,
+        "offset": 155
+      },
+      "end_exclusive": {
+        "pdf_page": 109,
+        "offset": 333
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "40.2",
+      "title": "Home Blood Glucose Monitors",
+      "pdf_page": 109,
+      "offset": 333,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 109,
+        "offset": 333
+      },
+      "end_exclusive": {
+        "pdf_page": 110,
+        "offset": 1539
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "40.3",
+      "title": "Closed-Loop Blood Glucose Control Device (CBGCD)",
+      "pdf_page": 110,
+      "offset": 1539,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 110,
+        "offset": 1539
+      },
+      "end_exclusive": {
+        "pdf_page": 111,
+        "offset": 214
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "40.4",
+      "title": "Insulin Syringe",
+      "pdf_page": 111,
+      "offset": 214,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 111,
+        "offset": 214
+      },
+      "end_exclusive": {
+        "pdf_page": 111,
+        "offset": 864
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "40.5",
+      "title": "Treatment of Obesity",
+      "pdf_page": 111,
+      "offset": 864,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 111,
+        "offset": 864
+      },
+      "end_exclusive": {
+        "pdf_page": 111,
+        "offset": 1071
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_text",
+            "pdf_page": 111,
+            "text": "tation: 12-17-13) Please note section 40.5 has been removed from the NCD Manual and incorporated into NCD 100.1."
+          }
+        ],
+        "replacements": [
+          {
+            "section_id": "100.1",
+            "pdf_page": 111,
+            "evidence": "section 40.5 has been removed from the NCD Manual and incorporated into NCD 100.1"
+          }
+        ],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "40.7",
+      "title": "Outpatient Intravenous Insulin Treatment (Effective December 23, 2009)",
+      "pdf_page": 111,
+      "offset": 1071,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 111,
+        "offset": 1071
+      },
+      "end_exclusive": {
+        "pdf_page": 112,
+        "offset": 1889
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "50",
+      "title": "Ear, Nose and Throat (ENT)",
+      "pdf_page": 112,
+      "offset": 1889,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 112,
+        "offset": 1889
+      },
+      "end_exclusive": {
+        "pdf_page": 112,
+        "offset": 2045
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "50.1",
+      "title": "Speech Generating Devices",
+      "pdf_page": 112,
+      "offset": 2045,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 112,
+        "offset": 2045
+      },
+      "end_exclusive": {
+        "pdf_page": 114,
+        "offset": 1104
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "50.2",
+      "title": "Electronic Speech Aids",
+      "pdf_page": 114,
+      "offset": 1104,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 114,
+        "offset": 1104
+      },
+      "end_exclusive": {
+        "pdf_page": 114,
+        "offset": 1878
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "50.3",
+      "title": "Cochlear Implantation (Effective April 4, 2005)",
+      "pdf_page": 114,
+      "offset": 1878,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 114,
+        "offset": 1878
+      },
+      "end_exclusive": {
+        "pdf_page": 115,
+        "offset": 2117
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "50.4",
+      "title": "Tracheostomy Speaking Valve",
+      "pdf_page": 115,
+      "offset": 2117,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 115,
+        "offset": 2117
+      },
+      "end_exclusive": {
+        "pdf_page": 116,
+        "offset": 268
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "50.5",
+      "title": "Oxygen Treatment of Inner Ear/Carbon Therapy",
+      "pdf_page": 116,
+      "offset": 268,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 116,
+        "offset": 268
+      },
+      "end_exclusive": {
+        "pdf_page": 116,
+        "offset": 636
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "50.6",
+      "title": "Tinnitus Masking (RETIRED)",
+      "pdf_page": 116,
+      "offset": 636,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 116,
+        "offset": 636
+      },
+      "end_exclusive": {
+        "pdf_page": 116,
+        "offset": 818
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 116,
+            "text": "Tinnitus Masking (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 3,
+            "text": "Tinnitus Masking (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 116,
+            "text": "-23; Implementation:04-10-23) This section of the NCD Manual was retired December 18, 2014."
+          }
+        ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "50.7",
+      "title": "Cochleostomy With Neurovascular Transplant for Meniere’s Disease",
+      "pdf_page": 116,
+      "offset": 818,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 116,
+        "offset": 818
+      },
+      "end_exclusive": {
+        "pdf_page": 116,
+        "offset": 1565
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "50.8",
+      "title": "Ultrasonic Surgery",
+      "pdf_page": 116,
+      "offset": 1565,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 116,
+        "offset": 1565
+      },
+      "end_exclusive": {
+        "pdf_page": 117,
+        "offset": 493
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "60",
+      "title": "Emergency Medicine",
+      "pdf_page": 117,
+      "offset": 493,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 117,
+        "offset": 493
+      },
+      "end_exclusive": {
+        "pdf_page": 117,
+        "offset": 571
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "70",
+      "title": "Evaluation and Management of Patients - Office/hospital/home",
+      "pdf_page": 117,
+      "offset": 571,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 117,
+        "offset": 571
+      },
+      "end_exclusive": {
+        "pdf_page": 117,
+        "offset": 660
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "70.1",
+      "title": "Consultations With a Beneficiary’s Family and Associates",
+      "pdf_page": 117,
+      "offset": 660,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 117,
+        "offset": 660
+      },
+      "end_exclusive": {
+        "pdf_page": 118,
+        "offset": 345
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "70.2",
+      "title": "Consultation Services Rendered by a Podiatrist in a Skilled Nursing Facility",
+      "pdf_page": 118,
+      "offset": 345,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 118,
+        "offset": 345
+      },
+      "end_exclusive": {
+        "pdf_page": 118,
+        "offset": 1635
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "70.2.1",
+      "title": "Services Provided for the Diagnosis and Treatment of Diabetic Sensory Neuropathy with Loss of Protective Sensation (aka Diabetic Peripheral Neuropathy)",
+      "pdf_page": 118,
+      "offset": 1635,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 118,
+        "offset": 1635
+      },
+      "end_exclusive": {
+        "pdf_page": 120,
+        "offset": 2
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "70.3",
+      "title": "Physician’s Office within an Institution - Coverage of Services and Supplies Incident to a Physician’s Services",
+      "pdf_page": 120,
+      "offset": 2,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 120,
+        "offset": 2
+      },
+      "end_exclusive": {
+        "pdf_page": 121,
+        "offset": 496
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "70.4",
+      "title": "Pronouncement of Death",
+      "pdf_page": 121,
+      "offset": 496,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 121,
+        "offset": 496
+      },
+      "end_exclusive": {
+        "pdf_page": 121,
+        "offset": 1049
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "70.5",
+      "title": "Hospital and Skilled Nursing Facility Admission Diagnostic Procedures",
+      "pdf_page": 121,
+      "offset": 1049,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 121,
+        "offset": 1049
+      },
+      "end_exclusive": {
+        "pdf_page": 122,
+        "offset": 482
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "80",
+      "title": "Eye",
+      "pdf_page": 122,
+      "offset": 482,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 122,
+        "offset": 482
+      },
+      "end_exclusive": {
+        "pdf_page": 122,
+        "offset": 514
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "80.1",
+      "title": "Hydrophilic Contact Lens for Corneal Bandage",
+      "pdf_page": 122,
+      "offset": 514,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 122,
+        "offset": 514
+      },
+      "end_exclusive": {
+        "pdf_page": 122,
+        "offset": 1782
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "80.2",
+      "title": "Photodynamic Therapy",
+      "pdf_page": 122,
+      "offset": 1782,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 122,
+        "offset": 1782
+      },
+      "end_exclusive": {
+        "pdf_page": 123,
+        "offset": 1273
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "80.2.1",
+      "title": "Ocular Photodynamic Therapy (OPT) - Effective April 3, 2013",
+      "pdf_page": 123,
+      "offset": 1273,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 123,
+        "offset": 1273
+      },
+      "end_exclusive": {
+        "pdf_page": 125,
+        "offset": 390
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "80.3",
+      "title": "Photosensitive Drugs",
+      "pdf_page": 125,
+      "offset": 390,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 125,
+        "offset": 390
+      },
+      "end_exclusive": {
+        "pdf_page": 125,
+        "offset": 2299
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "80.3.1",
+      "title": "Verteporfin - Effective April 3, 2013",
+      "pdf_page": 125,
+      "offset": 2299,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 125,
+        "offset": 2299
+      },
+      "end_exclusive": {
+        "pdf_page": 127,
+        "offset": 242
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "80.4",
+      "title": "Hydrophilic Contact Lenses",
+      "pdf_page": 127,
+      "offset": 242,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 127,
+        "offset": 242
+      },
+      "end_exclusive": {
+        "pdf_page": 127,
+        "offset": 1272
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "80.5",
+      "title": "Scleral Shell",
+      "pdf_page": 127,
+      "offset": 1272,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 127,
+        "offset": 1272
+      },
+      "end_exclusive": {
+        "pdf_page": 128,
+        "offset": 619
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "80.6",
+      "title": "Intraocular Photography",
+      "pdf_page": 128,
+      "offset": 619,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 128,
+        "offset": 619
+      },
+      "end_exclusive": {
+        "pdf_page": 128,
+        "offset": 1141
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "80.7",
+      "title": "Refractive Keratoplasty",
+      "pdf_page": 128,
+      "offset": 1141,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 128,
+        "offset": 1141
+      },
+      "end_exclusive": {
+        "pdf_page": 129,
+        "offset": 144
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "80.7.1",
+      "title": "Keratoplasty",
+      "pdf_page": 129,
+      "offset": 144,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 129,
+        "offset": 144
+      },
+      "end_exclusive": {
+        "pdf_page": 129,
+        "offset": 665
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "80.8",
+      "title": "Endothelial Cell Photography",
+      "pdf_page": 129,
+      "offset": 665,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 129,
+        "offset": 665
+      },
+      "end_exclusive": {
+        "pdf_page": 129,
+        "offset": 2177
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "80.9",
+      "title": "Computer Enhanced Perimetry",
+      "pdf_page": 129,
+      "offset": 2177,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 129,
+        "offset": 2177
+      },
+      "end_exclusive": {
+        "pdf_page": 130,
+        "offset": 268
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "80.10",
+      "title": "Phaco-Emulsification Procedure - Cataract Extraction",
+      "pdf_page": 130,
+      "offset": 268,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 130,
+        "offset": 268
+      },
+      "end_exclusive": {
+        "pdf_page": 130,
+        "offset": 700
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "80.11",
+      "title": "Vitrectomy",
+      "pdf_page": 130,
+      "offset": 700,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 130,
+        "offset": 700
+      },
+      "end_exclusive": {
+        "pdf_page": 130,
+        "offset": 1679
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "80.12",
+      "title": "Intraocular Lenses (IOLs)",
+      "pdf_page": 130,
+      "offset": 1679,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 130,
+        "offset": 1679
+      },
+      "end_exclusive": {
+        "pdf_page": 132,
+        "offset": 0
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    }
+  ],
+  "empty_text_pdf_pages": [],
+  "image_only_pdf_pages": []
+}

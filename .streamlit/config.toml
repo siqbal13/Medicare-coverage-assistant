@@ -1,0 +1,28 @@
+[server]
+address = "127.0.0.1"
+headless = true
+# A live reload replaces local modules but keeps cached objects, which breaks error
+# handling. Restart the app after changing code.
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = "none"
+# Removes the Deploy button and developer options from the top right.
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#222222"
+backgroundColor = "#FDFBF4"
+secondaryBackgroundColor = "#D9E5DA"
+textColor = "#222222"
+linkColor = "#222222"
+borderColor = "#222222"
+showWidgetBorder = true
+baseRadius = "0.625rem"
+buttonRadius = "0.625rem"
+font = "system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
+headingFont = "'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif"

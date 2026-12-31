@@ -1,0 +1,421 @@
+# Milestone 3: offline section qualification
+
+Reproduce without a model, API request, or download: `.venv/bin/python qualification_report.py` (run from the repository root).
+
+**394 numbered snapshot sections; 351 can be sent as written-text candidates for the example question; 43 cannot.** Of the candidates, 156 have no detected omission and 195 carry an omission or uncertainty warning.
+These are mechanical screening results, not proof that a section answers any question, that extraction and detected references are complete, or that its policy is current. All non-retired text is from the CMS snapshot retrieved 2026-12-23, not marked retired and not independently verified as current.
+
+The example question is “What does the CMS manual say about this section?” with one root section and its detected recursive dependencies. The full serialized selector prompt must fit 196,608 UTF-8 bytes; a different question or multiple candidates can change whether it fits. Actual retrieval and the model's selection can further reduce the results.
+
+Outcomes are counted once per root section. Detected referenced Chapter 1 sections are included recursively where available; missing, ambiguous or retired references are flagged, and retired sections are not included as current text. Graphics outside a section and exact text underlines are ignored only when PDF geometry supports that distinction. Bounded text tables may be reconstructed with their row and column positions; uncertain graphics and reading order are flagged and linked to the PDF. Part 4 page 106 is linked as an image-only flowchart and is not used for individual eligibility. External statutes, regulations, manuals and guidelines are not included; a warning accompanies detected references.
+
+**Limitations:** Section boundaries, retirement detection, reference recognition, graphic classification, reading order, tables, relevance and the missing-material guard are heuristic. The selector is instructed to abstain when omitted content is needed, but this cannot be guaranteed or verified without a live model evaluation. A candidate is not an answer and may still require abstention. The reference scanner can miss unrecognized forms; no result proves semantic or extraction completeness. Compare the cited PDF and any external sources before relying on text. The program does not produce a medical or individual-coverage decision.
+
+| First outcome | Sections |
+|---|---:|
+| Selectable with no detected omission | 156 |
+| Selectable with detected omitted or uncertain material | 195 |
+| Root section retired/removed or has invalid status metadata | 43 |
+
+## eligible (156)
+
+- Part 1, NCD 10
+- Part 1, NCD 10.1
+- Part 1, NCD 10.5
+- Part 1, NCD 10.6
+- Part 1, NCD 20
+- Part 1, NCD 20.3
+- Part 1, NCD 20.6
+- Part 1, NCD 20.8.1
+- Part 1, NCD 20.8.1.1
+- Part 1, NCD 20.8.2
+- Part 1, NCD 20.11
+- Part 1, NCD 20.17
+- Part 1, NCD 20.24
+- Part 1, NCD 20.27
+- Part 1, NCD 20.30
+- Part 1, NCD 30
+- Part 1, NCD 30.1.1
+- Part 1, NCD 30.5
+- Part 1, NCD 30.6
+- Part 1, NCD 30.9
+- Part 1, NCD 40
+- Part 1, NCD 40.2
+- Part 1, NCD 50
+- Part 1, NCD 50.5
+- Part 1, NCD 50.7
+- Part 1, NCD 50.8
+- Part 1, NCD 60
+- Part 1, NCD 70
+- Part 1, NCD 70.4
+- Part 1, NCD 70.5
+- Part 1, NCD 80
+- Part 1, NCD 80.2
+- Part 1, NCD 80.2.1
+- Part 1, NCD 80.3
+- Part 1, NCD 80.6
+- Part 1, NCD 80.9
+- Part 1, NCD 80.10
+- Part 2, NCD 90
+- Part 2, NCD 100.2
+- Part 2, NCD 100.3
+- Part 2, NCD 100.4
+- Part 2, NCD 100.5
+- Part 2, NCD 100.6
+- Part 2, NCD 100.10
+- Part 2, NCD 100.12
+- Part 2, NCD 100.13
+- Part 2, NCD 110
+- Part 2, NCD 110.1
+- Part 2, NCD 110.2
+- Part 2, NCD 110.3
+- Part 2, NCD 110.5
+- Part 2, NCD 110.6
+- Part 2, NCD 110.8
+- Part 2, NCD 110.9
+- Part 2, NCD 110.10
+- Part 2, NCD 110.11
+- Part 2, NCD 110.13
+- Part 2, NCD 110.14
+- Part 2, NCD 110.18
+- Part 2, NCD 110.20
+- Part 2, NCD 130.8
+- Part 2, NCD 140
+- Part 2, NCD 140.1
+- Part 2, NCD 140.5
+- Part 2, NCD 150
+- Part 2, NCD 150.1
+- Part 2, NCD 150.2
+- Part 2, NCD 150.10
+- Part 2, NCD 150.11
+- Part 2, NCD 150.20
+- Part 2, NCD 160
+- Part 2, NCD 160.1
+- Part 2, NCD 160.5
+- Part 2, NCD 160.8
+- Part 2, NCD 160.10
+- Part 2, NCD 160.14
+- Part 2, NCD 160.15
+- Part 2, NCD 160.16
+- Part 2, NCD 160.20
+- Part 2, NCD 160.21
+- Part 2, NCD 160.24
+- Part 2, NCD 160.25
+- Part 3, NCD 170
+- Part 3, NCD 180
+- Part 3, NCD 190
+- Part 3, NCD 190.1
+- Part 3, NCD 190.5
+- Part 3, NCD 190.7
+- Part 3, NCD 190.8
+- Part 3, NCD 190.9
+- Part 3, NCD 190.12
+- Part 3, NCD 190.13
+- Part 3, NCD 190.14
+- Part 3, NCD 190.15
+- Part 3, NCD 190.16
+- Part 3, NCD 190.17
+- Part 3, NCD 190.18
+- Part 3, NCD 190.19
+- Part 3, NCD 190.21
+- Part 3, NCD 190.22
+- Part 3, NCD 190.24
+- Part 3, NCD 190.25
+- Part 3, NCD 190.26
+- Part 3, NCD 190.27
+- Part 3, NCD 190.28
+- Part 3, NCD 190.29
+- Part 3, NCD 190.30
+- Part 3, NCD 190.31
+- Part 3, NCD 190.32
+- Part 3, NCD 190.33
+- Part 3, NCD 190.34
+- Part 4, NCD 200
+- Part 4, NCD 200.1
+- Part 4, NCD 220
+- Part 4, NCD 220.5
+- Part 4, NCD 220.6.1
+- Part 4, NCD 220.6.8
+- Part 4, NCD 220.6.9
+- Part 4, NCD 220.6.19
+- Part 4, NCD 220.9
+- Part 4, NCD 220.10
+- Part 4, NCD 220.11
+- Part 4, NCD 220.12
+- Part 4, NCD 220.13
+- Part 4, NCD 230
+- Part 4, NCD 230.1
+- Part 4, NCD 230.2
+- Part 4, NCD 230.8
+- Part 4, NCD 230.9
+- Part 4, NCD 230.12
+- Part 4, NCD 230.13
+- Part 4, NCD 230.14
+- Part 4, NCD 230.16
+- Part 4, NCD 230.17
+- Part 4, NCD 240.5
+- Part 4, NCD 250
+- Part 4, NCD 250.1
+- Part 4, NCD 250.2
+- Part 4, NCD 250.3
+- Part 4, NCD 250.4
+- Part 4, NCD 250.5
+- Part 4, NCD 260
+- Part 4, NCD 260.2
+- Part 4, NCD 260.4
+- Part 4, NCD 260.5
+- Part 4, NCD 260.7
+- Part 4, NCD 260.8
+- Part 4, NCD 270
+- Part 4, NCD 270.1
+- Part 4, NCD 270.5
+- Part 4, NCD 280
+- Part 4, NCD 280.7
+- Part 4, NCD 290
+- Part 4, NCD 300
+- Part 4, NCD 300.1
+- Part 4, NCD 310
+
+## eligible_with_omissions (195)
+
+- Part 1, NCD 10.2
+- Part 1, NCD 10.3
+- Part 1, NCD 10.4
+- Part 1, NCD 20.1
+- Part 1, NCD 20.2
+- Part 1, NCD 20.4
+- Part 1, NCD 20.7
+- Part 1, NCD 20.8
+- Part 1, NCD 20.8.3
+- Part 1, NCD 20.8.4
+- Part 1, NCD 20.9.1
+- Part 1, NCD 20.10.1
+- Part 1, NCD 20.12
+- Part 1, NCD 20.13
+- Part 1, NCD 20.14
+- Part 1, NCD 20.15
+- Part 1, NCD 20.16
+- Part 1, NCD 20.18
+- Part 1, NCD 20.19
+- Part 1, NCD 20.20
+- Part 1, NCD 20.21
+- Part 1, NCD 20.22
+- Part 1, NCD 20.23
+- Part 1, NCD 20.26
+- Part 1, NCD 20.28
+- Part 1, NCD 20.29
+- Part 1, NCD 20.31
+- Part 1, NCD 20.31.1
+- Part 1, NCD 20.31.2
+- Part 1, NCD 20.31.3
+- Part 1, NCD 20.32
+- Part 1, NCD 20.33
+- Part 1, NCD 20.34
+- Part 1, NCD 20.35
+- Part 1, NCD 20.36
+- Part 1, NCD 20.37
+- Part 1, NCD 20.38
+- Part 1, NCD 20.39
+- Part 1, NCD 20.40
+- Part 1, NCD 30.1
+- Part 1, NCD 30.2
+- Part 1, NCD 30.3
+- Part 1, NCD 30.3.1
+- Part 1, NCD 30.3.2
+- Part 1, NCD 30.3.3
+- Part 1, NCD 30.7
+- Part 1, NCD 30.8
+- Part 1, NCD 40.1
+- Part 1, NCD 40.3
+- Part 1, NCD 40.4
+- Part 1, NCD 40.7
+- Part 1, NCD 50.1
+- Part 1, NCD 50.2
+- Part 1, NCD 50.3
+- Part 1, NCD 50.4
+- Part 1, NCD 70.1
+- Part 1, NCD 70.2
+- Part 1, NCD 70.2.1
+- Part 1, NCD 70.3
+- Part 1, NCD 80.1
+- Part 1, NCD 80.3.1
+- Part 1, NCD 80.4
+- Part 1, NCD 80.5
+- Part 1, NCD 80.7
+- Part 1, NCD 80.7.1
+- Part 1, NCD 80.8
+- Part 1, NCD 80.11
+- Part 1, NCD 80.12
+- Part 2, NCD 90.1
+- Part 2, NCD 90.2
+- Part 2, NCD 100
+- Part 2, NCD 100.1
+- Part 2, NCD 100.7
+- Part 2, NCD 110.4
+- Part 2, NCD 110.7
+- Part 2, NCD 110.12
+- Part 2, NCD 110.15
+- Part 2, NCD 110.16
+- Part 2, NCD 110.21
+- Part 2, NCD 110.22
+- Part 2, NCD 110.23
+- Part 2, NCD 110.24
+- Part 2, NCD 120
+- Part 2, NCD 130
+- Part 2, NCD 130.1
+- Part 2, NCD 130.2
+- Part 2, NCD 130.3
+- Part 2, NCD 130.4
+- Part 2, NCD 130.5
+- Part 2, NCD 130.6
+- Part 2, NCD 130.7
+- Part 2, NCD 140.2
+- Part 2, NCD 140.4
+- Part 2, NCD 140.6
+- Part 2, NCD 140.7
+- Part 2, NCD 140.8
+- Part 2, NCD 140.9
+- Part 2, NCD 150.3
+- Part 2, NCD 150.5
+- Part 2, NCD 150.6
+- Part 2, NCD 150.7
+- Part 2, NCD 150.8
+- Part 2, NCD 150.9
+- Part 2, NCD 150.12
+- Part 2, NCD 150.13
+- Part 2, NCD 160.2
+- Part 2, NCD 160.7
+- Part 2, NCD 160.7.1
+- Part 2, NCD 160.12
+- Part 2, NCD 160.13
+- Part 2, NCD 160.17
+- Part 2, NCD 160.18
+- Part 2, NCD 160.19
+- Part 2, NCD 160.23
+- Part 2, NCD 160.26
+- Part 2, NCD 160.27
+- Part 3, NCD 170.1
+- Part 3, NCD 170.2
+- Part 3, NCD 170.3
+- Part 3, NCD 180.1
+- Part 3, NCD 190.2
+- Part 3, NCD 190.3
+- Part 3, NCD 190.6
+- Part 3, NCD 190.10
+- Part 3, NCD 190.11
+- Part 3, NCD 190.20
+- Part 3, NCD 190.23
+- Part 4, NCD 200.2
+- Part 4, NCD 200.3
+- Part 4, NCD 210
+- Part 4, NCD 210.1
+- Part 4, NCD 210.2
+- Part 4, NCD 210.2.1
+- Part 4, NCD 210.3
+- Part 4, NCD 210.4.1
+- Part 4, NCD 210.5
+- Part 4, NCD 210.6
+- Part 4, NCD 210.7
+- Part 4, NCD 210.8
+- Part 4, NCD 210.9
+- Part 4, NCD 210.10
+- Part 4, NCD 210.11
+- Part 4, NCD 210.12
+- Part 4, NCD 210.13
+- Part 4, NCD 210.14
+- Part 4, NCD 210.15
+- Part 4, NCD 220.1
+- Part 4, NCD 220.2
+- Part 4, NCD 220.4
+- Part 4, NCD 220.6.13
+- Part 4, NCD 220.6.17
+- Part 4, NCD 230.3
+- Part 4, NCD 230.4
+- Part 4, NCD 230.5
+- Part 4, NCD 230.6
+- Part 4, NCD 230.7
+- Part 4, NCD 230.10
+- Part 4, NCD 230.15
+- Part 4, NCD 230.18
+- Part 4, NCD 230.19
+- Part 4, NCD 240
+- Part 4, NCD 240.1
+- Part 4, NCD 240.2
+- Part 4, NCD 240.2.1
+- Part 4, NCD 240.3
+- Part 4, NCD 240.4
+- Part 4, NCD 240.4.1
+- Part 4, NCD 240.7
+- Part 4, NCD 240.8
+- Part 4, NCD 240.9
+- Part 4, NCD 260.1
+- Part 4, NCD 260.3
+- Part 4, NCD 260.3.1
+- Part 4, NCD 260.6
+- Part 4, NCD 260.9
+- Part 4, NCD 260.10
+- Part 4, NCD 270.2
+- Part 4, NCD 270.3
+- Part 4, NCD 270.4
+- Part 4, NCD 270.6
+- Part 4, NCD 280.1
+- Part 4, NCD 280.2
+- Part 4, NCD 280.3
+- Part 4, NCD 280.4
+- Part 4, NCD 280.6
+- Part 4, NCD 280.8
+- Part 4, NCD 280.10
+- Part 4, NCD 280.11
+- Part 4, NCD 280.12
+- Part 4, NCD 280.14
+- Part 4, NCD 280.15
+- Part 4, NCD 280.16
+- Part 4, NCD 290.1
+- Part 4, NCD 290.2
+- Part 4, NCD 310.1
+
+## retired_or_invalid_status (43)
+
+- Part 1, NCD 20.5: NCD 20.5 is retired/removed or has invalid status metadata.
+- Part 1, NCD 20.9: NCD 20.9 is retired/removed or has invalid status metadata.
+- Part 1, NCD 20.10: NCD 20.10 is retired/removed or has invalid status metadata.
+- Part 1, NCD 20.25: NCD 20.25 is retired/removed or has invalid status metadata.
+- Part 1, NCD 30.4: NCD 30.4 is retired/removed or has invalid status metadata.
+- Part 1, NCD 40.5: NCD 40.5 is retired/removed or has invalid status metadata.
+- Part 1, NCD 50.6: NCD 50.6 is retired/removed or has invalid status metadata.
+- Part 2, NCD 100.8: NCD 100.8 is retired/removed or has invalid status metadata.
+- Part 2, NCD 100.9: NCD 100.9 is retired/removed or has invalid status metadata.
+- Part 2, NCD 100.11: NCD 100.11 is retired/removed or has invalid status metadata.
+- Part 2, NCD 100.14: NCD 100.14 is retired/removed or has invalid status metadata.
+- Part 2, NCD 110.8.1: NCD 110.8.1 is retired/removed or has invalid status metadata.
+- Part 2, NCD 110.17: NCD 110.17 is retired/removed or has invalid status metadata.
+- Part 2, NCD 110.19: NCD 110.19 is retired/removed or has invalid status metadata.
+- Part 2, NCD 160.4: NCD 160.4 is retired/removed or has invalid status metadata.
+- Part 2, NCD 160.6: NCD 160.6 is retired/removed or has invalid status metadata.
+- Part 2, NCD 160.9: NCD 160.9 is retired/removed or has invalid status metadata.
+- Part 2, NCD 160.22: NCD 160.22 is retired/removed or has invalid status metadata.
+- Part 3, NCD 180.2: NCD 180.2 is retired/removed or has invalid status metadata.
+- Part 3, NCD 190.4: NCD 190.4 is retired/removed or has invalid status metadata.
+- Part 4, NCD 210.4: NCD 210.4 is retired/removed or has invalid status metadata.
+- Part 4, NCD 220.2.1: NCD 220.2.1 is retired/removed or has invalid status metadata.
+- Part 4, NCD 220.3: NCD 220.3 is retired/removed or has invalid status metadata.
+- Part 4, NCD 220.6: NCD 220.6 is retired/removed or has invalid status metadata.
+- Part 4, NCD 220.6.2: NCD 220.6.2 is retired/removed or has invalid status metadata.
+- Part 4, NCD 220.6.3: NCD 220.6.3 is retired/removed or has invalid status metadata.
+- Part 4, NCD 220.6.4: NCD 220.6.4 is retired/removed or has invalid status metadata.
+- Part 4, NCD 220.6.5: NCD 220.6.5 is retired/removed or has invalid status metadata.
+- Part 4, NCD 220.6.6: NCD 220.6.6 is retired/removed or has invalid status metadata.
+- Part 4, NCD 220.6.7: NCD 220.6.7 is retired/removed or has invalid status metadata.
+- Part 4, NCD 220.6.10: NCD 220.6.10 is retired/removed or has invalid status metadata.
+- Part 4, NCD 220.6.11: NCD 220.6.11 is retired/removed or has invalid status metadata.
+- Part 4, NCD 220.6.12: NCD 220.6.12 is retired/removed or has invalid status metadata.
+- Part 4, NCD 220.6.14: NCD 220.6.14 is retired/removed or has invalid status metadata.
+- Part 4, NCD 220.6.15: NCD 220.6.15 is retired/removed or has invalid status metadata.
+- Part 4, NCD 220.6.16: NCD 220.6.16 is retired/removed or has invalid status metadata.
+- Part 4, NCD 220.6.20: NCD 220.6.20 is retired/removed or has invalid status metadata.
+- Part 4, NCD 220.7: NCD 220.7 is retired/removed or has invalid status metadata.
+- Part 4, NCD 220.8: NCD 220.8 is retired/removed or has invalid status metadata.
+- Part 4, NCD 230.11: NCD 230.11 is retired/removed or has invalid status metadata.
+- Part 4, NCD 240.2.2: NCD 240.2.2 is retired/removed or has invalid status metadata.
+- Part 4, NCD 240.6: NCD 240.6 is retired/removed or has invalid status metadata.
+- Part 4, NCD 280.13: NCD 280.13 is retired/removed or has invalid status metadata.

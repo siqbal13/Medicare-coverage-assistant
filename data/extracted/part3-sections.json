@@ -1,0 +1,1686 @@
+{
+  "part": 3,
+  "toc_pdf_pages": [
+    1,
+    2
+  ],
+  "body_pdf_pages": [
+    3,
+    45
+  ],
+  "appendix_start_pdf_page": 46,
+  "entries": [
+    {
+      "id": "170",
+      "title": "Nonphysician Practitioner Services (PT/OT/SLP/Audiologists/CRNA)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "170",
+          "title": "Nonphysician Practitioner Services (PT/OT/SLP/Audiologists/CRNA",
+          "pdf_page": 3,
+          "offset": 0,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "170.1",
+      "title": "Institutional and Home Care Patient Education Programs",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "170.1",
+          "title": "Institutional and Home Care Patient Education Programs",
+          "pdf_page": 3,
+          "offset": 94,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "170.2",
+      "title": "Melodic Intonation Therapy",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "170.2",
+          "title": "Melodic Intonation Therapy",
+          "pdf_page": 3,
+          "offset": 1935,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "170.3",
+      "title": "Speech -Language Pathology Services for the Treatment of Dysphagia",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "170.3",
+          "title": "Speech -Language Pathology Services for the Treatment of Dysphagia",
+          "pdf_page": 4,
+          "offset": 2,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "180",
+      "title": "Nutrition",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "180",
+          "title": "Nutrition",
+          "pdf_page": 4,
+          "offset": 1352,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "180.1",
+      "title": "Medical Nutrition Therapy (MNT)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "180.1",
+          "title": "Medical Nutrition Therapy (MNT)",
+          "pdf_page": 4,
+          "offset": 1391,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "180.2",
+      "title": "Enteral and Parenteral Nutritional Therapy (RETIRED)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "180.2",
+          "title": "Enteral and Parenteral Nutritional Therapy (RETIRED)",
+          "pdf_page": 5,
+          "offset": 1320,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190",
+      "title": "Pathology and Laboratory",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "190",
+          "title": "Pathology and Laboratory",
+          "pdf_page": 5,
+          "offset": 1833,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.1",
+      "title": "Histocompatibility Testing",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "190.1",
+          "title": "Histocompatibility Testing",
+          "pdf_page": 5,
+          "offset": 1887,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.2",
+      "title": "Diagnostic Pap Smears",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "190.2",
+          "title": "Diagnostic Pap Smears",
+          "pdf_page": 6,
+          "offset": 868,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.3",
+      "title": "Cytogenetic Studies",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "190.3",
+          "title": "Cytogenetic Studies",
+          "pdf_page": 6,
+          "offset": 1713,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.4",
+      "title": "Electron Microscope (RETIRED)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "190.4",
+          "title": "Electron Microscope (RETIRED)",
+          "pdf_page": 7,
+          "offset": 599,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.5",
+      "title": "Sweat Test",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "190.5",
+          "title": "Sweat Test CIM 50-35",
+          "pdf_page": 7,
+          "offset": 774,
+          "revision_on_page": false,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.6",
+      "title": "Hair Analysis",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "190.6",
+          "title": "Hair Analysis",
+          "pdf_page": 7,
+          "offset": 1069,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.7",
+      "title": "Human Tumor Stem Cell Drug Sensitivity Assays",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "190.7",
+          "title": "Human Tumor Stem Cell Drug Sensitivity Assays",
+          "pdf_page": 7,
+          "offset": 1492,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.8",
+      "title": "Lymphocyte Mitogen Response Assays",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "190.8",
+          "title": "Lymphocyte Mitogen Response Assays",
+          "pdf_page": 8,
+          "offset": 978,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.9",
+      "title": "Serologic Testing for Acquired Immunodeficiency Syndrome (AIDS)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "190.9",
+          "title": "Serologic Testing for Acquired Immunodeficiency Syndrome (AIDS)",
+          "pdf_page": 8,
+          "offset": 1513,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.10",
+      "title": "Laboratory Tests - CRD Patients",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "190.10",
+          "title": "Laboratory Tests - CRD Patients",
+          "pdf_page": 9,
+          "offset": 374,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.11",
+      "title": "Home Prothrombin Time/International Normalized Ratio (PT/INR) Monitoring for Anticoagulation Management – (Effective March 19, 2008)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "190.11",
+          "title": "Home Prothrombin Time/International Normalized Ratio (PT/INR) Monitoring for Anticoagulation Management – Effective March 19, 2008",
+          "pdf_page": 10,
+          "offset": 2143,
+          "revision_on_page": false,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.12",
+      "title": "Urine Culture, Bacterial",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "190.12",
+          "title": "Urine Culture, Bacterial",
+          "pdf_page": 12,
+          "offset": 506,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.13",
+      "title": "Human Immunodeficiency Virus (HIV) Testing (Prognosis Including Monitoring)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "190.13",
+          "title": "Human Immunodeficiency Virus (HIV) Testing (Prognosis Including Monitoring)",
+          "pdf_page": 14,
+          "offset": 0,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.14",
+      "title": "Human Immunodeficiency Virus (HIV) Testing (Diagnosis)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "190.14",
+          "title": "Human Immunodeficiency Virus (HIV) Testing (Diagnosis)",
+          "pdf_page": 15,
+          "offset": 759,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.15",
+      "title": "Blood Counts",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "190.15",
+          "title": "Blood Counts",
+          "pdf_page": 17,
+          "offset": 1264,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.16",
+      "title": "Partial Thromboplastin Time (PTT)",
+      "toc_pdf_page": 1,
+      "candidates": [
+        {
+          "id": "190.16",
+          "title": "Partial Thromboplastin Time (PTT)",
+          "pdf_page": 20,
+          "offset": 762,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.17",
+      "title": "Prothrombin Time (PT)",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "190.17",
+          "title": "Prothrombin Time (PT)",
+          "pdf_page": 21,
+          "offset": 1284,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.18",
+      "title": "Serum Iron Studies",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "190.18",
+          "title": "Serum Iron Studies",
+          "pdf_page": 23,
+          "offset": 626,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.19",
+      "title": "Collagen Crosslinks, Any Method",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "190.19",
+          "title": "Collagen Crosslinks, Any Method",
+          "pdf_page": 25,
+          "offset": 2392,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.20",
+      "title": "Blood Glucose Testing",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "190.20",
+          "title": "Blood Glucose Testing",
+          "pdf_page": 27,
+          "offset": 1094,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.21",
+      "title": "Glycated Hemoglobin/Glycated Protein",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "190.21",
+          "title": "Glycated Hemoglobin/Glycated Protein",
+          "pdf_page": 28,
+          "offset": 2089,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.22",
+      "title": "Thyroid Testing",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "190.22",
+          "title": "Thyroid Testing",
+          "pdf_page": 30,
+          "offset": 488,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.23",
+      "title": "Lipid Testing",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "190.23",
+          "title": "Lipid Testing",
+          "pdf_page": 31,
+          "offset": 1216,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.24",
+      "title": "Digoxin Therapeutic Drug Assay",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "190.24",
+          "title": "Digoxin Therapeutic Drug Assay",
+          "pdf_page": 33,
+          "offset": 2745,
+          "revision_on_page": false,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.25",
+      "title": "Alpha-fetoprotein",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "190.25",
+          "title": "Alpha-fetoprotein",
+          "pdf_page": 35,
+          "offset": 935,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.26",
+      "title": "Carcinoembryonic Antigen",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "190.26",
+          "title": "Carcinoembryonic Antigen",
+          "pdf_page": 35,
+          "offset": 1713,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.27",
+      "title": "Human Chorionic Gonadotropin",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "190.27",
+          "title": "Human Chorionic Gonadotropin",
+          "pdf_page": 36,
+          "offset": 1747,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.28",
+      "title": "Tumor Antigen by Immunoassay – CA 125",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "190.28",
+          "title": "Tumor Antigen by Immunoassay - CA 125",
+          "pdf_page": 36,
+          "offset": 2499,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.29",
+      "title": "Tumor Antigen by Immunoassay CA 15-3/CA 27.29",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "190.29",
+          "title": "Tumor Antigen by Immunoassay CA 15-3/CA 27.29",
+          "pdf_page": 37,
+          "offset": 2205,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.30",
+      "title": "Tumor Antigen by Immunoassay CA 19-9",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "190.30",
+          "title": "Tumor Antigen by Immunoassay CA 19-9",
+          "pdf_page": 38,
+          "offset": 1162,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.31",
+      "title": "Prostate Specific Antigen",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "190.31",
+          "title": "Prostate Specific Antigen",
+          "pdf_page": 39,
+          "offset": 288,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.32",
+      "title": "Gamma Glutamyl Transferase",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "190.32",
+          "title": "Gamma Glutamyl Transferase",
+          "pdf_page": 39,
+          "offset": 2514,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.33",
+      "title": "Hepatitis Panel/Acute Hepatitis Panel",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "190.33",
+          "title": "Hepatitis Panel/Acute Hepatitis Panel",
+          "pdf_page": 41,
+          "offset": 1148,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "190.34",
+      "title": "Fecal Occult Blood Test",
+      "toc_pdf_page": 2,
+      "candidates": [
+        {
+          "id": "190.34",
+          "title": "Fecal Occult Blood Test",
+          "pdf_page": 43,
+          "offset": 1161,
+          "revision_on_page": true,
+          "title_similarity": 1.0
+        }
+      ],
+      "status": "matched"
+    }
+  ],
+  "duplicate_toc_ids": {},
+  "extras": [],
+  "foreword": null,
+  "sections": [
+    {
+      "id": "170",
+      "title": "Nonphysician Practitioner Services (PT/OT/SLP/Audiologists/CRNA",
+      "pdf_page": 3,
+      "offset": 0,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 3,
+        "offset": 0
+      },
+      "end_exclusive": {
+        "pdf_page": 3,
+        "offset": 94
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "170.1",
+      "title": "Institutional and Home Care Patient Education Programs",
+      "pdf_page": 3,
+      "offset": 94,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 3,
+        "offset": 94
+      },
+      "end_exclusive": {
+        "pdf_page": 3,
+        "offset": 1935
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "170.2",
+      "title": "Melodic Intonation Therapy",
+      "pdf_page": 3,
+      "offset": 1935,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 3,
+        "offset": 1935
+      },
+      "end_exclusive": {
+        "pdf_page": 4,
+        "offset": 2
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "170.3",
+      "title": "Speech -Language Pathology Services for the Treatment of Dysphagia",
+      "pdf_page": 4,
+      "offset": 2,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 4,
+        "offset": 2
+      },
+      "end_exclusive": {
+        "pdf_page": 4,
+        "offset": 1352
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "180",
+      "title": "Nutrition",
+      "pdf_page": 4,
+      "offset": 1352,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 4,
+        "offset": 1352
+      },
+      "end_exclusive": {
+        "pdf_page": 4,
+        "offset": 1391
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "180.1",
+      "title": "Medical Nutrition Therapy (MNT)",
+      "pdf_page": 4,
+      "offset": 1391,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 4,
+        "offset": 1391
+      },
+      "end_exclusive": {
+        "pdf_page": 5,
+        "offset": 1320
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "180.2",
+      "title": "Enteral and Parenteral Nutritional Therapy (RETIRED)",
+      "pdf_page": 5,
+      "offset": 1320,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 5,
+        "offset": 1320
+      },
+      "end_exclusive": {
+        "pdf_page": 5,
+        "offset": 1833
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 5,
+            "text": "Enteral and Parenteral Nutritional Therapy (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 1,
+            "text": "Enteral and Parenteral Nutritional Therapy (RETIRED)"
+          }
+        ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190",
+      "title": "Pathology and Laboratory",
+      "pdf_page": 5,
+      "offset": 1833,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 5,
+        "offset": 1833
+      },
+      "end_exclusive": {
+        "pdf_page": 5,
+        "offset": 1887
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.1",
+      "title": "Histocompatibility Testing",
+      "pdf_page": 5,
+      "offset": 1887,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 5,
+        "offset": 1887
+      },
+      "end_exclusive": {
+        "pdf_page": 6,
+        "offset": 868
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.2",
+      "title": "Diagnostic Pap Smears",
+      "pdf_page": 6,
+      "offset": 868,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 6,
+        "offset": 868
+      },
+      "end_exclusive": {
+        "pdf_page": 6,
+        "offset": 1713
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.3",
+      "title": "Cytogenetic Studies",
+      "pdf_page": 6,
+      "offset": 1713,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 6,
+        "offset": 1713
+      },
+      "end_exclusive": {
+        "pdf_page": 7,
+        "offset": 599
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.4",
+      "title": "Electron Microscope (RETIRED)",
+      "pdf_page": 7,
+      "offset": 599,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 7,
+        "offset": 599
+      },
+      "end_exclusive": {
+        "pdf_page": 7,
+        "offset": 774
+      },
+      "policy_status": {
+        "value": "retired",
+        "evidence": [
+          {
+            "source": "body_heading",
+            "pdf_page": 7,
+            "text": "Electron Microscope (RETIRED)"
+          },
+          {
+            "source": "toc",
+            "pdf_page": 1,
+            "text": "Electron Microscope (RETIRED)"
+          },
+          {
+            "source": "body_text",
+            "pdf_page": 7,
+            "text": " Effective December 18, 2014, NCD 190.4 is retired."
+          }
+        ],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": false,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.5",
+      "title": "Sweat Test CIM 50-35",
+      "pdf_page": 7,
+      "offset": 774,
+      "revision_on_page": false,
+      "start": {
+        "pdf_page": 7,
+        "offset": 774
+      },
+      "end_exclusive": {
+        "pdf_page": 7,
+        "offset": 1069
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.6",
+      "title": "Hair Analysis",
+      "pdf_page": 7,
+      "offset": 1069,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 7,
+        "offset": 1069
+      },
+      "end_exclusive": {
+        "pdf_page": 7,
+        "offset": 1492
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.7",
+      "title": "Human Tumor Stem Cell Drug Sensitivity Assays",
+      "pdf_page": 7,
+      "offset": 1492,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 7,
+        "offset": 1492
+      },
+      "end_exclusive": {
+        "pdf_page": 8,
+        "offset": 978
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.8",
+      "title": "Lymphocyte Mitogen Response Assays",
+      "pdf_page": 8,
+      "offset": 978,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 8,
+        "offset": 978
+      },
+      "end_exclusive": {
+        "pdf_page": 8,
+        "offset": 1513
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.9",
+      "title": "Serologic Testing for Acquired Immunodeficiency Syndrome (AIDS)",
+      "pdf_page": 8,
+      "offset": 1513,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 8,
+        "offset": 1513
+      },
+      "end_exclusive": {
+        "pdf_page": 9,
+        "offset": 374
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.10",
+      "title": "Laboratory Tests - CRD Patients",
+      "pdf_page": 9,
+      "offset": 374,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 9,
+        "offset": 374
+      },
+      "end_exclusive": {
+        "pdf_page": 10,
+        "offset": 2143
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.11",
+      "title": "Home Prothrombin Time/International Normalized Ratio (PT/INR) Monitoring for Anticoagulation Management – Effective March 19, 2008",
+      "pdf_page": 10,
+      "offset": 2143,
+      "revision_on_page": false,
+      "start": {
+        "pdf_page": 10,
+        "offset": 2143
+      },
+      "end_exclusive": {
+        "pdf_page": 12,
+        "offset": 506
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.12",
+      "title": "Urine Culture, Bacterial",
+      "pdf_page": 12,
+      "offset": 506,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 12,
+        "offset": 506
+      },
+      "end_exclusive": {
+        "pdf_page": 14,
+        "offset": 0
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.13",
+      "title": "Human Immunodeficiency Virus (HIV) Testing (Prognosis Including Monitoring)",
+      "pdf_page": 14,
+      "offset": 0,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 14,
+        "offset": 0
+      },
+      "end_exclusive": {
+        "pdf_page": 15,
+        "offset": 759
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.14",
+      "title": "Human Immunodeficiency Virus (HIV) Testing (Diagnosis)",
+      "pdf_page": 15,
+      "offset": 759,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 15,
+        "offset": 759
+      },
+      "end_exclusive": {
+        "pdf_page": 17,
+        "offset": 1264
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.15",
+      "title": "Blood Counts",
+      "pdf_page": 17,
+      "offset": 1264,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 17,
+        "offset": 1264
+      },
+      "end_exclusive": {
+        "pdf_page": 20,
+        "offset": 762
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.16",
+      "title": "Partial Thromboplastin Time (PTT)",
+      "pdf_page": 20,
+      "offset": 762,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 20,
+        "offset": 762
+      },
+      "end_exclusive": {
+        "pdf_page": 21,
+        "offset": 1284
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.17",
+      "title": "Prothrombin Time (PT)",
+      "pdf_page": 21,
+      "offset": 1284,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 21,
+        "offset": 1284
+      },
+      "end_exclusive": {
+        "pdf_page": 23,
+        "offset": 626
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.18",
+      "title": "Serum Iron Studies",
+      "pdf_page": 23,
+      "offset": 626,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 23,
+        "offset": 626
+      },
+      "end_exclusive": {
+        "pdf_page": 25,
+        "offset": 2392
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.19",
+      "title": "Collagen Crosslinks, Any Method",
+      "pdf_page": 25,
+      "offset": 2392,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 25,
+        "offset": 2392
+      },
+      "end_exclusive": {
+        "pdf_page": 27,
+        "offset": 1094
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.20",
+      "title": "Blood Glucose Testing",
+      "pdf_page": 27,
+      "offset": 1094,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 27,
+        "offset": 1094
+      },
+      "end_exclusive": {
+        "pdf_page": 28,
+        "offset": 2089
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.21",
+      "title": "Glycated Hemoglobin/Glycated Protein",
+      "pdf_page": 28,
+      "offset": 2089,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 28,
+        "offset": 2089
+      },
+      "end_exclusive": {
+        "pdf_page": 30,
+        "offset": 488
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.22",
+      "title": "Thyroid Testing",
+      "pdf_page": 30,
+      "offset": 488,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 30,
+        "offset": 488
+      },
+      "end_exclusive": {
+        "pdf_page": 31,
+        "offset": 1216
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.23",
+      "title": "Lipid Testing",
+      "pdf_page": 31,
+      "offset": 1216,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 31,
+        "offset": 1216
+      },
+      "end_exclusive": {
+        "pdf_page": 33,
+        "offset": 2745
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.24",
+      "title": "Digoxin Therapeutic Drug Assay",
+      "pdf_page": 33,
+      "offset": 2745,
+      "revision_on_page": false,
+      "start": {
+        "pdf_page": 33,
+        "offset": 2745
+      },
+      "end_exclusive": {
+        "pdf_page": 35,
+        "offset": 935
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.25",
+      "title": "Alpha-fetoprotein",
+      "pdf_page": 35,
+      "offset": 935,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 35,
+        "offset": 935
+      },
+      "end_exclusive": {
+        "pdf_page": 35,
+        "offset": 1713
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.26",
+      "title": "Carcinoembryonic Antigen",
+      "pdf_page": 35,
+      "offset": 1713,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 35,
+        "offset": 1713
+      },
+      "end_exclusive": {
+        "pdf_page": 36,
+        "offset": 1747
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.27",
+      "title": "Human Chorionic Gonadotropin",
+      "pdf_page": 36,
+      "offset": 1747,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 36,
+        "offset": 1747
+      },
+      "end_exclusive": {
+        "pdf_page": 36,
+        "offset": 2499
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.28",
+      "title": "Tumor Antigen by Immunoassay - CA 125",
+      "pdf_page": 36,
+      "offset": 2499,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 36,
+        "offset": 2499
+      },
+      "end_exclusive": {
+        "pdf_page": 37,
+        "offset": 2205
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.29",
+      "title": "Tumor Antigen by Immunoassay CA 15-3/CA 27.29",
+      "pdf_page": 37,
+      "offset": 2205,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 37,
+        "offset": 2205
+      },
+      "end_exclusive": {
+        "pdf_page": 38,
+        "offset": 1162
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.30",
+      "title": "Tumor Antigen by Immunoassay CA 19-9",
+      "pdf_page": 38,
+      "offset": 1162,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 38,
+        "offset": 1162
+      },
+      "end_exclusive": {
+        "pdf_page": 39,
+        "offset": 288
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.31",
+      "title": "Prostate Specific Antigen",
+      "pdf_page": 39,
+      "offset": 288,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 39,
+        "offset": 288
+      },
+      "end_exclusive": {
+        "pdf_page": 39,
+        "offset": 2514
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.32",
+      "title": "Gamma Glutamyl Transferase",
+      "pdf_page": 39,
+      "offset": 2514,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 39,
+        "offset": 2514
+      },
+      "end_exclusive": {
+        "pdf_page": 41,
+        "offset": 1148
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.33",
+      "title": "Hepatitis Panel/Acute Hepatitis Panel",
+      "pdf_page": 41,
+      "offset": 1148,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 41,
+        "offset": 1148
+      },
+      "end_exclusive": {
+        "pdf_page": 43,
+        "offset": 1161
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    },
+    {
+      "id": "190.34",
+      "title": "Fecal Occult Blood Test",
+      "pdf_page": 43,
+      "offset": 1161,
+      "revision_on_page": true,
+      "start": {
+        "pdf_page": 43,
+        "offset": 1161
+      },
+      "end_exclusive": {
+        "pdf_page": 46,
+        "offset": 0
+      },
+      "policy_status": {
+        "value": "unknown",
+        "evidence": [],
+        "replacements": [],
+        "referrals": [],
+        "snapshot_answering_allowed": true,
+        "current_policy_presentation_allowed": false
+      }
+    }
+  ],
+  "empty_text_pdf_pages": [],
+  "image_only_pdf_pages": []
+}

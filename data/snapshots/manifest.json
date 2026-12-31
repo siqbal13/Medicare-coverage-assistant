@@ -1,0 +1,113 @@
+{
+  "catalog_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/internet-only-manuals-ioms-items/cms014961",
+  "documents": [
+    {
+      "part": 1,
+      "file": "part1.pdf",
+      "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+      "resolved_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part1.pdf",
+      "retrieved_at_utc": "2026-12-23T20:58:15.660266+00:00",
+      "sha256": "9ced1d3c48181ceeb6f5780b9d02e9bce6828b0e15efe55921b4abd65a34d33b",
+      "bytes": 984014,
+      "http_last_modified": "Thu, 03 Dec 2026 14:15:54 GMT",
+      "http_etag": null,
+      "http_content_type": "application/pdf",
+      "pdf_header": "%PDF-1.6",
+      "pdf_metadata": {
+        "format": "PDF 1.6",
+        "title": "Medicare National Coverage Determinations Manual",
+        "author": "CMS",
+        "subject": "",
+        "keywords": "",
+        "creator": "Acrobat PDFMaker 26 for Word",
+        "producer": "Adobe PDF Library 26.3.94",
+        "creationDate": "D:20261202160327-05'00'",
+        "modDate": "D:20261202160417-05'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "pdf_pages": 139
+    },
+    {
+      "part": 2,
+      "file": "part2.pdf",
+      "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part2.pdf",
+      "resolved_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part2.pdf",
+      "retrieved_at_utc": "2026-12-23T20:58:15.946260+00:00",
+      "sha256": "0464898c63e4f31d3f682d6f604121890b0b2dac648a1a9a3af5d071ff8ac35e",
+      "bytes": 841050,
+      "http_last_modified": "Mon, 05 Oct 2026 15:31:15 GMT",
+      "http_etag": null,
+      "http_content_type": "application/pdf",
+      "pdf_header": "%PDF-1.6",
+      "pdf_metadata": {
+        "format": "PDF 1.6",
+        "title": "Medicare National Coverage Determinations Manual",
+        "author": "CMS",
+        "subject": "",
+        "keywords": "",
+        "creator": "Acrobat PDFMaker 26 for Word",
+        "producer": "Adobe PDF Library 26.2.171",
+        "creationDate": "D:20261005104534-04'00'",
+        "modDate": "D:20261005104623-04'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "pdf_pages": 86
+    },
+    {
+      "part": 3,
+      "file": "part3.pdf",
+      "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part3.pdf",
+      "resolved_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part3.pdf",
+      "retrieved_at_utc": "2026-12-23T20:58:16.204456+00:00",
+      "sha256": "5bec186b990048fb13537e1b24373df7e0271d56a4a25e3bb993ea908aefce65",
+      "bytes": 372278,
+      "http_last_modified": "Thu, 10 Aug 2023 16:32:07 GMT",
+      "http_etag": null,
+      "http_content_type": "application/pdf",
+      "pdf_header": "%PDF-1.6",
+      "pdf_metadata": {
+        "format": "PDF 1.6",
+        "title": "Medicare National Coverage Determinations Manual",
+        "author": "CMS",
+        "subject": "",
+        "keywords": "",
+        "creator": "Acrobat PDFMaker 23 for Word",
+        "producer": "Adobe PDF Library 23.3.45",
+        "creationDate": "D:20230810122939-04'00'",
+        "modDate": "D:20230810123023-04'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "pdf_pages": 47
+    },
+    {
+      "part": 4,
+      "file": "part4.pdf",
+      "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+      "resolved_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/ncd103c1_part4.pdf",
+      "retrieved_at_utc": "2026-12-23T20:58:16.567147+00:00",
+      "sha256": "42e710275d552d121e1e5531b197c5a5da9a8d557b6acaa0e3635c9d3f0a4075",
+      "bytes": 1391142,
+      "http_last_modified": "Wed, 03 Jun 2026 13:01:28 GMT",
+      "http_etag": null,
+      "http_content_type": "application/pdf",
+      "pdf_header": "%PDF-1.6",
+      "pdf_metadata": {
+        "format": "PDF 1.6",
+        "title": "Medicare National Coverage Determinations Manual",
+        "author": "CMS",
+        "subject": "",
+        "keywords": "",
+        "creator": "Acrobat PDFMaker 26 for Word",
+        "producer": "Adobe PDF Library 26.1.59",
+        "creationDate": "D:20260602182921-04'00'",
+        "modDate": "D:20260602183051-04'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "pdf_pages": 135
+    }
+  ]
+}
