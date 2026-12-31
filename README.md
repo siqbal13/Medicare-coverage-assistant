@@ -96,6 +96,29 @@ use and medical advice, restrict minors, and require paid services for users in
 the EEA, UK or Switzerland. A public page couldn't enforce that, and strangers
 would share my free quota.
 
+## Static demo
+
+[`demo/index.html`](demo/index.html) looks like the app, but answers only the 30
+reviewed test questions, matched exactly apart from spacing and capitals. It
+shows their passages, PDF page links, warnings and test results. It isn't live
+search: it makes no model calls, needs no key and works offline from a downloaded
+copy (`open demo/index.html` on a Mac). It isn't deployed.
+
+After changing the reviewed data, the app's wording or `demo/template.html`,
+rebuild and check it with the environment from **Run locally**:
+
+```sh
+.venv/bin/python demo/build.py
+.venv/bin/python -m unittest tests.test_demo
+```
+
+The tests pin the SHA-256 of the reviewed files; after reviewing a change to one,
+update its digest in `tests/test_demo.py`.
+
+The browser checks run only with Playwright installed
+(`.venv/bin/python -m pip install playwright`) and Google Chrome; otherwise they
+are skipped.
+
 ## Run locally
 
 Python 3 (tested with 3.12.7); setup needs network access.

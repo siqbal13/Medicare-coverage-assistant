@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-{{STYLE_HASH}}'; script-src 'sha256-{{SCRIPT_HASH}}'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Medicare Coverage Policy Assistant: reviewed question demo</title>
+<style>
+/* Mirrors the app: .streamlit/config.toml, style.css and Streamlit's spacing. Always light. */
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body {
+    margin: 0; background: #FDFBF4; color: #222222; font-size: 1rem; line-height: 1.6;
+    font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    overflow-wrap: anywhere;
+}
+main { max-width: 47.5rem; margin: 0 auto; padding: 3.5rem 1.25rem 4rem; }
+p { margin: 0 0 1rem; }
+h1, h2 {
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    font-weight: 600;
+}
+h1 { margin: 0; font-size: clamp(1rem, 5.1vw, 1.75rem); line-height: 1.25; white-space: nowrap; }
+h2 { margin: 0; padding: 0.75rem 0 1rem; font-size: 1.2rem; line-height: 1.35; }
+a { color: inherit; text-decoration: underline; }
+a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #222222; outline-offset: 3px;
+}
+.tagline { margin: 0; }
+.caption, .small { font-size: 0.82rem; line-height: 1.4; }
+.status { margin: 1.5rem 0 0; }
+
+.gap { margin: 1rem 0 0; }
+label { display: block; margin-bottom: 0.375rem; font-size: 0.875rem; }
+.field { margin-top: 1.5rem; }
+.label-row { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 1rem; }
+.hint { font-size: 0.75rem; visibility: hidden; }
+.field:focus-within .hint { visibility: visible; }
+textarea {
+    display: block; width: 100%; min-height: 4.625rem; resize: none; overflow: hidden;
+    field-sizing: content; font: inherit; line-height: 1.5; color: #222222;
+    background: #FFFFFF; border: 1px solid #222222; border-radius: 0.625rem;
+    padding: 0.75rem;
+}
+.picker { position: relative; }
+.picker::after {
+    content: ""; position: absolute; right: 1.1rem; top: 50%; width: 0.5rem; height: 0.5rem;
+    border: solid #222222; border-width: 0 2px 2px 0; transform: translateY(-75%) rotate(45deg);
+    pointer-events: none;
+}
+select {
+    appearance: none; -webkit-appearance: none; display: block; width: 100%; height: 2.5rem;
+    font: inherit; color: #222222; background: #FFFFFF; border: 1px solid #222222;
+    border-radius: 0.625rem; padding: 0 2.75rem 0 0.75rem; text-overflow: ellipsis;
+}
+
+details { border: 1px solid #D8D6CE; border-radius: 0.625rem; }
+summary {
+    display: flex; justify-content: space-between; align-items: center; gap: 0.5rem;
+    min-height: 2.875rem; padding: 0.6rem 1rem; font-size: 0.85rem; cursor: pointer;
+    list-style: none;
+    border-radius: 0.625rem;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after {
+    content: ""; flex: none; width: 0.45rem; height: 0.45rem; border: solid #222222;
+    border-width: 0 2px 2px 0; transform: rotate(45deg);
+}
+details[open] summary::after { transform: rotate(225deg); }
+.inside { padding: 0 1rem 0.1rem; }
+details.questions { border-color: #222222; margin-top: 0.6rem; }
+.questions .inside { padding-bottom: 1rem; }
+.questions .inside > div:last-child > :last-child { margin-bottom: 0; }
+#listed:not(:empty) { margin-top: 1rem; }
+
+.examples { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.6rem; }
+button {
+    font: inherit; font-size: 0.875rem; color: #222222; background: #FFFFFF;
+    border: 1px solid #222222; border-radius: 0.625rem; min-height: 2.5rem;
+    padding: 0.35rem 1rem; cursor: pointer;
+}
+button:hover { box-shadow: 0 0 0 1px #222222; }
+button[aria-pressed="true"] { background: #F7CFD8; }
+button[aria-pressed="true"]::before { content: "✓" / ""; margin-right: 0.35rem; }
+.ask { display: block; min-width: 5rem; font-size: 1rem; background: #F7CFD8; }
+
+#result:not(:empty) { margin-top: 1rem; }
+.asked { white-space: pre-wrap; }
+.question, .heading { font-size: 1rem; line-height: 1.6; }
+.heading { margin: 0 0 1rem; font-family: inherit; font-weight: 700; padding: 0; }
+.info, .warnings {
+    border: 1px solid #222222; border-radius: 0.625rem; padding: 0.5rem 0.75rem;
+    font-size: 0.9rem;
+}
+.info { background: #D9E5DA; }
+.warnings { position: relative; background: #FFFFFF; border-color: #8E2444; padding-left: 2.25rem; }
+.warnings::before {
+    content: "⚠" / ""; position: absolute; left: 0.75rem; top: 0.5rem; color: #8E2444;
+    font-size: 1rem; line-height: 1.4;
+}
+.warnings ul { margin: 0; padding-left: 1.1rem; }
+
+.tested { border-top: 1px solid #D8D6CE; margin-top: 2.5rem; padding-top: 0.5rem; }
+.tested > p { margin: 0.6rem 0 0; }
+.tested > h2 + p { margin-top: 0; }
+.repository { margin: 1rem 0 0; }
+.cards {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem;
+    margin-top: 0.6rem; text-align: center;
+}
+.cards div {
+    background: #FFFFFF; border: 1px solid #D8D6CE; border-radius: 0.625rem;
+    padding: 0.75rem 0.25rem;
+}
+.cards strong { display: block; font-size: clamp(1.3rem, 6vw, 1.9rem); line-height: 1.3; }
+.cards span { display: block; font-size: 0.75rem; line-height: 1.35; overflow-wrap: break-word; }
+</style>
+</head>
+<body>
+<main>
+<h1>Medicare Coverage Policy Assistant</h1>
+<p class="tagline">{{TAGLINE}}</p>
+<p class="caption status">Demo · Not live search · Not medical or coverage advice · Not affiliated with CMS · Manual snapshot 2026&#8209;12&#8209;23</p>
+
+<div class="field">
+<div class="label-row">
+<label for="box">Question</label>
+<span class="hint" aria-hidden="true">Enter to ask · 500 characters max</span>
+</div>
+<textarea id="box" rows="2" maxlength="500" autocomplete="off" spellcheck="false" aria-describedby="privacy"></textarea>
+</div>
+<p class="caption gap" id="privacy">This demo runs in your browser. What you type isn't sent anywhere.</p>
+<button type="button" class="ask gap" id="ask">Ask</button>
+
+<details class="terms gap">
+<summary>Usage terms and privacy</summary>
+<div class="inside small">
+<p>{{REFERENCE_LABEL}}</p>
+<p>{{REFERENCE_SCOPE}}</p>
+<p>{{TEST_SCOPE}}</p>
+<p>{{TEST_NOTE}}</p>
+<p>{{TEST_CONTEXT}}</p>
+<p>These results are from the app, which uses a model to select passages. This page makes no model calls.</p>
+<p>{{SNAPSHOT_TERM}} PDF links open the files on cms.gov, which may differ from the saved snapshot.</p>
+<p>The author reviewed the original supporting quotations on 2026-12-28. The author checked the 20 displayed passages on 2026-12-31; they have not been independently reviewed. A passage answers only the narrow question and is not a complete list of coverage requirements.</p>
+</div>
+</details>
+
+<p class="caption gap" id="examples-label">Try a verified example question (selecting one does not submit it):</p>
+<div class="examples" role="group" aria-labelledby="examples-label">
+{{EXAMPLES}}
+</div>
+<noscript><p class="info gap">Turn on JavaScript to ask a question. This page runs only its own embedded script.</p></noscript>
+<div id="result" aria-live="polite"></div>
+
+<section class="tested">
+<h2>How It Was Tested</h2>
+<p>30 Questions Self Reviewed</p>
+<div class="cards">{{CARDS}}</div>
+<p class="caption">Small self-reviewed test from the full app; not a measure of general accuracy.</p>
+<details class="questions">
+<summary>See the 30 test questions</summary>
+<div class="inside">
+<label for="picker">Test question</label>
+<div class="picker">
+<select id="picker">
+<option value="">Pick a question</option>
+</select>
+</div>
+<div id="listed" aria-live="polite"></div>
+</div>
+</details>
+</section>
+<p class="caption repository"><a href="{{REPOSITORY_URL}}" target="_blank" rel="noopener noreferrer">GitHub repository</a></p>
+</main>
+<script type="application/json" id="demo-data"><!--DATA--></script>
+<script>
+"use strict";
+const data = JSON.parse(document.getElementById("demo-data").textContent);
+const picker = document.getElementById("picker");
+const listed = document.getElementById("listed");
+const result = document.getElementById("result");
+const box = document.getElementById("box");
+const examples = document.querySelectorAll("button[data-question]");
+
+function element(tag, text, className) {
+    const node = document.createElement(tag);
+    if (text !== undefined) node.textContent = text;
+    if (className) node.className = className;
+    return node;
+}
+
+// Only https links to the two expected sites become clickable.
+function link(text, url) {
+    let target;
+    try {
+        target = new URL(url);
+    } catch (error) {
+        return document.createTextNode(text);
+    }
+    if (target.protocol !== "https:" || !["www.cms.gov", "github.com"].includes(target.hostname)) {
+        return document.createTextNode(text);
+    }
+    const node = element("a", text);
+    node.href = target.href;
+    node.target = "_blank";
+    node.rel = "noopener noreferrer";
+    return node;
+}
+
+function reference(entry, area, level) {
+    if (!entry.passages.length) {
+        area.append(element("p", data.refusal, "info"));
+        return;
+    }
+    for (const passage of entry.passages) {
+        area.append(element(level, `NCD ${passage.ncd} — ${passage.title}`, "heading"));
+        for (const page of passage.pages) {
+            const where = element("p", `Part ${passage.part}, `, "page");
+            where.append(link(`PDF page ${page.pdf_page}`, page.url));
+            const body = element("div", undefined, "passage");
+            for (const paragraph of page.paragraphs) body.append(element("p", paragraph));
+            area.append(where, body);
+        }
+    }
+    if (entry.warnings.length) {
+        const notes = element("div", undefined, "warnings");
+        notes.setAttribute("role", "group");
+        notes.setAttribute("aria-label", "Warnings");
+        const list = element("ul");
+        for (const parts of entry.warnings) {
+            const item = element("li");
+            for (const part of parts) {
+                item.append(part.url ? link(part.text, part.url) : document.createTextNode(part.text));
+            }
+            list.append(item);
+        }
+        notes.append(list);
+        area.append(notes);
+    }
+}
+
+function showListed() {
+    listed.replaceChildren();
+    const entry = data.questions.find((item) => String(item.number) === picker.value);
+    if (!entry) return;
+    listed.append(element("p", entry.question, "question"));
+    reference(entry, listed, "h3");
+}
+
+// Only spacing and capitals are ignored; there is no other matching.
+function normalized(text) {
+    return text.replace(/\s+/g, " ").trim().toLowerCase();
+}
+
+function ask() {
+    const asked = box.value.replace(/\s+/g, " ").trim();
+    result.replaceChildren();
+    if (!asked) {
+        result.append(element("p", "Enter a question.", "warnings"));
+        return;
+    }
+    result.append(element("p", `You asked: ${asked}`, "asked"));
+    const entry = data.questions.find((item) => normalized(item.question) === normalized(asked));
+    if (entry) {
+        reference(entry, result, "h2");
+    } else {
+        result.append(element("p", "This demo answers only the 30 test questions listed below.", "info"));
+    }
+    box.value = "";
+    update();
+}
+
+// Highlights the example that is in the box, and grows the box where CSS cannot.
+function update() {
+    for (const button of examples) {
+        const entry = data.questions.find((item) => String(item.number) === button.dataset.question);
+        button.setAttribute("aria-pressed", String(box.value === entry.question));
+    }
+    if (!CSS.supports("field-sizing", "content")) {
+        box.style.height = "auto";
+        box.style.height = `${box.scrollHeight + 2}px`;
+    }
+}
+
+for (const entry of data.questions) {
+    const option = element("option", `${entry.number}. ${entry.question}`);
+    option.value = String(entry.number);
+    picker.append(option);
+}
+picker.addEventListener("change", showListed);
+box.addEventListener("input", update);
+box.addEventListener("keydown", (event) => {
+    if (event.key !== "Enter" || event.isComposing) return;
+    event.preventDefault();
+    if (!event.repeat) ask();
+});
+document.getElementById("ask").addEventListener("click", ask);
+for (const button of examples) {
+    button.addEventListener("click", () => {
+        box.value = data.questions.find(
+            (item) => String(item.number) === button.dataset.question).question;
+        update();
+    });
+}
+update();
+showListed();
+</script>
+</body>
+</html>
