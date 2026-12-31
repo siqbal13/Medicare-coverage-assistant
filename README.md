@@ -98,10 +98,11 @@ would share my free quota.
 
 ## Static demo
 
-[`demo/index.html`](demo/index.html) shows the 30 reviewed test questions with
-their passages, PDF page links, warnings and test results. It isn't live search:
-it makes no model calls, needs no key and works offline from a downloaded copy
-(`open demo/index.html` on a Mac). It isn't deployed.
+[`demo/index.html`](demo/index.html) looks like the app, but answers only the 30
+reviewed test questions, matched exactly apart from spacing and capitals. It
+shows their passages, PDF page links, warnings and test results. It isn't live
+search: it makes no model calls, needs no key and works offline from a downloaded
+copy (`open demo/index.html` on a Mac). It isn't deployed.
 
 After changing the reviewed data, the app's wording or `demo/template.html`,
 rebuild and check it with the environment from **Run locally**:

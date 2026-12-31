@@ -25,15 +25,27 @@ h1, h2 {
 h1 { margin: 0; font-size: clamp(1rem, 5.1vw, 1.75rem); line-height: 1.25; white-space: nowrap; }
 h2 { margin: 0; padding: 0.75rem 0 1rem; font-size: 1.2rem; line-height: 1.35; }
 a { color: inherit; text-decoration: underline; }
-a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visible {
+a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visible,
+textarea:focus-visible {
     outline: 3px solid #222222; outline-offset: 3px;
 }
 .tagline { margin: 0; }
 .caption, .small { font-size: 0.82rem; line-height: 1.4; }
 .status { margin: 1.5rem 0 0; }
 
-label { display: block; margin: 1.5rem 0 0.3rem; font-size: 0.875rem; }
-.picker { position: relative; margin-bottom: 0.6rem; }
+.gap { margin: 1rem 0 0; }
+label { display: block; margin-bottom: 0.375rem; font-size: 0.875rem; }
+.field { margin-top: 1.5rem; }
+.label-row { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 1rem; }
+.hint { font-size: 0.75rem; visibility: hidden; }
+.field:focus-within .hint { visibility: visible; }
+textarea {
+    display: block; width: 100%; min-height: 4.625rem; resize: none; overflow: hidden;
+    field-sizing: content; font: inherit; line-height: 1.5; color: #222222;
+    background: #FFFFFF; border: 1px solid #222222; border-radius: 0.625rem;
+    padding: 0.75rem;
+}
+.picker { position: relative; }
 .picker::after {
     content: ""; position: absolute; right: 1.1rem; top: 50%; width: 0.5rem; height: 0.5rem;
     border: solid #222222; border-width: 0 2px 2px 0; transform: translateY(-75%) rotate(45deg);
@@ -45,12 +57,11 @@ select {
     border-radius: 0.625rem; padding: 0 2.75rem 0 0.75rem; text-overflow: ellipsis;
 }
 
-.bottom { display: flex; align-items: flex-start; gap: 1rem; margin-top: 1.5rem; }
-.repository { flex: none; margin: 0; padding: 0.7rem 0; font-size: 0.875rem; }
-details { flex: 1; min-width: 0; border: 1px solid #D8D6CE; border-radius: 0.625rem; }
+details { border: 1px solid #D8D6CE; border-radius: 0.625rem; }
 summary {
     display: flex; justify-content: space-between; align-items: center; gap: 0.5rem;
-    padding: 0.7rem 1rem; font-size: 0.875rem; cursor: pointer; list-style: none;
+    min-height: 2.875rem; padding: 0.6rem 1rem; font-size: 0.85rem; cursor: pointer;
+    list-style: none;
     border-radius: 0.625rem;
 }
 summary::-webkit-details-marker { display: none; }
@@ -59,9 +70,13 @@ summary::after {
     border-width: 0 2px 2px 0; transform: rotate(45deg);
 }
 details[open] summary::after { transform: rotate(225deg); }
-.about { padding: 0 1rem 0.1rem; }
+.inside { padding: 0 1rem 0.1rem; }
+details.questions { border-color: #222222; margin-top: 0.6rem; }
+.questions .inside { padding-bottom: 1rem; }
+.questions .inside > div:last-child > :last-child { margin-bottom: 0; }
+#listed:not(:empty) { margin-top: 1rem; }
 
-.examples { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.examples { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.6rem; }
 button {
     font: inherit; font-size: 0.875rem; color: #222222; background: #FFFFFF;
     border: 1px solid #222222; border-radius: 0.625rem; min-height: 2.5rem;
@@ -70,8 +85,10 @@ button {
 button:hover { box-shadow: 0 0 0 1px #222222; }
 button[aria-pressed="true"] { background: #F7CFD8; }
 button[aria-pressed="true"]::before { content: "✓" / ""; margin-right: 0.35rem; }
+.ask { display: block; min-width: 5rem; font-size: 1rem; background: #F7CFD8; }
 
-#result:not(:empty) { margin-top: 1.5rem; }
+#result:not(:empty) { margin-top: 1rem; }
+.asked { white-space: pre-wrap; }
 .question, .heading { font-size: 1rem; line-height: 1.6; }
 .heading { margin: 0 0 1rem; font-family: inherit; font-weight: 700; padding: 0; }
 .info, .warnings {
@@ -87,8 +104,9 @@ button[aria-pressed="true"]::before { content: "✓" / ""; margin-right: 0.35rem
 .warnings ul { margin: 0; padding-left: 1.1rem; }
 
 .tested { border-top: 1px solid #D8D6CE; margin-top: 2.5rem; padding-top: 0.5rem; }
-.tested p { margin: 0.6rem 0 0; }
-.tested h2 + p { margin-top: 0; }
+.tested > p { margin: 0.6rem 0 0; }
+.tested > h2 + p { margin-top: 0; }
+.repository { margin: 1rem 0 0; }
 .cards {
     display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem;
     margin-top: 0.6rem; text-align: center;
@@ -105,32 +123,21 @@ button[aria-pressed="true"]::before { content: "✓" / ""; margin-right: 0.35rem
 <main>
 <h1>Medicare Coverage Policy Assistant</h1>
 <p class="tagline">{{TAGLINE}}</p>
-<p class="caption status">Demo of reviewed test questions, not live search · Not medical or coverage advice · Not affiliated with CMS · Snapshot 2026&#8209;12&#8209;23</p>
+<p class="caption status">Demo · Not live search · Not medical or coverage advice · Not affiliated with CMS · Manual snapshot 2026&#8209;12&#8209;23</p>
 
-<label for="picker">Test question</label>
-<div class="picker">
-<select id="picker">
-<option value="">Pick a question</option>
-</select>
+<div class="field">
+<div class="label-row">
+<label for="box">Question</label>
+<span class="hint" aria-hidden="true">Enter to ask · 500 characters max</span>
 </div>
-
-<div class="examples" role="group" aria-label="Example questions">
-{{EXAMPLES}}
+<textarea id="box" rows="2" maxlength="500" autocomplete="off" spellcheck="false" aria-describedby="privacy"></textarea>
 </div>
-<noscript><p class="info">Turn on JavaScript to pick a question. This page runs only its own embedded script.</p></noscript>
-<div id="result" aria-live="polite"></div>
+<p class="caption gap" id="privacy">This demo runs in your browser. What you type isn't sent anywhere.</p>
+<button type="button" class="ask gap" id="ask">Ask</button>
 
-<section class="tested">
-<h2>How It Was Tested</h2>
-<p>30 Questions Self Reviewed</p>
-<div class="cards">{{CARDS}}</div>
-<p class="caption">Small self-reviewed test from the full app; not a measure of general accuracy.</p>
-</section>
-
-<div class="bottom">
-<details>
-<summary>About this demo</summary>
-<div class="about small">
+<details class="terms gap">
+<summary>Usage terms and privacy</summary>
+<div class="inside small">
 <p>{{REFERENCE_LABEL}}</p>
 <p>{{REFERENCE_SCOPE}}</p>
 <p>{{TEST_SCOPE}}</p>
@@ -141,15 +148,42 @@ button[aria-pressed="true"]::before { content: "✓" / ""; margin-right: 0.35rem
 <p>The author reviewed the original supporting quotations on 2026-12-28. The author checked the 20 displayed passages on 2026-12-31; they have not been independently reviewed. A passage answers only the narrow question and is not a complete list of coverage requirements.</p>
 </div>
 </details>
-<p class="repository"><a href="{{REPOSITORY_URL}}" target="_blank" rel="noopener noreferrer">GitHub repository</a></p>
+
+<p class="caption gap" id="examples-label">Try a verified example question (selecting one does not submit it):</p>
+<div class="examples" role="group" aria-labelledby="examples-label">
+{{EXAMPLES}}
 </div>
+<noscript><p class="info gap">Turn on JavaScript to ask a question. This page runs only its own embedded script.</p></noscript>
+<div id="result" aria-live="polite"></div>
+
+<section class="tested">
+<h2>How It Was Tested</h2>
+<p>30 Questions Self Reviewed</p>
+<div class="cards">{{CARDS}}</div>
+<p class="caption">Small self-reviewed test from the full app; not a measure of general accuracy.</p>
+<details class="questions">
+<summary>See the 30 test questions</summary>
+<div class="inside">
+<label for="picker">Test question</label>
+<div class="picker">
+<select id="picker">
+<option value="">Pick a question</option>
+</select>
+</div>
+<div id="listed" aria-live="polite"></div>
+</div>
+</details>
+</section>
+<p class="caption repository"><a href="{{REPOSITORY_URL}}" target="_blank" rel="noopener noreferrer">GitHub repository</a></p>
 </main>
 <script type="application/json" id="demo-data"><!--DATA--></script>
 <script>
 "use strict";
 const data = JSON.parse(document.getElementById("demo-data").textContent);
 const picker = document.getElementById("picker");
+const listed = document.getElementById("listed");
 const result = document.getElementById("result");
+const box = document.getElementById("box");
 const examples = document.querySelectorAll("button[data-question]");
 
 function element(tag, text, className) {
@@ -177,32 +211,25 @@ function link(text, url) {
     return node;
 }
 
-function show() {
-    for (const button of examples) {
-        button.setAttribute("aria-pressed", String(button.dataset.question === picker.value));
-    }
-    result.replaceChildren();
-    const entry = data.questions.find((item) => String(item.number) === picker.value);
-    if (!entry) return;
-    result.append(element("p", entry.question, "question"));
+function reference(entry, area, level) {
     if (!entry.passages.length) {
-        result.append(element("p", data.refusal, "info"));
+        area.append(element("p", data.refusal, "info"));
         return;
     }
     for (const passage of entry.passages) {
-        result.append(element("h2", `NCD ${passage.ncd} — ${passage.title}`, "heading"));
+        area.append(element(level, `NCD ${passage.ncd} — ${passage.title}`, "heading"));
         for (const page of passage.pages) {
             const where = element("p", `Part ${passage.part}, `, "page");
             where.append(link(`PDF page ${page.pdf_page}`, page.url));
             const body = element("div", undefined, "passage");
             for (const paragraph of page.paragraphs) body.append(element("p", paragraph));
-            result.append(where, body);
+            area.append(where, body);
         }
     }
     if (entry.warnings.length) {
-        const box = element("div", undefined, "warnings");
-        box.setAttribute("role", "group");
-        box.setAttribute("aria-label", "Warnings");
+        const notes = element("div", undefined, "warnings");
+        notes.setAttribute("role", "group");
+        notes.setAttribute("aria-label", "Warnings");
         const list = element("ul");
         for (const parts of entry.warnings) {
             const item = element("li");
@@ -211,8 +238,51 @@ function show() {
             }
             list.append(item);
         }
-        box.append(list);
-        result.append(box);
+        notes.append(list);
+        area.append(notes);
+    }
+}
+
+function showListed() {
+    listed.replaceChildren();
+    const entry = data.questions.find((item) => String(item.number) === picker.value);
+    if (!entry) return;
+    listed.append(element("p", entry.question, "question"));
+    reference(entry, listed, "h3");
+}
+
+// Only spacing and capitals are ignored; there is no other matching.
+function normalized(text) {
+    return text.replace(/\s+/g, " ").trim().toLowerCase();
+}
+
+function ask() {
+    const asked = box.value.replace(/\s+/g, " ").trim();
+    result.replaceChildren();
+    if (!asked) {
+        result.append(element("p", "Enter a question.", "warnings"));
+        return;
+    }
+    result.append(element("p", `You asked: ${asked}`, "asked"));
+    const entry = data.questions.find((item) => normalized(item.question) === normalized(asked));
+    if (entry) {
+        reference(entry, result, "h2");
+    } else {
+        result.append(element("p", "This demo answers only the 30 test questions listed below.", "info"));
+    }
+    box.value = "";
+    update();
+}
+
+// Highlights the example that is in the box, and grows the box where CSS cannot.
+function update() {
+    for (const button of examples) {
+        const entry = data.questions.find((item) => String(item.number) === button.dataset.question);
+        button.setAttribute("aria-pressed", String(box.value === entry.question));
+    }
+    if (!CSS.supports("field-sizing", "content")) {
+        box.style.height = "auto";
+        box.style.height = `${box.scrollHeight + 2}px`;
     }
 }
 
@@ -221,14 +291,23 @@ for (const entry of data.questions) {
     option.value = String(entry.number);
     picker.append(option);
 }
-picker.addEventListener("change", show);
+picker.addEventListener("change", showListed);
+box.addEventListener("input", update);
+box.addEventListener("keydown", (event) => {
+    if (event.key !== "Enter" || event.isComposing) return;
+    event.preventDefault();
+    if (!event.repeat) ask();
+});
+document.getElementById("ask").addEventListener("click", ask);
 for (const button of examples) {
     button.addEventListener("click", () => {
-        picker.value = button.dataset.question;
-        show();
+        box.value = data.questions.find(
+            (item) => String(item.number) === button.dataset.question).question;
+        update();
     });
 }
-show();
+update();
+showListed();
 </script>
 </body>
 </html>
