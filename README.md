@@ -45,6 +45,9 @@ reviewed by me, not independently validated. [Report](reports/chunking-compariso
 | Input / output tokens, total | 207,438 / 510 | 194,658 / 510 |
 | Cost | $0* | $0* |
 
+Checked against the full selected sections, including text under Show more, not
+only the first passage shown.
+
 *Assumes a free-tier project with no billing account, as I confirmed; no bill
 inspected. Times and tokens cover successful requests only, excluding retry
 waits, retrieval and display; failed-attempt tokens are unknown. Two answers

@@ -58,6 +58,8 @@ TEST_CARDS = "".join(
     )]
     + ["</div>"]
 )
+TEST_SCOPE = ("Checked against the full selected sections, including text under Show more, "
+              "not only the first passage shown.")
 TEST_NOTE = ("Small self-reviewed test, run before the latest gate change; "
              "not a measure of general accuracy.")
 TEST_CONTEXT = ("Scoring was AI-assisted and self-reviewed. Response time covers the Gemini call "
@@ -455,6 +457,7 @@ def main():
         st.subheader("How It Was Tested", anchor=False)
         st.markdown("30 Questions Self Reviewed")
         st.html(TEST_CARDS)
+        st.caption(TEST_SCOPE)
         st.caption(TEST_NOTE)
         st.caption(TEST_CONTEXT)
     components.html(ENTER_SUBMITS, height=0)
