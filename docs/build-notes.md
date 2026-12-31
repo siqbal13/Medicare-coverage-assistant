@@ -149,6 +149,21 @@ it; a real browser did. The page now reads the question before clearing the box,
 and keeps it there when a request limit blocks it. Unexpected errors print their
 type and location as described above; expected Google errors do not.
 
+## Wait-message bug
+
+A second question within a minute showed "The local app could not complete the
+request" instead of the wait message, and Terminal printed `LimitReached`. A
+code file had been edited while the app was running. Streamlit then reloaded the
+local modules but kept the cached request limiter, so the limiter raised the old
+`LimitReached` class, which the page's newly imported class did not match.
+
+The page now catches the exception class carried by the cached limiter, and
+`fileWatcherType = "none"` in `.streamlit/config.toml` turns off live reload, so
+restart the app after changing code. The limits are unchanged. An offline test
+submits twice with a fake model and simulates the reload; it failed before the
+fix. The earlier unexplained "could not complete" error left no traceback, so it
+cannot be shown to be this bug.
+
 ## Reproduce the audit
 
 Python 3.10+ and network access to the public CMS site are needed. From the

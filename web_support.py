@@ -23,29 +23,44 @@ class LimitReached(Exception):
 class RequestLimiter:
     """Per-process limits; each browser session supplies its own timestamps."""
 
+    # The page caches the limiter across code reloads, so it must catch this
+    # instance's exception class, not a freshly imported one.
+    LimitReached = LimitReached
+
     def __init__(self, clock=time.monotonic):
         self.clock = clock
         self._lock = threading.Lock()
         self._attempts = []
         self._in_flight = False
 
+    def _refusal(self, now, session_attempts):
+        self._attempts[:] = [stamp for stamp in self._attempts if now - stamp < DAY]
+        session_attempts[:] = [stamp for stamp in session_attempts if now - stamp < DAY]
+        if self._in_flight:
+            return LimitReached("in_progress")
+        waits = []
+        for attempts, daily_limit in ((self._attempts, 30), (session_attempts, 10)):
+            if attempts and now - attempts[-1] < MINUTE:
+                waits.append((MINUTE - (now - attempts[-1]), "minute"))
+            if len(attempts) >= daily_limit:
+                waits.append((DAY - (now - attempts[-daily_limit]), "daily"))
+        if waits:
+            # Report whichever limit keeps the visitor waiting longest.
+            wait, reason = max(waits)
+            return LimitReached(reason, max(1, math.ceil(wait)))
+        return None
+
+    def would_refuse(self, session_attempts):
+        """Whether acquire would be refused right now. Reserves nothing."""
+        with self._lock:
+            return self._refusal(self.clock(), session_attempts) is not None
+
     def acquire(self, session_attempts):
         with self._lock:
             now = self.clock()
-            self._attempts[:] = [stamp for stamp in self._attempts if now - stamp < DAY]
-            session_attempts[:] = [stamp for stamp in session_attempts if now - stamp < DAY]
-            if self._in_flight:
-                raise LimitReached("in_progress")
-            waits = []
-            for attempts, daily_limit in ((self._attempts, 30), (session_attempts, 10)):
-                if attempts and now - attempts[-1] < MINUTE:
-                    waits.append((MINUTE - (now - attempts[-1]), "minute"))
-                if len(attempts) >= daily_limit:
-                    waits.append((DAY - (now - attempts[-daily_limit]), "daily"))
-            if waits:
-                # Report whichever limit keeps the visitor waiting longest.
-                wait, reason = max(waits)
-                raise LimitReached(reason, max(1, math.ceil(wait)))
+            refusal = self._refusal(now, session_attempts)
+            if refusal:
+                raise refusal
             self._attempts.append(now)
             session_attempts.append(now)
             self._in_flight = True

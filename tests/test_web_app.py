@@ -2,12 +2,15 @@ import contextlib
 import html
 import io
 import re
+import sys
 import threading
 import unittest
 from unittest import mock
 
 import numpy as np
 import streamlit as st
+import toml
+from streamlit.delta_generator import DeltaGenerator
 from streamlit.testing.v1 import AppTest
 
 import answers
@@ -204,6 +207,10 @@ def fake_retriever(relevant=True):
     return retriever
 
 
+# The question box is the page's only text field, now a text area so long questions wrap.
+AppTest.text_input = AppTest.text_area
+
+
 def ask_button(app):
     return next(button for button in app.button if button.label == "Ask")
 
@@ -314,7 +321,7 @@ class StreamlitTests(unittest.TestCase):
         self.assertEqual(app.text_input[0].value, "")
         self.assertTrue(any("This passage may not answer your question." in item.value
                             for item in app.warning))
-        self.assertTrue(any("Don't enter names" in item.value for item in app.info))
+        self.assertTrue(any("Don't enter personal" in item.value for item in app.caption))
         self.assertTrue(any("PDF page 1" in item.value for item in app.markdown))
         self.assertFalse(app.code)
         self.assertTrue(any("Written policy text" in item.value for item in app.markdown))
@@ -322,7 +329,7 @@ class StreamlitTests(unittest.TestCase):
                              for item in app.markdown))
         self.assertFalse(any("chunk" in item.value or "0.45" in item.value
                              for item in list(app.caption) + list(app.warning)))
-        self.assertIn("Show more", app.expander[0].label)
+        self.assertTrue(any("Show more" in item.label for item in app.expander))
         elements = list(app.main)
         title_index = next(i for i, element in enumerate(elements)
                            if element.type == "subheader" and "NCD 20.1" in element.value)
@@ -331,10 +338,38 @@ class StreamlitTests(unittest.TestCase):
         warning_index = next(i for i, element in enumerate(elements)
                              if element.type == "warning" and "may not be relevant" in element.value)
         expander_index = next(i for i, element in enumerate(elements)
-                              if element.type == "expander")
+                              if element.type == "expander" and "Show more" in element.label)
         self.assertLess(title_index, text_index)
         self.assertLess(text_index, warning_index)
         self.assertLess(warning_index, expander_index)
+
+    def test_usage_terms_keep_every_notice_word_for_word(self):
+        with mock.patch.object(answers, "LocalRetriever", return_value=fake_retriever()):
+            app = AppTest.from_file("app.py").run()
+        self.assertFalse(app.exception)
+        terms = next(item for item in app.expander if item.label == "Usage terms and privacy")
+        shown = [item.value for item in terms.caption]
+        for notice in (
+            "Not medical or coverage advice. Do not use this to determine an individual's coverage.",
+            "CMS manual snapshot retrieved 2026-12-23. Sections shown are not marked retired; "
+            "their current status is unverified.",
+            "Local professional/developer prototype only, not consumer use or clinical practice. "
+            "Do not make this available to minors or to users in the EEA, UK, or Switzerland "
+            "using unpaid Gemini services.",
+            "I am the local operator and confirm this is professional/developer use, "
+            "the Google project is on the free tier with no billing account, and the applicable "
+            "Google terms and regional and age restrictions are met.",
+            "Don't enter names, health details or other personal information. Your question is "
+            "sent to Google Gemini, which may use free-tier inputs to improve its services. "
+            "Google says it uses free-tier inputs and responses to improve and develop its "
+            "products, and human reviewers may read, annotate, and process them.",
+            "[Google Gemini API terms](https://aistudio.google.com/docs/terms#data-use-unpaid). "
+            "Browser, server, network and provider retention are outside this app's control.",
+        ):
+            self.assertIn(notice, shown)
+        self.assertEqual(app.checkbox[0].label,
+                         "I'm using this as a developer and accept the usage terms")
+        self.assertIn(app_module.PRIVACY_NOTE, [item.value for item in app.caption])
 
     def test_relevance_warning_appears_only_below_threshold(self):
         check_relevance = answers.LocalRetriever.passages_relevant
@@ -459,20 +494,140 @@ class StreamlitTests(unittest.TestCase):
             self.assertEqual(app.text_input[0].value, "")
             network.assert_not_called()
 
-    def test_setup_reuses_resources_and_rebuilds_after_inputs_change(self):
+    def test_second_question_shows_wait_even_after_a_code_reload(self):
+        for reload in (False, True):
+            with self.subTest(reload=reload):
+                st.cache_resource.clear()
+                clock = Clock()
+                limiter = web_support.RequestLimiter(clock)
+                output = io.StringIO()
+                with (
+                    mock.patch.object(web_support, "RequestLimiter", return_value=limiter),
+                    mock.patch.object(answers, "load_key", return_value="fake-key"),
+                    mock.patch.object(answers, "LocalRetriever", return_value=fake_retriever()),
+                    mock.patch.object(answers, "select_with_gemini",
+                                      return_value={"passage_ids": ["p1"]}) as model,
+                    contextlib.redirect_stderr(output),
+                ):
+                    app = AppTest.from_file("app.py").run()
+                    app.checkbox[0].check().run()
+                    app.text_input[0].set_value("What does the manual say first?")
+                    ask_button(app).click().run()
+                    # Streamlit drops local modules when a file changes, but keeps the
+                    # cached limiter, which still raises the old module's exception.
+                    if reload:
+                        del sys.modules["web_support"]
+                    try:
+                        clock.value = 15
+                        app.text_input[0].set_value("What does the manual say second?")
+                        ask_button(app).click().run()
+                    finally:
+                        sys.modules["web_support"] = web_support
+                    self.assertFalse(app.exception)
+                    self.assertEqual([item.value for item in app.warning],
+                                     ["Please wait 45 seconds before asking another question."])
+                    self.assertFalse(app.error)
+                    self.assertEqual(app.text_input[0].value, "What does the manual say second?")
+                    self.assertEqual(model.call_count, 1)
+                    self.assertEqual(output.getvalue(), "")
+                    clock.value = 61
+                    ask_button(app).click().run()
+                    self.assertEqual(model.call_count, 2)
+                    self.assertEqual(app.text_input[0].value, "")
+
+    @contextlib.contextmanager
+    def record_bar(self, events):
+        """Log when the loading bar is shown and when its slot is cleared."""
+        show, clear = DeltaGenerator.html, DeltaGenerator.empty
+        slots = []
+
+        def html_spy(slot, body, *args, **kwargs):
+            if 'class="thinking' in str(body):
+                slots.append(slot)
+                events.append("startup bar" if "thinking-startup" in body else "bar")
+            return show(slot, body, *args, **kwargs)
+
+        def empty_spy(slot, *args, **kwargs):
+            if slot in slots:
+                slots.remove(slot)
+                events.append("cleared")
+            return clear(slot, *args, **kwargs)
+
         with (
+            mock.patch.object(DeltaGenerator, "html", html_spy),
+            mock.patch.object(DeltaGenerator, "empty", empty_spy),
+        ):
+            yield
+
+    def test_bar_covers_answering_and_is_skipped_for_limit_messages(self):
+        outcomes = (
+            {"passage_ids": ["p1"]},
+            {"passage_ids": []},
+            answers.ProviderError("down", status_code=503),
+            RuntimeError("boom"),
+        )
+        for outcome in outcomes:
+            with self.subTest(outcome=outcome):
+                st.cache_resource.clear()
+                events = []
+                clock = Clock()
+                limiter = web_support.RequestLimiter(clock)
+
+                def select(*_):
+                    events.append("selector")
+                    if isinstance(outcome, Exception):
+                        raise outcome
+                    return outcome
+
+                with (
+                    self.record_bar(events),
+                    mock.patch.object(web_support, "RequestLimiter", return_value=limiter),
+                    mock.patch.object(answers, "load_key", return_value="fake-key"),
+                    mock.patch.object(answers, "LocalRetriever", return_value=fake_retriever()),
+                    mock.patch.object(answers, "select_with_gemini", side_effect=select),
+                    contextlib.redirect_stderr(io.StringIO()),
+                ):
+                    app = AppTest.from_file("app.py").run()
+                    self.assertEqual(events, ["startup bar", "cleared"])
+                    app.checkbox[0].check().run()
+                    events.clear()
+                    app.text_input[0].set_value("What does the manual say?")
+                    ask_button(app).click().run()
+                    self.assertEqual(events, ["bar", "selector", "cleared"])
+                    events.clear()
+                    app.text_input[0].set_value("What does the manual say next?")
+                    ask_button(app).click().run()
+                    self.assertEqual(events, [])
+                    self.assertIn("Please wait 60 seconds before asking another question.",
+                                  [item.value for item in app.warning])
+                    clock.value = 61
+                    ask_button(app).click().run()
+                    self.assertEqual(events, ["bar", "selector", "cleared"])
+                self.assertFalse(app.exception)
+
+    def test_setup_reuses_resources_and_rebuilds_after_inputs_change(self):
+        events = []
+        with (
+            self.record_bar(events),
             mock.patch.object(answers, "LocalRetriever", side_effect=lambda **_: fake_retriever()) as factory,
-            mock.patch.object(st, "spinner", wraps=st.spinner) as spinner,
         ):
             app = AppTest.from_file("app.py").run()
             app.button(key="example_0").click().run()
             self.assertEqual(factory.call_count, 1)
-            self.assertEqual(spinner.call_count, 1)
+            self.assertEqual(events, ["startup bar", "cleared"])
+            events.clear()
             self.input_context.return_value = ("changed-snapshot", "model-path", {})
             app.run()
             self.assertFalse(app.exception)
             self.assertEqual(factory.call_count, 2)
-            self.assertEqual(spinner.call_count, 2)
+            self.assertEqual(events, ["startup bar", "cleared"])
+
+    def test_config_loads_and_keeps_error_details_hidden(self):
+        # Streamlit ignores the whole file, safety settings included, if it cannot be parsed.
+        config = toml.load(app_module.APP_DIR / ".streamlit" / "config.toml")
+        self.assertEqual(config["client"]["showErrorDetails"], "none")
+        self.assertEqual(config["server"]["address"], "127.0.0.1")
+        self.assertEqual(config["server"]["fileWatcherType"], "none")
 
     def test_setup_fails_closed_when_inputs_change_during_loading(self):
         self.input_context.side_effect = [
@@ -598,9 +753,11 @@ class StreamlitTests(unittest.TestCase):
         ):
             app = AppTest.from_file("app.py").run()
             app.checkbox[0].check()
-            app.text_input[0].set_value("Will Medicare cover my wheelchair?")
+            app.text_input[0].set_value("Will Medicare\ncover my wheelchair?")
             ask_button(app).click().run()
         selector.assert_not_called()
+        self.assertEqual([item.value for item in app.text],
+                         ["You asked: Will Medicare cover my wheelchair?"])
         self.assertTrue(any("cannot decide whether a person is covered or eligible" in item.value
                             for item in app.info))
 
@@ -687,7 +844,7 @@ class StreamlitTests(unittest.TestCase):
                     app.text_input[0].set_value(question)
                     ask_button(app).click().run()
                 self.assertEqual([item.value for item in app.text], [f"You asked: {question}"])
-                elements = list(app.main)
+                elements = [element for element in app.main if element.type != "empty"]
                 asked = next(i for i, element in enumerate(elements) if element.type == "text")
                 self.assertIn(elements[asked + 1].type, ("subheader", "info", "error"))
 
