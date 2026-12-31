@@ -13,9 +13,9 @@ be outdated.
 
 *An answer with its source*
 
-![When it doesn't know](docs/images/does-not-know.png)
+![The start page](docs/images/start-page.png)
 
-*When it doesn't know*
+*The start page*
 
 ```mermaid
 flowchart LR
