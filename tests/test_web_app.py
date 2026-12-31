@@ -1,10 +1,12 @@
 import contextlib
 import html
 import io
+import json
 import re
 import sys
 import threading
 import unittest
+from types import SimpleNamespace
 from unittest import mock
 
 import numpy as np
@@ -15,8 +17,10 @@ from streamlit.testing.v1 import AppTest
 
 import answers
 import app as app_module
+import audit
 import chunk_comparison
 import embedding_cache
+import section_catalog
 import web_support
 from test_answers import FakeRetriever
 
@@ -1016,6 +1020,104 @@ class StreamlitTests(unittest.TestCase):
             ask_button(app).click().run()
         self.assertEqual(selector.call_count, 1)
         self.assertTrue(any(item.value.startswith("Please wait ") for item in app.warning))
+
+
+class ReferenceTests(unittest.TestCase):
+    """The 30 test questions, checked against the committed manual snapshot."""
+
+    @classmethod
+    def setUpClass(cls):
+        sections, _ = answers.verified_sections()
+        reviewed = json.loads((audit.ROOT / "data" / "reviewed_sections.json").read_text(
+            encoding="utf-8"))["sections"]
+        cls.source = SimpleNamespace(
+            sections=sections,
+            section_map={(part, section["id"]): (section, pages, doc)
+                         for part, section, pages, doc in sections},
+            catalog=section_catalog.SectionCatalog(
+                sections, section_catalog.snapshot_graphics(sections), reviewed))
+        cls.questions = web_support.reference_questions()
+
+    def test_twenty_passages_are_complete_verbatim_source_text(self):
+        answerable = {n: e for n, e in self.questions.items() if e["spans"]}
+        self.assertEqual((len(self.questions), len(answerable)), (30, 20))
+        for number, entry in answerable.items():
+            with self.subTest(number=number):
+                passages, sections = web_support.reference_passage(entry, self.source)
+                # Cross-referenced sections are resolved too, as for live answers.
+                self.assertLessEqual({(p["part"], p["section_id"]) for p in passages},
+                                     {(s["part"], s["section_id"]) for s in sections})
+                for passage in passages:
+                    _, pages, doc = self.source.section_map[
+                        (passage["part"], passage["section_id"])]
+                    originals = {page["pdf_page"]: page["text"] for page in pages}
+                    for page in passage["pages"]:
+                        self.assertIn(page["text"].strip(), originals[page["pdf_page"]])
+                        self.assertEqual(page["url"],
+                                         f"{doc['source_url']}#page={page['pdf_page']}")
+                    self.assertRegex(passage["pages"][-1]["text"].strip(), r"[.)]$")
+                body = " ".join(" ".join(page["text"] for p in passages
+                                         for page in p["pages"]).split())
+                for quote in entry["quotes"]:
+                    self.assertTrue(web_support.find_words(body, quote), quote)
+
+    def test_a_passage_that_left_the_source_is_not_shown(self):
+        entry = self.questions[1]
+        for change in ({"spans": [{**entry["spans"][0], "from": "Not in the manual"}]},
+                       {"quotes": ["A sentence the manual does not contain."]}):
+            with self.assertRaises(answers.EvidenceError):
+                web_support.reference_passage({**entry, **change}, self.source)
+
+    def test_page_shows_all_thirty_without_model_or_limit_use(self):
+        st.cache_resource.clear()
+        self.addCleanup(st.cache_resource.clear)
+        retriever = fake_retriever()
+        retriever.sections = self.source.sections
+        retriever.section_map.update(self.source.section_map)
+        retriever.catalog.resolve = lambda keys: (
+            self.source.catalog.resolve(keys) if (1, "20.1") not in keys
+            else FakeRetriever.resolve(retriever, keys))
+        with (
+            mock.patch.object(embedding_cache, "input_context",
+                              return_value=("snapshot", "model-path", {})),
+            mock.patch.object(answers, "load_key", return_value="fake-key"),
+            mock.patch.object(answers, "LocalRetriever", return_value=retriever),
+            mock.patch.object(answers, "select_with_gemini") as selector,
+            mock.patch.object(web_support.RequestLimiter, "acquire") as acquire,
+        ):
+            app = AppTest.from_file("app.py", default_timeout=60).run()
+            self.assertNotIn(app_module.REFERENCE_LABEL, [item.value for item in app.caption])
+            self.assertIn("See the 30 test questions", [item.label for item in app.expander])
+            for number, entry in self.questions.items():
+                with self.subTest(number=number):
+                    app.selectbox(key="reference_question").set_value(number).run()
+                    self.assertFalse(app.exception)
+                    self.assertFalse(app.error)
+                    shown = [item.value for item in app.markdown]
+                    captions = [item.value for item in app.caption]
+                    if not entry["spans"]:
+                        self.assertIn(app_module.REFERENCE_REFUSAL,
+                                      [item.value for item in app.info])
+                        self.assertNotIn(app_module.REFERENCE_LABEL, captions)
+                        self.assertFalse(any("PDF page" in value for value in shown))
+                        continue
+                    self.assertIn(app_module.REFERENCE_LABEL, captions)
+                    passages, sections = web_support.reference_passage(entry, self.source)
+                    for passage in passages:
+                        self.assertTrue(any(value.startswith("**NCD ") and
+                                            app_module.plain_markdown(passage["section_id"])
+                                            in value for value in shown))
+                        for page in passage["pages"]:
+                            self.assertIn(f"Part {passage['part']}, [PDF page "
+                                          f"{page['pdf_page']}]({page['url']})", shown)
+                            self.assertIn(app_module.plain_markdown(
+                                app_module.format_passage(page["text"])), shown)
+                    with mock.patch.object(app_module.st, "warning") as warning:
+                        app_module.show_warnings({"sections": sections}, retriever)
+                    self.assertEqual([item.value for item in app.warning],
+                                     [call.args[0] for call in warning.call_args_list])
+        selector.assert_not_called()
+        acquire.assert_not_called()
 
 
 if __name__ == "__main__":

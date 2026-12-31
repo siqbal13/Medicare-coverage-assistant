@@ -64,6 +64,10 @@ TEST_NOTE = ("Small self-reviewed test, run before the latest gate change; "
              "not a measure of general accuracy.")
 TEST_CONTEXT = ("Scoring was AI-assisted and self-reviewed. Response time covers the Gemini call "
                 "only, not search or display.")
+REFERENCE_LABEL = "Reviewed reference passage, not a live answer."
+REFERENCE_SCOPE = ("The reviewed quote is shown with its surrounding sentences and lists, "
+                   "word for word from the manual snapshot.")
+REFERENCE_REFUSAL = "The documents don't answer this, so the app should say I don't know."
 BULLET = re.compile(r"^(?:[•◦▪‣●○‧\-–]|(?:\d+|[A-Za-z]|[ivxlcdmIVXLCDM]+)[.)])(?:\s+|$)")
 MARKER_ONLY = re.compile(r"^(?:[•◦▪‣●○‧\-–]|(?:\d+|[A-Za-z]|[ivxlcdmIVXLCDM]+)[.)])$")
 TEXT_FENCE = re.compile(r"(?ms)^```(?:text|json)\n(.*?)\n```(?=\n|$)")
@@ -215,6 +219,36 @@ def show_warnings(result, retriever):
                             "ncd103c1_part4.pdf#page=106) is for reference only, not individual decisions.")
     if warnings:
         st.warning("\n\n".join(f"- {warning}" for warning in warnings))
+
+
+@st.fragment  # Picking a question reruns only this part, so a live answer stays on screen.
+def show_reference(retriever):
+    """Show one reviewed test question. Never calls the model or the request limiter."""
+    try:
+        questions = web_support.reference_questions()
+        number = st.selectbox("Test question", list(questions), key="reference_question",
+                              format_func=lambda n: f"{n}. {questions[n]['question']}",
+                              index=None, placeholder="Pick a question")
+        if number is None:
+            return
+        entry = questions[number]
+        st.markdown(plain_markdown(entry["question"]))
+        if not entry["spans"]:
+            st.info(REFERENCE_REFUSAL)
+            return
+        passages, sections = web_support.reference_passage(entry, retriever)
+        st.caption(REFERENCE_LABEL)
+        st.caption(REFERENCE_SCOPE)
+        for passage in passages:
+            heading = f"NCD {passage['section_id']} — {passage['title']}"
+            st.markdown(f"**{plain_markdown(heading)}**")
+            for page in passage["pages"]:
+                st.markdown(f"Part {passage['part']}, [PDF page {page['pdf_page']}]({page['url']})")
+                st.markdown(plain_markdown(format_passage(page["text"])))
+        show_warnings({"sections": sections}, retriever)
+    except Exception as error:
+        log_unexpected(error)
+        st.error("The reference passage could not be checked, so it is not shown.")
 
 
 def limit_message(error):
@@ -460,6 +494,8 @@ def main():
         st.caption(TEST_SCOPE)
         st.caption(TEST_NOTE)
         st.caption(TEST_CONTEXT)
+        with st.expander("See the 30 test questions"):
+            show_reference(services["retriever"])
     components.html(ENTER_SUBMITS, height=0)
     mark_selected_example()
 

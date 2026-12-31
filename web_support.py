@@ -1,5 +1,6 @@
 """Local-only usage limits and source-provenance helpers for the web page."""
 
+import json
 import math
 import re
 import threading
@@ -8,10 +9,13 @@ import time
 import numpy as np
 
 import answers
+import audit
+import chunk_comparison
 import retrieval
 
 MINUTE = 60.0
 DAY = 24 * 60 * 60.0
+REFERENCE_PATH = audit.ROOT / "data" / "reference_passages.json"
 
 LIST_MARKER = re.compile(
     r"\s*(?:(?P<bullet>[•◦▪●○‧]|[-–](?=\s)|o(?=\s*$))"
@@ -175,6 +179,59 @@ class RequestLimiter:
     def release(self):
         with self._lock:
             self._in_flight = False
+
+
+def find_words(text, words, position=0):
+    """Find words in source text, allowing any line breaks and spacing between them."""
+    return re.compile(r"\s*".join(map(re.escape, words.split()))).search(text, position)
+
+
+def reference_questions():
+    """Read the 30 reviewed questions, their quotes, and the reviewed passage boundaries."""
+    text = chunk_comparison.EVALUATION_PATH.read_text(encoding="utf-8")
+    spans = json.loads(REFERENCE_PATH.read_text(encoding="utf-8"))
+    blocks = re.split(r"(?m)^(?=### \d+\. )", text)[1:]
+    questions = {}
+    for record, block in zip(chunk_comparison.load_questions(), blocks):
+        number = record["question_id"]
+        quotes = [" ".join(re.sub(r"(?m)^>", "", quote).split()) for quote in re.findall(
+            r"(?m)^\[Part \d, PDF page \d+\]\(\S+\):\n\n((?:>.*\n)+)", block)]
+        answerable = record["expected_outcome"] == "answer"
+        if answerable != bool(quotes) or answerable != (str(number) in spans):
+            raise ValueError("Reference passages do not match the evaluation set")
+        questions[number] = {"question": record["question"], "quotes": quotes,
+                             "spans": spans.get(str(number), [])}
+    return questions
+
+
+def reference_passage(entry, retriever):
+    """Slice the reviewed passages from the loaded snapshot; no model is involved."""
+    passages = []
+    for span in entry["spans"]:
+        key = (span["part"], span["section_id"])
+        section, pages, document = retriever.section_map[key]
+        text, ranges = retrieval.section_text(section, pages)
+        first = find_words(text, span["from"])
+        last = first and find_words(text, span["to"], first.start())
+        if (not last or find_words(text, span["from"], first.start() + 1)
+                or section["policy_status"]["value"] != "unknown"):
+            raise answers.EvidenceError("source_changed", "Reference passage is not in the source.")
+        fragments = []
+        for low, high, page in ranges:
+            left, right = max(low, first.start()), min(high, last.end())
+            if left < right:
+                fragments.append({"pdf_page": page, "text": text[left:right],
+                                  "url": f"{document['source_url']}#page={page}"})
+        passages.append({"part": key[0], "section_id": key[1], "title": section["title"],
+                         "pages": fragments})
+    shown = [" ".join("\n".join(page["text"] for page in passage["pages"]).split())
+             for passage in passages]
+    for quote in entry["quotes"]:
+        # Spacing is ignored because extracted lines can wrap inside a reviewed quote.
+        if not any(find_words(body, quote) for body in shown):
+            raise answers.EvidenceError("source_changed", "Reviewed quote is not in the passage.")
+    keys = list(dict.fromkeys((item["part"], item["section_id"]) for item in passages))
+    return passages, retriever.catalog.resolve(keys) if keys else []
 
 
 def ranked_passage(question, result, retriever):

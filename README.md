@@ -84,6 +84,11 @@ self-reviewed questions is a small test, run before the gate change. Request
 limits reset on restart. The command-line Ollama option is **untested**. Next:
 independent expert review and new questions for the warning.
 
+Some first-shown passages are cut off, sometimes mid-sentence. For the Cologuard
+question (Q13), the answer appears only under **Show more**. For the CAR T-cell
+question (Q9), one of the two asked-for uses is cut off in the first passage and
+is complete only under **Show more**.
+
 ## Why there is no public demo
 
 Google's [Gemini API terms](https://aistudio.google.com/docs/terms) bar clinical
