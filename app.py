@@ -69,6 +69,8 @@ NO_ANSWER = ("I don't know. I couldn't find an answer to this in the Medicare "
              "coverage manual sections I searched.")
 DAILY_LIMIT_MESSAGE = "The daily question limit has been reached. Please try again later."
 PROCESSING_MESSAGE = "Another question is still being processed. Please try again in a moment."
+PARTIAL_LIST_MESSAGE = ("This excerpt stops partway through a list. Open “Show more” below or "
+                        "the PDF page to read the rest.")
 THINKING_BAR = ('<div class="thinking" role="status"><span>Thinking!</span>'
                 '<div class="thinking-track" aria-hidden="true"><div></div></div></div>')
 STARTUP_BAR = THINKING_BAR.replace('class="thinking"', 'class="thinking thinking-startup"')
@@ -308,6 +310,8 @@ def submit(question, services, session_attempts, thinking):
             for page in passage["pages"]:
                 st.markdown(f"Part {passage['part']}, [PDF page {page['pdf_page']}]({page['url']})")
                 st.markdown(plain_markdown(format_passage(page["text"])))
+            if passage["partial_list"]:
+                st.warning(PARTIAL_LIST_MESSAGE)
             show_warnings(result, retriever)
             rendered = answers.render("", result, retriever).partition("\n\n")[2]
             if RENDERED_EXPLANATION not in rendered:

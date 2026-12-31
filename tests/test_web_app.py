@@ -133,6 +133,58 @@ class LimiterTests(unittest.TestCase):
         limiter.release()
 
 
+LIST_SOURCE = ("Intro. The registry must predict each of these outcomes: \n \n"
+               "i. \nStroke; \nii. All-cause mortality; \niii. TIAs; \n"
+               "iv. Quality of Life. \n \n6. The registry shall collect data.")
+
+
+class ListCompletionTests(unittest.TestCase):
+    def excerpt(self, text, last_words):
+        end, partial = web_support.complete_list(
+            text, 0, text.index(last_words) + len(last_words))
+        return text[:end], partial
+
+    def test_list_introduced_by_the_excerpt_is_included_and_stops_at_next_item(self):
+        shown, partial = self.excerpt(LIST_SOURCE, "outcomes:")
+        self.assertTrue(shown.endswith("iv. Quality of Life."))
+        self.assertFalse(partial)
+        shown, _ = self.excerpt(LIST_SOURCE, "Stroke;")
+        self.assertTrue(shown.endswith("iv. Quality of Life."))
+
+    def test_wrapped_following_sentence_nested_items_and_closing_paragraph(self):
+        text = ("Members who meet either of the\nfollowing conditions.\n\n"
+                "1. First, including:\n• one;\n• two; and\n\n"
+                "2. Second applies.\n\nThe determination is made locally.")
+        shown, partial = self.excerpt(text, "conditions.")
+        self.assertTrue(shown.endswith("2. Second applies."))
+        self.assertFalse(partial)
+
+    def test_unmarked_items_run_to_the_next_manual_heading(self):
+        text = ("Exceptions within the past 40 days:\n\nPacemakers: allowed;\n\n"
+                "Replacement: allowed.\n\nC. Nationally Non-Covered Indications\n\nN/A")
+        shown, partial = self.excerpt(text, "40 days:")
+        self.assertTrue(shown.endswith("Replacement: allowed."))
+        self.assertFalse(partial)
+
+    def test_ordinary_text_and_complete_lists_are_unchanged(self):
+        ordinary = "A policy applies. \nMore detail follows here.\n\nAnother paragraph."
+        self.assertEqual(self.excerpt(ordinary, "applies."), ("A policy applies.", False))
+        sibling = "Criteria:\na. one; and\nb. two.\n\n2. \nAnother topic."
+        self.assertEqual(self.excerpt(sibling, "b. two."),
+                         ("Criteria:\na. one; and\nb. two.", False))
+
+    def test_unfinished_or_oversized_list_is_flagged(self):
+        for text, last_words in (
+            ("1. Alpha;\n2. Beta;\n3. Gamma.", "2. Beta;"),
+            ("• Used in one or more\ncompendia.", "one or more"),
+            ("Items:\n• " + "x" * web_support.MAX_LIST_CHARS + "\n• end.", "Items:"),
+        ):
+            with self.subTest(last_words=last_words):
+                shown, partial = self.excerpt(text, last_words)
+                self.assertTrue(shown.endswith(last_words))
+                self.assertTrue(partial)
+
+
 class RankingTests(unittest.TestCase):
     def setUp(self):
         source = "https://example.test/part1.pdf"
@@ -170,6 +222,18 @@ class RankingTests(unittest.TestCase):
                          ["https://example.test/part1.pdf#page=1",
                           "https://example.test/part1.pdf#page=2"])
 
+    def test_introduced_list_is_shown_across_pdf_pages(self):
+        self.pages[0]["text"] = "These outcomes:\ni. \nStroke;"
+        self.pages[1]["text"] = "ii. TIAs.\n\nUnrelated closing text."
+        self.section["end_exclusive"]["offset"] = len(self.pages[1]["text"])
+        self.chunk.update(section_char_start=0, section_char_end=len("These outcomes:"),
+                          text="These outcomes:")
+        ranked = web_support.ranked_passage("question", self.result, self.retriever)
+        self.assertEqual([(page["pdf_page"], page["text"]) for page in ranked["pages"]],
+                         [(1, "These outcomes:\ni. \nStroke;"), (2, "ii. TIAs.")])
+        self.assertTrue(ranked["pages"][1]["url"].endswith("#page=2"))
+        self.assertFalse(ranked["partial_list"])
+
     def test_unselected_chunk_is_not_displayed_even_if_scored_higher(self):
         unselected = {**self.chunk, "part": 2, "section_id": "99.1", "chunk_id": "b"}
         self.retriever.chunks = [self.chunk, unselected]
@@ -187,8 +251,8 @@ class RankingTests(unittest.TestCase):
             web_support.ranked_passage("question", self.result, self.retriever)
 
 
-def fake_retriever(relevant=True):
-    text = "Written policy text and applicable conditions."
+def fake_retriever(relevant=True, text="Written policy text and applicable conditions.",
+                   chunk_end=None):
     retriever = FakeRetriever([{
         "id": "p1", "part": 1, "section_id": "20.1", "title": "Example",
         "pdf_page": 1, "source_url": "https://example.test/part1.pdf",
@@ -201,7 +265,8 @@ def fake_retriever(relevant=True):
     retriever.vectors = np.array([[1.0, 0.0]], dtype=np.float32)
     retriever.chunks = [{
         "part": 1, "section_id": "20.1", "chunk_id": "example",
-        "section_char_start": 0, "section_char_end": len(text), "text": text,
+        "section_char_start": 0, "section_char_end": chunk_end or len(text),
+        "text": text[:chunk_end],
         "policy_status": {"value": "unknown"},
     }]
     return retriever
@@ -398,6 +463,37 @@ class StreamlitTests(unittest.TestCase):
                 self.assertEqual(any(warning in item.value for item in app.warning),
                                  expected_warning)
                 self.assertFalse(any(warning in item.value for item in app.caption))
+
+    def test_page_shows_introduced_list_and_flags_an_unfinished_one(self):
+        introduced = "Outcomes tracked:\ni. \nStroke;\nii. TIAs.\n\nUnrelated closing text."
+        unintroduced = "Outcomes tracked\n1. Stroke;\n2. TIAs.\n\nUnrelated closing text."
+        for source, end, expected_notice in (
+            (introduced, introduced.index("Stro") + 4, False),
+            (unintroduced, unintroduced.index("2."), True),
+        ):
+            with self.subTest(expected_notice=expected_notice):
+                st.cache_resource.clear()
+                retriever = fake_retriever(text=source, chunk_end=end)
+                with (
+                    mock.patch.object(answers, "load_key", return_value="fake-key"),
+                    mock.patch.object(answers, "LocalRetriever", return_value=retriever),
+                    mock.patch.object(answers, "select_with_gemini",
+                                      return_value={"passage_ids": ["p1"]}) as selector,
+                ):
+                    app = AppTest.from_file("app.py").run()
+                    app.checkbox[0].check()
+                    app.text_input[0].set_value("Which outcomes?")
+                    ask_button(app).click().run()
+                self.assertFalse(app.exception)
+                selector.assert_called_once()
+                shown = [item.value for item in app.markdown]
+                # The first match is the visible passage; "Show more" comes after it.
+                visible = next(value for value in shown if "Outcomes tracked" in value)
+                self.assertEqual("TIAs" in visible, not expected_notice)
+                self.assertNotIn("Unrelated closing", visible)
+                self.assertEqual(
+                    app_module.PARTIAL_LIST_MESSAGE in [item.value for item in app.warning],
+                    expected_notice)
 
     def test_verified_examples_fill_question_without_submitting(self):
         verified = {item["question_id"]: item["question"]

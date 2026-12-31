@@ -290,7 +290,12 @@ control, so do not expose this prototype through a proxy or service that logs
 request content. Streamlit telemetry is disabled in `.streamlit/config.toml`.
 
 The page shows the most relevant source-verified chunk among the IDs Gemini
-selected, with physical PDF-page links. “Show more” contains the full selected
+selected, with physical PDF-page links. Chunks are token windows, so one can
+end right after a sentence that introduces a list. In that case the page extends
+the excerpt, using the same verified source text, to the end of the list within
+the section, even onto later pages. List boundaries are found by rules (item
+markers and manual headings); if an excerpt still stops partway through a list
+and the rules detect it, a warning says so. The rules can miss cases. “Show more” contains the full selected
 sections and detected cross references. Warnings remain visible outside that
 panel. The 0.45 retrieval cutoff still blocks low-scoring candidates before
 selection; the web page uses the post-selection 0.45 check only as a warning.

@@ -1,6 +1,7 @@
 """Local-only usage limits and source-provenance helpers for the web page."""
 
 import math
+import re
 import threading
 import time
 
@@ -11,6 +12,112 @@ import retrieval
 
 MINUTE = 60.0
 DAY = 24 * 60 * 60.0
+
+LIST_MARKER = re.compile(
+    r"\s*(?:(?P<bullet>[•◦▪●○‧]|[-–](?=\s)|o(?=\s*$))"
+    r"|\(?(?P<paren>\d{1,2}|[ivx]{1,5}|[a-z]|[A-H])\)"
+    r"|(?P<dot>\d{1,2}|[ivx]{1,5}|[a-z]|[A-H])\.)(?=\s|$)")
+LIST_INTRO = re.compile(
+    r"(?::|\b(?:the\s+following|as\s+follows)\b[^.:]{0,80}?[.:])(?=[ \t]*(?:\n|$))", re.IGNORECASE)
+ITEM_END = re.compile(r"(?:[.;:?!]|\b(?:and|or))\s*$")
+MANUAL_HEADING = re.compile(r"(?m)^[ \t]*[B-Z]\.[ \t]*(?:\n\s*)?(?:Nationally|Other)\b")
+ROMAN = ("i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii", "xiii",
+         "xiv", "xv", "xvi", "xvii", "xviii", "xix", "xx")
+MAX_LIST_CHARS = 6000
+
+
+def markers(line):
+    """Return the possible (style, position) readings of a line's list marker."""
+    match = LIST_MARKER.match(line)
+    if not match:
+        return []
+    if match["bullet"]:
+        return [(("bullet", ""), 1)]
+    delimiter, value = (")", match["paren"]) if match["paren"] else (".", match["dot"])
+    if value.isdigit():
+        return [(("number", delimiter), int(value))]
+    found = []
+    if value in ROMAN:
+        found.append((("roman", delimiter), ROMAN.index(value) + 1))
+    if len(value) == 1:
+        case = "upper" if value.isupper() else "lower"
+        found.append(((case, delimiter), ord(value.lower()) - ord("a") + 1))
+    return found
+
+
+def list_end(text, position):
+    """Return where the marked list starting after position ends, or None if there is none."""
+    style = expected = possible_end = end = None
+    nested = set()
+    blank = False
+    offset = position
+    for line in text[position:].splitlines(keepends=True):
+        line_end = offset + len(line.rstrip())
+        offset += len(line)
+        if not line.strip():
+            blank = True
+            continue
+        found = markers(line)
+        if style is None:
+            if not found:
+                return None
+            style, number = min(found, key=lambda item: item[1])
+            expected, end, blank = number + 1, line_end, False
+            continue
+        if any(kind == style and (kind[0] == "bullet" or number == expected)
+               for kind, number in found):
+            if style[0] == "bullet" and possible_end:
+                break
+            expected += 1
+            possible_end = None
+        elif found:
+            starts = {kind for kind, number in found
+                      if number == 1 and kind != style and kind[0] != "upper"}
+            if not starts and not any(kind in nested for kind, _ in found):
+                break
+            nested |= starts
+        elif blank and not possible_end and ITEM_END.search(text[position:end]):
+            # A new paragraph ends the list unless its next item turns up later.
+            possible_end = end
+        end, blank = line_end, False
+    return possible_end or end
+
+
+def complete_list(text, start, end):
+    """Extend an excerpt over any list it introduces.
+
+    Returns the new end and whether the excerpt still stops partway through a list.
+    """
+    new_end = end
+    unbounded = False
+    for intro in LIST_INTRO.finditer(text):
+        position = intro.end()
+        if not start < position <= end:
+            continue
+        found = list_end(text, position)
+        if found is None:
+            # Unmarked items: a closing colon runs to the next manual heading.
+            if not intro[0].endswith(":") or text[position:end].strip():
+                continue
+            heading = MANUAL_HEADING.search(text, position)
+            found = len(text[:heading.start() if heading else len(text)].rstrip())
+        if found - end > MAX_LIST_CHARS:
+            unbounded = True
+        else:
+            new_end = max(new_end, found)
+    if unbounded:
+        return new_end, True
+    if new_end > end:
+        return new_end, False
+    following = next((line for line in text[end:].splitlines() if line.strip()), "")
+    marked = [found for found in map(markers, text[start:end].splitlines()) if found]
+    if marked and any(
+        (kind, 1 if kind[0] == "bullet" else number + 1) in markers(following)
+        for kind, number in marked[-1]
+    ):
+        return end, True
+    last_block = re.split(r"\n[ \t]*\n", text[start:end].rstrip())[-1]
+    return end, bool(markers(last_block) and not ITEM_END.search(last_block))
 
 
 class LimitReached(Exception):
@@ -102,6 +209,7 @@ def ranked_passage(question, result, retriever):
     start, end = chunk["section_char_start"], chunk["section_char_end"]
     if not (0 <= start < end <= len(text)) or text[start:end] != chunk["text"]:
         raise answers.EvidenceError("source_changed", "Selected chunk does not match the source.")
+    end, partial_list = complete_list(text, start, end)
     fragments = []
     for first, last, page in ranges:
         left, right = max(first, start), min(last, end)
@@ -119,4 +227,4 @@ def ranked_passage(question, result, retriever):
     if not fragments:
         raise answers.EvidenceError("incomplete_text", "No selected passage text is available.")
     return {"part": key[0], "section_id": key[1], "title": verified["title"],
-            "pages": fragments}
+            "pages": fragments, "partial_list": partial_list}
